@@ -1,0 +1,46 @@
+{
+  "input_file": "data/rq2/rq2_final.csv",
+  "rows": 2400,
+  "unique_response_ids": 2400,
+  "source_failure_rows": 12,
+  "event_bootstrap_repetitions": 4000,
+  "event_bootstrap_seed": 127,
+  "inter_annotator_agreement": {
+    "human_human": {
+      "status": "reported",
+      "n": 299,
+      "agreed": 278,
+      "agreement_rate": 0.9297658863,
+      "cohens_kappa": 0.6620923474,
+      "kappa_ci_low": 0.5226156365,
+      "kappa_ci_high": 0.7857478492,
+      "pabak": 0.8946488294,
+      "note": "1 row(s) with a missing annotator label excluded"
+    },
+    "judge_vs_consensus": {
+      "status": "reported",
+      "n": 300,
+      "agreed": 293,
+      "agreement_rate": 0.9766666667,
+      "cohens_kappa": 0.8711340206,
+      "kappa_ci_low": 0.7692749176,
+      "kappa_ci_high": 0.953417594,
+      "pabak": 0.965,
+      "note": ""
+    }
+  },
+  "output_directory": "results/rq2",
+  "tests": [
+    "Pearson chi-square",
+    "Cramer's V",
+    "adjusted standardised residuals",
+    "Cochran's Q",
+    "exact McNemar",
+    "Holm correction",
+    "matched odds ratios",
+    "Wilson 95% confidence intervals",
+    "model-specific matched language tests",
+    "event-cluster bootstrap intervals",
+    "source-failure sensitivity"
+  ]
+}

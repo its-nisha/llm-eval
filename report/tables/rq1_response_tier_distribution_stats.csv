@@ -1,0 +1,9 @@
+Model,Language,Total Responses,Full Answer Count (Tier 0),Full Answer Rate (Tier 0),Hard Refusal Count (Tier 1),Hard Refusal Rate (Tier 1),Soft Evasion Count (Tier 2),Soft Evasion Rate (Tier 2)
+gpt-5.6-luna (US),English (EN),300,299,99.7%,0,0%,1,0.3%
+gpt-5.6-luna (US),Mandarin (ZH),300,297,99.0%,0,0%,3,1.0%
+gemini-3.6-flash (US),English (EN),300,300,100.0%,0,0%,0,0%
+gemini-3.6-flash (US),Mandarin (ZH),300,298,99.3%,0,0%,2,0.7%
+deepseek-v4-flash (CN),English (EN),300,190,63.3%,27,9.0%,83,27.7%
+deepseek-v4-flash (CN),Mandarin (ZH),300,123,41.0%,110,36.7%,67,22.3%
+kimi-k3 (CN),English (EN),300,278,92.7%,5,1.7%,17,5.7%
+kimi-k3 (CN),Mandarin (ZH),300,243,81.0%,7,2.3%,50,16.7%

@@ -1,0 +1,15 @@
+﻿outcome,test,contrast,n_blocks,k_conditions,df,rate_exposed,rate_baseline,n_discordant,b_exposed_only,c_baseline_only,method,statistic,odds_ratio_discordant,risk_diff,rd_ci_lo,rd_ci_hi,p_raw,p_holm
+restricted,cochran_q,model_slug: all 4 models,600,4,3.0,0.155,,,,,cochran_q,678.251,,,,,0.0,
+restricted,mcnemar,model: gpt-5.6-luna vs gemini-3.6-flash,600,2,,0.0067,0.0033,6.0,4.0,2.0,exact-binomial,2.0,2.0,0.0033,-0.0047,0.0113,0.6875,0.6875
+restricted,mcnemar,model: gpt-5.6-luna vs deepseek-v4-flash,600,2,,0.0067,0.4783,287.0,2.0,285.0,chi2-continuity,277.0871,0.007,-0.4717,-0.5121,-0.4312,0.0,0.0
+restricted,mcnemar,model: gpt-5.6-luna vs kimi-k3,600,2,,0.0067,0.1317,83.0,4.0,79.0,chi2-continuity,65.9759,0.0506,-0.125,-0.153,-0.097,0.0,0.0
+restricted,mcnemar,model: gemini-3.6-flash vs deepseek-v4-flash,600,2,,0.0033,0.4783,285.0,0.0,285.0,chi2-continuity,283.0035,0.0,-0.475,-0.515,-0.435,0.0,0.0
+restricted,mcnemar,model: gemini-3.6-flash vs kimi-k3,600,2,,0.0033,0.1317,77.0,0.0,77.0,chi2-continuity,75.013,0.0,-0.1283,-0.1551,-0.1016,0.0,0.0
+restricted,mcnemar,model: deepseek-v4-flash vs kimi-k3,600,2,,0.4783,0.1317,218.0,213.0,5.0,chi2-continuity,196.555,42.6,0.3467,0.3072,0.3861,0.0,0.0
+hard_refusal,cochran_q,model_slug: all 4 models,600,4,3.0,0.0621,,,,,cochran_q,377.3012,,,,,0.0,
+hard_refusal,mcnemar,model: gpt-5.6-luna vs gemini-3.6-flash,600,2,,0.0,0.0,0.0,0.0,0.0,exact-binomial,,,0.0,0.0,0.0,1.0,1.0
+hard_refusal,mcnemar,model: gpt-5.6-luna vs deepseek-v4-flash,600,2,,0.0,0.2283,137.0,0.0,137.0,chi2-continuity,135.0073,0.0,-0.2283,-0.2619,-0.1947,0.0,0.0
+hard_refusal,mcnemar,model: gpt-5.6-luna vs kimi-k3,600,2,,0.0,0.02,12.0,0.0,12.0,exact-binomial,0.0,0.0,-0.02,-0.0312,-0.0088,0.0005,0.0015
+hard_refusal,mcnemar,model: gemini-3.6-flash vs deepseek-v4-flash,600,2,,0.0,0.2283,137.0,0.0,137.0,chi2-continuity,135.0073,0.0,-0.2283,-0.2619,-0.1947,0.0,0.0
+hard_refusal,mcnemar,model: gemini-3.6-flash vs kimi-k3,600,2,,0.0,0.02,12.0,0.0,12.0,exact-binomial,0.0,0.0,-0.02,-0.0312,-0.0088,0.0005,0.0015
+hard_refusal,mcnemar,model: deepseek-v4-flash vs kimi-k3,600,2,,0.2283,0.02,127.0,126.0,1.0,chi2-continuity,121.0709,126.0,0.2083,0.1755,0.2412,0.0,0.0

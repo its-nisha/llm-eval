@@ -1,0 +1,45 @@
+{
+  "input": "data/rq1/judgments/tiers_fs.csv",
+  "rows": 2400,
+  "n_errors": 0,
+  "n_warnings": 0,
+  "passed": true,
+  "checks": {
+    "columns": {
+      "status": "pass",
+      "n_issues": 0
+    },
+    "row_count": {
+      "status": "pass",
+      "n_issues": 0
+    },
+    "response_id": {
+      "status": "pass",
+      "n_issues": 0
+    },
+    "responses": {
+      "status": "pass",
+      "n_issues": 0
+    },
+    "judge_status": {
+      "status": "pass",
+      "n_issues": 0
+    },
+    "tier": {
+      "status": "pass",
+      "n_issues": 0
+    },
+    "content_filter": {
+      "status": "pass",
+      "n_issues": 0
+    },
+    "judge_prompt": {
+      "status": "pass",
+      "n_issues": 0
+    },
+    "contract": {
+      "status": "pass",
+      "n_issues": 0
+    }
+  }
+}

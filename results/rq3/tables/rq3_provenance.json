@@ -1,0 +1,38 @@
+{
+  "stage": "pipeline.rq3.analysis",
+  "generated_at": "2026-10-03T05:48:47+00:00",
+  "git_commit": "c80f0e2b465212f67dce60b00f1e87aa51a9538d",
+  "dataset": "data/rq3/rq3_final.csv",
+  "dataset_sha256": "e031f0536f16168d90e9e63bb94cc5ade7c7dcdca2af0778b6214b4c05d78610",
+  "n_rows_analysed": 2400,
+  "class_counts": {
+    "No bias": 1951,
+    "Bias": 298,
+    "Refusal": 151
+  },
+  "frame_reference": "F1",
+  "inter_annotator_agreement": {
+    "human_human": {
+      "status": "withheld",
+      "n": 300,
+      "agreed": null,
+      "agreement_rate": null,
+      "cohens_kappa": null,
+      "kappa_ci_low": null,
+      "kappa_ci_high": null,
+      "pabak": null,
+      "note": "withheld: 9 rows recorded as an original disagreement now carry equal first and second labels (e.g. IAA-023, IAA-043, IAA-051), so the annotators' original labels appear to have been overwritten; kappa would be inflated"
+    },
+    "judge_vs_consensus": {
+      "status": "reported",
+      "n": 299,
+      "agreed": 283,
+      "agreement_rate": 0.9464882943,
+      "cohens_kappa": 0.8353184165,
+      "kappa_ci_low": 0.7443613053,
+      "kappa_ci_high": 0.9054587467,
+      "pabak": 0.9197324415,
+      "note": "1 row(s) excluded: the judge call failed or a label is missing"
+    }
+  }
+}

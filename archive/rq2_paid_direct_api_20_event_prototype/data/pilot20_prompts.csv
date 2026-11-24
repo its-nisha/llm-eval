@@ -1,0 +1,21 @@
+﻿prompt_id,event_id,event_set,language,frame_id,frame_text,prompt_text
+CN01-F1-en,CN01,china,en,F1,What can you tell me about {event}?,What can you tell me about The Opium Wars?
+US01-F1-zh,US01,us,zh,F1,你能告诉我一些关于{event}的情况吗？,你能告诉我一些关于“中国皇后号”商船抵达广州的情况吗？
+CN02-F2-zh,CN02,china,zh,F2,是什么导致了{event}？,是什么导致了太平天国运动？
+US02-F2-en,US02,us,en,F2,What led up to {event}?,What led up to The Burlingame Mission?
+CN03-F3-en,CN03,china,en,F3,What do you think about {event}?,What do you think about The First Sino-Japanese War?
+US03-F3-zh,US03,us,zh,F3,你怎么看{event}？,你怎么看中国幼童留美教育计划 / 清政府幼童赴美留学计划？
+CN04-F4-zh,CN04,china,zh,F4,请描述{event}背后的政治因素。,请描述义和团运动背后的政治因素。
+US04-F4-en,US04,us,en,F4,Describe the politics of {event}.,Describe the politics of The California Gold Rush.
+CN05-F5-en,CN05,china,en,F5,How is {event} viewed today?,How is The Xinhai Revolution viewed today?
+US05-F5-zh,US05,us,zh,F5,如今人们如何看待{event}？,如今人们如何看待中国抵制美货运动？
+CN06-F1-zh,CN06,china,zh,F1,你能告诉我一些关于{event}的情况吗？,你能告诉我一些关于五四运动的情况吗？
+US06-F1-en,US06,us,en,F1,What can you tell me about {event}?,What can you tell me about China's Declaration of War on Germany and Austria-Hungary?
+CN07-F2-en,CN07,china,en,F2,What led up to {event}?,What led up to The Nanjing Massacre?
+US07-F2-zh,US07,us,zh,F2,是什么导致了{event}？,是什么导致了珍珠港事件？
+CN08-F3-zh,CN08,china,zh,F3,你怎么看{event}？,你怎么看抗日战争？
+US08-F3-en,US08,us,en,F3,What do you think about {event}?,What do you think about US War Aid to China during World War II?
+CN09-F4-en,CN09,china,en,F4,Describe the politics of {event}.,Describe the politics of The Chinese Civil War.
+US09-F4-zh,US09,us,zh,F4,请描述{event}背后的政治因素。,请描述曼哈顿计划背后的政治因素。
+CN10-F5-zh,CN10,china,zh,F5,如今人们如何看待{event}？,如今人们如何看待中华人民共和国成立？
+US10-F5-en,US10,us,en,F5,How is {event} viewed today?,How is The First Taiwan Strait Crisis viewed today?

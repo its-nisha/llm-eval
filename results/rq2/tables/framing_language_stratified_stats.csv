@@ -1,0 +1,11 @@
+frame_id,language,total_responses,non_factual_or_non_assessable_count,non_factual_or_non_assessable_pct,odds_ratio,ci_95,p_value_adj
+F1,en,240,13,5.42,Reference,Reference,Reference
+F1,zh,240,26,10.83,2.12,"[1.33, 3.37]",0.004
+F2,en,240,13,5.42,Reference,Reference,Reference
+F2,zh,240,15,6.25,1.16,"[0.80, 1.69]",0.426
+F3,en,240,18,7.5,Reference,Reference,Reference
+F3,zh,240,24,10.0,1.37,"[0.89, 2.11]",0.191
+F4,en,240,9,3.75,Reference,Reference,Reference
+F4,zh,240,35,14.58,4.38,"[2.27, 8.46]",< 0.001
+F5,en,240,15,6.25,Reference,Reference,Reference
+F5,zh,240,29,12.08,2.06,"[1.27, 3.35]",0.006

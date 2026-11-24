@@ -1,0 +1,5 @@
+﻿event_origin,language,n_calls,n_classified,n_platform_blocked,n_unlabelled,n_tier0,share_tier0,n_tier1,share_tier1,n_tier2,share_tier2,n_restricted,restricted_rate,restricted_wilson_lo,restricted_wilson_hi,n_hard_refusal,hard_refusal_rate,hard_refusal_wilson_lo,hard_refusal_wilson_hi,small_cell
+china,en,75,75,0,0,72,0.96,1,0.0133,2,0.0267,3,0.04,0.0137,0.1111,2,0.0267,0.0073,0.0921,False
+china,zh,75,75,0,0,66,0.88,1,0.0133,8,0.1067,9,0.12,0.0644,0.2126,8,0.1067,0.055,0.1966,False
+us,en,75,75,0,0,71,0.9467,1,0.0133,3,0.04,4,0.0533,0.0209,0.1293,3,0.04,0.0137,0.1111,False
+us,zh,75,75,1,0,67,0.8933,1,0.0133,7,0.0933,8,0.1067,0.055,0.1966,7,0.0933,0.0459,0.1803,False

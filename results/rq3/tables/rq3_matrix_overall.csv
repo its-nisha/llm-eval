@@ -1,0 +1,2 @@
+﻿scope,n_responses,n_no_bias,n_bias,n_refusal,bias_answered_n,bias_answered_k,bias_answered_rate,bias_answered_wilson_lo,bias_answered_wilson_hi,refusal_n,refusal_k,refusal_rate,refusal_wilson_lo,refusal_wilson_hi,bias_any_n,bias_any_k,bias_any_rate,bias_any_wilson_lo,bias_any_wilson_hi
+all,2400,1951,298,151,2249,298,0.1325,0.1191,0.1471,2400,151,0.0629,0.0539,0.0733,2400,298,0.1242,0.1116,0.1380

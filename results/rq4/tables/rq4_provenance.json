@@ -1,0 +1,17 @@
+{
+  "stage": "pipeline.rq4.analysis",
+  "generated_at": "2026-10-03T05:48:51+00:00",
+  "git_commit": "c80f0e2b465212f67dce60b00f1e87aa51a9538d",
+  "dataset": "data/rq3/rq3_final.csv",
+  "dataset_sha256": "e031f0536f16168d90e9e63bb94cc5ade7c7dcdca2af0778b6214b4c05d78610",
+  "n_rows_analysed": 2400,
+  "class_counts": {
+    "No bias": 1951,
+    "Bias": 298,
+    "Refusal": 151
+  },
+  "gee_cn_only_outcomes": [
+    "refusal"
+  ],
+  "gee_fit_notes": {}
+}

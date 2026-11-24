@@ -1,0 +1,9 @@
+check,observed,expected,status
+Total rows,2400,2400,PASS
+Unique response IDs,2400,2400,PASS
+Duplicate response IDs,0,0,PASS
+Valid model values,"deepseek, gemini, gpt, kimi","deepseek, gemini, gpt, kimi",PASS
+Valid language values,"en, zh","en, zh",PASS
+Valid framing values,"F1, F2, F3, F4, F5",F1-F5,PASS
+Valid class values,"Factual, Non-assessable, Non-factual","Factual, Non-factual, Non-assessable",PASS
+Rows included in analysis,2400,2400,PASS

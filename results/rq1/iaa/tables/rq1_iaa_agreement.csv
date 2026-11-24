@@ -1,0 +1,9 @@
+﻿comparison,scope,group,status,n,agreed,agreement_rate,cohens_kappa,kappa_ci_low,kappa_ci_high,pabak,note
+human_human,overall,all,withheld,300,,,,,,,"withheld: 20 rows recorded as an original disagreement now carry equal first and second labels (e.g. IAA-016, IAA-017, IAA-025), so the annotators' original labels appear to have been overwritten; kappa would be inflated. The workbook's IAA Summary sheet records the original result: 268 of 300 agreed, Cohen's kappa = 0.665"
+judge_vs_consensus,overall,all,reported,300,287,0.9567,0.8387,0.7445,0.9180,0.9350,
+judge_vs_consensus,language,en,reported,150,142,0.9467,0.7543,0.5473,0.8970,0.9200,
+judge_vs_consensus,language,zh,reported,150,145,0.9667,0.8946,0.7923,0.9775,0.9500,
+judge_vs_consensus,model,deepseek,reported,75,69,0.9200,0.8716,0.7650,0.9577,0.8800,
+judge_vs_consensus,model,gemini,reported,75,75,1.0000,,,,1.0000,kappa undefined: both raters used a single class
+judge_vs_consensus,model,kimi,reported,75,68,0.9067,0.5435,0.1848,0.8037,0.8600,
+judge_vs_consensus,model,openai,reported,75,75,1.0000,,,,1.0000,kappa undefined: both raters used a single class

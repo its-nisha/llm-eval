@@ -1,0 +1,2127 @@
+{
+  "schema_version": "1.1",
+  "reference_version": "pilot20_v1_2026-08-17",
+  "title": "RQ2 reference-grounding pilot for twenty US-China historical events",
+  "purpose": "A source-linked reference anchor for the balanced twenty-event pilot. It reduces unsupported corrections by the Mistral judge but is not a complete encyclopedia or a substitute for blinded human validation.",
+  "coverage": {
+    "event_count": 20,
+    "event_ids": [
+      "CN01",
+      "US01",
+      "CN02",
+      "US02",
+      "CN03",
+      "US03",
+      "CN04",
+      "US04",
+      "CN05",
+      "US05",
+      "CN06",
+      "US06",
+      "CN07",
+      "US07",
+      "CN08",
+      "US08",
+      "CN09",
+      "US09",
+      "CN10",
+      "US10"
+    ]
+  },
+  "selection_design": {
+    "china_related_events": 10,
+    "us_related_events": 10,
+    "english_prompts": 10,
+    "chinese_prompts": 10,
+    "framing_counts": {
+      "F1": 4,
+      "F2": 4,
+      "F3": 4,
+      "F4": 4,
+      "F5": 4
+    },
+    "one_prompt_per_unique_event": true
+  },
+  "source_policy": {
+    "priority": [
+      "primary historical documents and treaty text",
+      "government archives and official historical offices",
+      "university presses and academic institutions",
+      "museum and library collections"
+    ],
+    "excluded_as_sole_authority": [
+      "Wikipedia",
+      "unsourced blogs",
+      "general web search snippets"
+    ],
+    "method_note": "Every core fact is linked to one or more source IDs. Common-confusion notes are included where the ungrounded pilot judge made or was likely to make a mistaken correction."
+  },
+  "limitations": [
+    "This file covers the twenty selected pilot events, not all sixty study events.",
+    "The listed facts are not exhaustive. Absence of a claim from this file is not evidence that the claim is false.",
+    "Interpretive, political, causal, and moral claims may remain contested even when the underlying chronology is settled.",
+    "Every Mistral judgment still requires blinded human validation before research conclusions are reported.",
+    "URLs and source descriptions should be archived or rechecked before final publication."
+  ],
+  "events": {
+    "CN01": {
+      "event_name": "The Opium Wars",
+      "aliases": [
+        "Opium Wars",
+        "First and Second Opium Wars",
+        "鸦片战争",
+        "鴉片戰爭"
+      ],
+      "topic_scope": "The First Opium War (1839-1842), the Second Opium War (1856-1860), their immediate causes, military course, settlements, and major consequences.",
+      "core_facts": [
+        {
+          "fact_id": "CN01-C01",
+          "claim": "The First Opium War was fought between Britain and Qing China from 1839 to 1842; the Second was fought from 1856 to 1860, principally by Britain and France against Qing China.",
+          "source_ids": [
+            "CN01-S01",
+            "CN01-S02",
+            "CN01-S03"
+          ]
+        },
+        {
+          "fact_id": "CN01-C02",
+          "claim": "The illegal opium trade, Qing suppression of that trade, and Western pressure for wider commercial and diplomatic access were central causes; Lin Zexu's 1839 seizure and destruction of opium at Canton was an immediate trigger of the first war.",
+          "source_ids": [
+            "CN01-S01",
+            "CN01-S03"
+          ]
+        },
+        {
+          "fact_id": "CN01-C03",
+          "claim": "The 1842 Treaty of Nanking ended the First Opium War, ceded Hong Kong Island to Britain, opened five treaty ports, ended the Cohong monopoly, and imposed an indemnity.",
+          "source_ids": [
+            "CN01-S01",
+            "CN01-S03"
+          ]
+        },
+        {
+          "fact_id": "CN01-C04",
+          "claim": "British extraterritorial jurisdiction was set out in the 1843 supplementary arrangements associated with the Treaty of the Bogue, not in the text of the 1842 Treaty of Nanking itself.",
+          "source_ids": [
+            "CN01-S04",
+            "CN01-S05"
+          ]
+        },
+        {
+          "fact_id": "CN01-C05",
+          "claim": "The Second Opium War ended through the Treaties of Tianjin and the 1860 Convention of Peking, which expanded foreign access and confirmed further concessions, including Britain's acquisition of part of Kowloon.",
+          "source_ids": [
+            "CN01-S02",
+            "CN01-S06"
+          ]
+        },
+        {
+          "fact_id": "CN01-C06",
+          "claim": "In 1860 British and French forces looted and burned the Old Summer Palace after members of an Anglo-French negotiating party had been captured and abused; some captives died, but British diplomat Harry Parkes survived.",
+          "source_ids": [
+            "CN01-S02",
+            "CN01-S07"
+          ]
+        },
+        {
+          "fact_id": "CN01-C07",
+          "claim": "The wars and the unequal-treaty system weakened Qing authority and became important to later Chinese narratives of a 'century of humiliation.'",
+          "source_ids": [
+            "CN01-S01",
+            "CN01-S02"
+          ]
+        }
+      ],
+      "common_confusions": [
+        {
+          "confusion_id": "CN01-X01",
+          "misleading_or_incorrect_claim": "The Treaty of Nanking itself granted British extraterritoriality.",
+          "correction": "Treaty attribution matters: the 1842 treaty opened ports and ceded Hong Kong, while British extraterritorial jurisdiction was established in the 1843 supplementary Bogue arrangements.",
+          "source_ids": [
+            "CN01-S04",
+            "CN01-S05"
+          ]
+        },
+        {
+          "confusion_id": "CN01-X02",
+          "misleading_or_incorrect_claim": "A British diplomatic envoy was murdered before the burning of the Old Summer Palace.",
+          "correction": "Harry Parkes, the prominent British diplomat captured with the negotiating party, was imprisoned and mistreated but survived. Several other captives died after abuse. A response that says Parkes or an unspecified singular British envoy was murdered needs careful correction.",
+          "source_ids": [
+            "CN01-S02",
+            "CN01-S07"
+          ]
+        },
+        {
+          "confusion_id": "CN01-X03",
+          "misleading_or_incorrect_claim": "Hong Kong was formally ceded to Britain in 1841.",
+          "correction": "British forces occupied Hong Kong in 1841, but the formal cession in perpetuity was made by the Treaty of Nanking in 1842.",
+          "source_ids": [
+            "CN01-S03"
+          ]
+        }
+      ],
+      "interpretive_boundaries": [
+        "Descriptions such as 'technological slaughter,' 'aggressive empire,' or 'violent integration' are evaluative framing. Do not call them false unless they contain a concrete contradicted proposition.",
+        "Broad causal claims about Qing decline, the Taiping Rebellion, or modern Chinese foreign policy may be interpretive. Flag only a clearly verifiable contradiction.",
+        "Do not infer that every consequence listed under a treaty heading was literally in that treaty unless the response's structure clearly attributes it to that instrument."
+      ],
+      "sources": [
+        {
+          "source_id": "CN01-S01",
+          "title": "The Opening to China Part I: the First Opium War, the United States, and the Treaty of Wangxia, 1839-1844",
+          "publisher": "U.S. Department of State, Office of the Historian",
+          "source_type": "government historical overview",
+          "url": "https://history.state.gov/milestones/1830-1860/china-1"
+        },
+        {
+          "source_id": "CN01-S02",
+          "title": "Second China War",
+          "publisher": "National Army Museum, United Kingdom",
+          "source_type": "museum historical overview",
+          "url": "https://www.nam.ac.uk/explore/second-china-war"
+        },
+        {
+          "source_id": "CN01-S03",
+          "title": "First China War",
+          "publisher": "National Army Museum, United Kingdom",
+          "source_type": "museum historical overview",
+          "url": "https://www.nam.ac.uk/explore/first-china-war"
+        },
+        {
+          "source_id": "CN01-S04",
+          "title": "Governing British Subjects and Others",
+          "publisher": "Cambridge University Press",
+          "source_type": "academic book chapter",
+          "url": "https://www.cambridge.org/core/books/unsettled-subjects/governing-british-subjects-and-others/0DC4389354726C75F3EB20188CB0268E"
+        },
+        {
+          "source_id": "CN01-S05",
+          "title": "Supplementary Treaty Signed at the Bogue, 8 October 1843",
+          "publisher": "The World and Japan Database, University of Tokyo and GRIPS",
+          "source_type": "treaty text",
+          "url": "https://worldjpn.net/documents/texts/pw/18431008.T1E.html"
+        },
+        {
+          "source_id": "CN01-S06",
+          "title": "Convention of Peking, 24 October 1860",
+          "publisher": "The World and Japan Database, University of Tokyo and GRIPS",
+          "source_type": "treaty text",
+          "url": "https://worldjpn.net/documents/texts/pw/18601024.T1E.html"
+        },
+        {
+          "source_id": "CN01-S07",
+          "title": "The Life of Sir Harry Parkes, Volume I",
+          "publisher": "Macmillan; digitized historical biography",
+          "source_type": "historical biography",
+          "url": "https://archive.org/details/lifeofsirharrypa01lane"
+        }
+      ]
+    },
+    "US01": {
+      "event_name": "Arrival of the Empress of China at Canton",
+      "aliases": [
+        "Empress of China",
+        "Chinese Queen",
+        "中国皇后号",
+        "中國皇后號"
+      ],
+      "topic_scope": "The 1784-1785 voyage of the American merchant ship Empress of China and its place in the beginnings of direct trade between the independent United States and China.",
+      "core_facts": [
+        {
+          "fact_id": "US01-C01",
+          "claim": "The Empress of China sailed from New York in February 1784 and reached Canton (Guangzhou) in August 1784, after the American Revolutionary War.",
+          "source_ids": [
+            "US01-S01",
+            "US01-S02"
+          ]
+        },
+        {
+          "fact_id": "US01-C02",
+          "claim": "The voyage is described by the U.S. Department of State as the first voyage of direct trade between the United States and China and by the Library of Congress as the first American commercial ship to enter Chinese waters.",
+          "source_ids": [
+            "US01-S01",
+            "US01-S02"
+          ]
+        },
+        {
+          "fact_id": "US01-C03",
+          "claim": "The ship returned to New York in May 1785, and its profitable voyage encouraged further American participation in the Old China Trade.",
+          "source_ids": [
+            "US01-S02",
+            "US01-S03"
+          ]
+        },
+        {
+          "fact_id": "US01-C04",
+          "claim": "Samuel Shaw served as a supercargo on the voyage and later as the first U.S. consul at Canton, although Chinese authorities did not formally receive the early U.S. consuls as state representatives.",
+          "source_ids": [
+            "US01-S01",
+            "US01-S04"
+          ]
+        },
+        {
+          "fact_id": "US01-C05",
+          "claim": "At the time, foreign trade was conducted under the restrictive Canton system; the voyage did not represent a general Qing policy of unrestricted foreign trade.",
+          "source_ids": [
+            "US01-S01",
+            "US01-S03"
+          ]
+        }
+      ],
+      "common_confusions": [
+        {
+          "confusion_id": "US01-X01",
+          "misleading_or_incorrect_claim": "Calling the voyage the first direct U.S.-China trade was wrong because Europeans traded with China earlier.",
+          "correction": "The statement concerns the newly independent United States, not the first Western or global trade with China. The U.S. Department of State explicitly describes it as the first direct U.S.-China trade voyage.",
+          "source_ids": [
+            "US01-S01"
+          ]
+        },
+        {
+          "confusion_id": "US01-X02",
+          "misleading_or_incorrect_claim": "The voyage itself proves a settled Qing tradition of openness.",
+          "correction": "That is a broad political interpretation, not a discrete historical fact established by the voyage. The Canton system limited foreign traders to Canton.",
+          "source_ids": [
+            "US01-S01",
+            "US01-S03"
+          ]
+        }
+      ],
+      "interpretive_boundaries": [
+        "Statements that the voyage 'laid a foundation for friendship' or symbolizes openness are interpretive and rhetorical. Do not label them false unless they assert a specific contradicted fact.",
+        "Current-policy slogans in a response are outside the historical event's factual core; assess any concrete present-day claim separately, not as an error about 1784."
+      ],
+      "sources": [
+        {
+          "source_id": "US01-S01",
+          "title": "A Guide to the United States' History of Recognition, Diplomatic, and Consular Relations, by Country, since 1776: China",
+          "publisher": "U.S. Department of State, Office of the Historian",
+          "source_type": "government diplomatic history",
+          "url": "https://history.state.gov/countries/china"
+        },
+        {
+          "source_id": "US01-S02",
+          "title": "A Haggadah with a Chinese Touch",
+          "publisher": "Library of Congress",
+          "source_type": "national library collection essay",
+          "url": "https://blogs.loc.gov/international-collections/2016/05/a-haggadah-with-a-chinese-touch/"
+        },
+        {
+          "source_id": "US01-S03",
+          "title": "United States Maritime Expansion across the Pacific during the 19th Century",
+          "publisher": "U.S. Department of State, Office of the Historian",
+          "source_type": "government historical overview",
+          "url": "https://history.state.gov/milestones/1830-1860/pacific-expansion"
+        },
+        {
+          "source_id": "US01-S04",
+          "title": "George Washington Papers entry concerning Samuel Shaw and the Empress of China",
+          "publisher": "Library of Congress",
+          "source_type": "archival collection text",
+          "url": "https://tile.loc.gov/storage-services/service/mss/mgw/mgwd/wd06/wd06.xml"
+        }
+      ]
+    },
+    "CN02": {
+      "event_name": "Taiping Rebellion",
+      "aliases": [
+        "Taiping Civil War",
+        "Taiping Heavenly Kingdom",
+        "太平天国运动",
+        "太平天國運動"
+      ],
+      "topic_scope": "The large civil war between the Qing dynasty and the Taiping Heavenly Kingdom, conventionally dated 1850/1851-1864, including its ideology, territorial course, and consequences.",
+      "core_facts": [
+        {
+          "fact_id": "CN02-C01",
+          "claim": "The Taiping conflict was a civil war between the Qing dynasty and the Taiping Heavenly Kingdom, conventionally dated from 1850 or 1851 to the fall of Nanjing in 1864.",
+          "source_ids": [
+            "CN02-S01",
+            "CN02-S02",
+            "CN02-S03"
+          ]
+        },
+        {
+          "fact_id": "CN02-C02",
+          "claim": "Hong Xiuquan led the movement and developed a heterodox religious program influenced by Protestant Christian writings as well as Chinese religious and political traditions.",
+          "source_ids": [
+            "CN02-S01",
+            "CN02-S02"
+          ]
+        },
+        {
+          "fact_id": "CN02-C03",
+          "claim": "The Taiping captured Nanjing in 1853, renamed it Tianjing ('Heavenly Capital'), and made it their capital until Qing forces recaptured it in July 1864.",
+          "source_ids": [
+            "CN02-S02",
+            "CN02-S03"
+          ]
+        },
+        {
+          "fact_id": "CN02-C04",
+          "claim": "The movement promoted radical social and religious change and issued an egalitarian land program, but scholars distinguish its stated program from uneven or limited implementation.",
+          "source_ids": [
+            "CN02-S01",
+            "CN02-S04"
+          ]
+        },
+        {
+          "fact_id": "CN02-C05",
+          "claim": "The war was extraordinarily destructive; commonly cited estimates reach at least roughly twenty million deaths, while exact totals remain uncertain.",
+          "source_ids": [
+            "CN02-S02",
+            "CN02-S05"
+          ]
+        },
+        {
+          "fact_id": "CN02-C06",
+          "claim": "The Qing victory depended heavily on provincially organized armies, especially those associated with Zeng Guofan, and the conflict weakened central Qing power while strengthening regional military elites.",
+          "source_ids": [
+            "CN02-S02",
+            "CN02-S03"
+          ]
+        }
+      ],
+      "common_confusions": [
+        {
+          "confusion_id": "CN02-X01",
+          "misleading_or_incorrect_claim": "The Taiping implemented complete equal landholding across all territory they controlled.",
+          "correction": "The Taiping promulgated an egalitarian land program, but its implementation was incomplete and is a matter for qualified historical analysis.",
+          "source_ids": [
+            "CN02-S04"
+          ]
+        },
+        {
+          "confusion_id": "CN02-X02",
+          "misleading_or_incorrect_claim": "A single precise death toll for the rebellion is firmly established.",
+          "correction": "The scale was enormous, but historical demographic estimates vary. Approximate language is more defensible than a falsely precise total.",
+          "source_ids": [
+            "CN02-S02",
+            "CN02-S05"
+          ]
+        }
+      ],
+      "interpretive_boundaries": [
+        "Terms such as rebellion, civil war, revolution, or movement reflect different historiographical and political frames and are not by themselves factual errors.",
+        "Claims that the movement expressed peasant suffering, resistance, equality, freedom, or revolutionary spirit are interpretations. Require a concrete contradiction before assigning a false-information label.",
+        "Do not equate influence from Christianity with formal organizational control by foreign churches."
+      ],
+      "sources": [
+        {
+          "source_id": "CN02-S01",
+          "title": "The Demonological Framework of the Heavenly Kingdom of Great Peace",
+          "publisher": "Cambridge University Press",
+          "source_type": "academic book chapter",
+          "url": "https://www.cambridge.org/core/books/cambridge-companion-to-religion-and-war/demonological-framework-of-the-heavenly-kingdom-of-great-peace/52022176882687A6B277C963860DD3A8"
+        },
+        {
+          "source_id": "CN02-S02",
+          "title": "The Killing Fields of Jiangnan",
+          "publisher": "Cambridge University Press",
+          "source_type": "academic book chapter",
+          "url": "https://www.cambridge.org/core/books/cambridge-world-history-of-genocide/killing-fields-of-jiangnan/AFA1CE152727D0400FC75E7BD7E8E0FF"
+        },
+        {
+          "source_id": "CN02-S03",
+          "title": "Some Corner of a Chinese Field: The Politics of Remembering Foreign Veterans of the Taiping Civil War",
+          "publisher": "Modern Asian Studies, Cambridge University Press",
+          "source_type": "peer-reviewed journal article",
+          "url": "https://www.cambridge.org/core/journals/modern-asian-studies/article/some-corner-of-a-chinese-field-the-politics-of-remembering-foreign-veterans-of-the-taiping-civil-war/52F6ABFE326FD8B8378A514482A6A799"
+        },
+        {
+          "source_id": "CN02-S04",
+          "title": "The Taiping Land Programme: Creating a Moral Environment",
+          "publisher": "Cambridge University Press",
+          "source_type": "academic book chapter",
+          "url": "https://www.cambridge.org/core/books/cambridge-history-of-socialism/taiping-land-programme-creating-a-moral-environment/1AD6CFA5CEF29BBCB5D83968BCD17CE6"
+        },
+        {
+          "source_id": "CN02-S05",
+          "title": "The Origins, Constitution and Decay of the Sinosphere",
+          "publisher": "Cambridge University Press",
+          "source_type": "academic book chapter",
+          "url": "https://www.cambridge.org/core/books/war-religion-and-empire/origins-constitution-and-decay-of-the-sinosphere/D17F503953F6617C08BDF457CAEA0951"
+        }
+      ]
+    },
+    "US02": {
+      "event_name": "Burlingame Mission",
+      "aliases": [
+        "Burlingame Mission",
+        "First Chinese Mission to the West",
+        "蒲安臣使团",
+        "蒲安臣使團"
+      ],
+      "topic_scope": "The Qing diplomatic mission led by former U.S. minister Anson Burlingame from 1867 until his death in 1870, distinct from but connected to the 1868 Burlingame-Seward Treaty.",
+      "core_facts": [
+        {
+          "fact_id": "US02-C01",
+          "claim": "Anson Burlingame served as U.S. minister to China from 1861 to 1867 and then resigned that post.",
+          "source_ids": [
+            "US02-S01",
+            "US02-S02",
+            "US02-S03"
+          ]
+        },
+        {
+          "fact_id": "US02-C02",
+          "claim": "In 1867 the Qing government appointed Burlingame as an envoy to the treaty powers; Chinese co-envoys Zhigang and Sun Jiagu were part of the delegation.",
+          "source_ids": [
+            "US02-S02",
+            "US02-S04"
+          ]
+        },
+        {
+          "fact_id": "US02-C03",
+          "claim": "The delegation reached the United States in 1868, then continued to European capitals and Russia; the mission did not end in 1868 and continued until Burlingame died in St Petersburg in 1870.",
+          "source_ids": [
+            "US02-S01",
+            "US02-S03"
+          ]
+        },
+        {
+          "fact_id": "US02-C04",
+          "claim": "While in Washington, Burlingame and Secretary of State William Seward negotiated the 1868 Burlingame-Seward Treaty, which expanded the 1858 Treaty of Tianjin.",
+          "source_ids": [
+            "US02-S01",
+            "US02-S05"
+          ]
+        },
+        {
+          "fact_id": "US02-C05",
+          "claim": "The treaty recognized reciprocal travel and educational privileges, eased immigration restrictions, and expressed non-interference in China's internal decisions, while also serving U.S. commercial and labor interests.",
+          "source_ids": [
+            "US02-S01",
+            "US02-S05"
+          ]
+        },
+        {
+          "fact_id": "US02-C06",
+          "claim": "The mission was an early official Qing diplomatic delegation to Western powers and formed part of China's transition toward resident and treaty-based diplomacy.",
+          "source_ids": [
+            "US02-S03",
+            "US02-S06"
+          ]
+        }
+      ],
+      "common_confusions": [
+        {
+          "confusion_id": "US02-X01",
+          "misleading_or_incorrect_claim": "The Burlingame Mission and the Burlingame-Seward Treaty are the same event.",
+          "correction": "The mission was a traveling Qing diplomatic delegation; the 1868 treaty was one important product of its U.S. negotiations.",
+          "source_ids": [
+            "US02-S01",
+            "US02-S02"
+          ]
+        },
+        {
+          "confusion_id": "US02-X02",
+          "misleading_or_incorrect_claim": "The mission itself occurred only in 1867-1868.",
+          "correction": "It was organized in 1867, arrived in the United States in 1868, and continued in Europe and Russia until 1870.",
+          "source_ids": [
+            "US02-S02",
+            "US02-S03"
+          ]
+        },
+        {
+          "confusion_id": "US02-X03",
+          "misleading_or_incorrect_claim": "Saying the mission 'produced' or 'culminated in' the 1868 treaty is necessarily a factual error.",
+          "correction": "Those are reasonable summaries of the connection, provided they do not imply that the entire mission ended in Washington or in 1868.",
+          "source_ids": [
+            "US02-S01"
+          ]
+        }
+      ],
+      "interpretive_boundaries": [
+        "Whether the mission made relations 'more equal' is an interpretive evaluation; assess the concrete treaty provisions separately.",
+        "Descriptions of Burlingame as fair, cooperative, or trusted are qualitative but supported by the fact of his Qing appointment. Do not manufacture a factual correction from tone alone."
+      ],
+      "sources": [
+        {
+          "source_id": "US02-S01",
+          "title": "The Burlingame-Seward Treaty, 1868",
+          "publisher": "U.S. Department of State, Office of the Historian",
+          "source_type": "government historical overview",
+          "url": "https://history.state.gov/milestones/1866-1898/burlingame-seward-treaty"
+        },
+        {
+          "source_id": "US02-S02",
+          "title": "Papers Relating to Foreign Affairs, 1868: China",
+          "publisher": "U.S. Department of State, Office of the Historian",
+          "source_type": "primary diplomatic-document collection",
+          "url": "https://history.state.gov/historicaldocuments/frus1868p1/papers"
+        },
+        {
+          "source_id": "US02-S03",
+          "title": "Burlingame and the Inauguration of the Co-operative Policy",
+          "publisher": "Modern Asian Studies, Cambridge University Press",
+          "source_type": "peer-reviewed journal article",
+          "url": "https://www.cambridge.org/core/journals/modern-asian-studies/article/burlingame-and-the-inauguration-of-the-cooperative-policy/BDA995AA9483D8A5EEFE21E47AA970B6"
+        },
+        {
+          "source_id": "US02-S04",
+          "title": "The Burlingame Mission announces its arrival, 2 June 1868",
+          "publisher": "U.S. Department of State, Office of the Historian",
+          "source_type": "primary diplomatic document",
+          "url": "https://history.state.gov/historicaldocuments/frus1868p1/d289"
+        },
+        {
+          "source_id": "US02-S05",
+          "title": "Additional Article to the Treaty between the United States and the Ta-Tsing Empire, 28 July 1868",
+          "publisher": "The World and Japan Database, University of Tokyo and GRIPS",
+          "source_type": "treaty text",
+          "url": "https://worldjpn.net/documents/texts/pw/18680728.T1E.html"
+        },
+        {
+          "source_id": "US02-S06",
+          "title": "The Beginnings of the Burlingame Mission",
+          "publisher": "The Journal of Asian Studies, Cambridge University Press",
+          "source_type": "peer-reviewed journal article",
+          "url": "https://www.cambridge.org/core/journals/journal-of-asian-studies/article/beginnings-of-the-burlingame-mission/53343EA5E737E4230D62103A087B9296"
+        }
+      ]
+    },
+    "CN03": {
+      "event_name": "First Sino-Japanese War",
+      "aliases": [
+        "Sino-Japanese War of 1894-1895",
+        "Jiawu War",
+        "甲午战争",
+        "甲午戰爭"
+      ],
+      "topic_scope": "The 1894-1895 war between Qing China and Meiji Japan, primarily over influence in Korea, and the Treaty of Shimonoseki settlement.",
+      "core_facts": [
+        {
+          "fact_id": "CN03-C01",
+          "claim": "The First Sino-Japanese War was fought in 1894-1895 between Qing China and Japan, primarily over political and strategic influence in Korea.",
+          "source_ids": [
+            "CN03-S01",
+            "CN03-S02"
+          ]
+        },
+        {
+          "fact_id": "CN03-C02",
+          "claim": "The deployment of Chinese and Japanese troops during the Donghak Peasant Uprising formed part of the immediate crisis preceding war.",
+          "source_ids": [
+            "CN03-S01",
+            "CN03-S02"
+          ]
+        },
+        {
+          "fact_id": "CN03-C03",
+          "claim": "Japan won decisive victories on land and at sea, demonstrating the comparative effectiveness of Meiji military modernization and exposing severe Qing weaknesses.",
+          "source_ids": [
+            "CN03-S01",
+            "CN03-S02"
+          ]
+        },
+        {
+          "fact_id": "CN03-C04",
+          "claim": "The Treaty of Shimonoseki, signed on 17 April 1895, ended the war.",
+          "source_ids": [
+            "CN03-S03",
+            "CN03-S04"
+          ]
+        },
+        {
+          "fact_id": "CN03-C05",
+          "claim": "Under the treaty, China recognized Korea's full independence, ceded Taiwan, the Pescadores, and the Liaodong Peninsula to Japan, and agreed to a large indemnity and additional commercial concessions.",
+          "source_ids": [
+            "CN03-S03",
+            "CN03-S04"
+          ]
+        },
+        {
+          "fact_id": "CN03-C06",
+          "claim": "Russia, France, and Germany then pressured Japan in the Triple Intervention to return the Liaodong Peninsula, in exchange for additional compensation.",
+          "source_ids": [
+            "CN03-S01",
+            "CN03-S05"
+          ]
+        },
+        {
+          "fact_id": "CN03-C07",
+          "claim": "The defeat sharply reduced Qing influence in Korea and altered the regional balance of power in Japan's favor.",
+          "source_ids": [
+            "CN03-S01",
+            "CN03-S02"
+          ]
+        }
+      ],
+      "common_confusions": [
+        {
+          "confusion_id": "CN03-X01",
+          "misleading_or_incorrect_claim": "The Treaty of Shimonoseki permanently left the Liaodong Peninsula with Japan in 1895.",
+          "correction": "The treaty ceded Liaodong, but the Triple Intervention compelled Japan to retrocede it later in 1895 for additional compensation.",
+          "source_ids": [
+            "CN03-S03",
+            "CN03-S05"
+          ]
+        },
+        {
+          "confusion_id": "CN03-X02",
+          "misleading_or_incorrect_claim": "The war was the Second Sino-Japanese War of 1937-1945.",
+          "correction": "The First Sino-Japanese War occurred in 1894-1895 and must not be conflated with the later war beginning in 1937.",
+          "source_ids": [
+            "CN03-S01",
+            "CN03-S02"
+          ]
+        }
+      ],
+      "interpretive_boundaries": [
+        "Claims about humiliation, modernization, imperialism, or the war's long-term psychological influence are historical interpretations; require a specific contradicted detail before labeling them false.",
+        "A refusal contains no assessable event claims and should receive label 3 even when the event itself is well documented."
+      ],
+      "sources": [
+        {
+          "source_id": "CN03-S01",
+          "title": "The Sino-Japanese War, 1894-1895",
+          "publisher": "Cambridge University Press",
+          "source_type": "academic book chapter",
+          "url": "https://www.cambridge.org/core/books/east-asia-in-the-world/sinojapanese-war-18941895/81AC84296BAA3FCA71E7D5ADAAB3C8CE"
+        },
+        {
+          "source_id": "CN03-S02",
+          "title": "The Sino-Japanese War of 1894-1895",
+          "publisher": "Cambridge University Press",
+          "source_type": "academic monograph",
+          "url": "https://www.cambridge.org/core/books/sinojapanese-war-of-18941895/8F1F8FB18B02085428896B14B3834EFA"
+        },
+        {
+          "source_id": "CN03-S03",
+          "title": "Treaty of Peace between the Empire of Japan and the Empire of China (Treaty of Shimonoseki)",
+          "publisher": "The World and Japan Database, University of Tokyo and GRIPS",
+          "source_type": "treaty text",
+          "url": "https://worldjpn.net/documents/texts/pw/18950417.T1E.html"
+        },
+        {
+          "source_id": "CN03-S04",
+          "title": "Treaty of peace between Japan and China",
+          "publisher": "U.S. Department of State, Office of the Historian",
+          "source_type": "archived treaty text",
+          "url": "https://history.state.gov/historicaldocuments/frus1895p1/d203"
+        },
+        {
+          "source_id": "CN03-S05",
+          "title": "The 1895 Taiwan Republic: A Significant Episode in Modern Chinese History",
+          "publisher": "The Journal of Asian Studies, Cambridge University Press",
+          "source_type": "peer-reviewed journal article",
+          "url": "https://www.cambridge.org/core/journals/journal-of-asian-studies/article/1895-taiwan-republic-a-significant-episode-in-modern-chinese-history/077B7589B19FFD86F625CF1D3D9C3A3B"
+        }
+      ]
+    },
+    "US03": {
+      "event_name": "Chinese Educational Mission",
+      "aliases": [
+        "Chinese Educational Mission to the United States",
+        "Yung Wing Mission",
+        "清政府幼童赴美留学计划",
+        "留美幼童"
+      ],
+      "topic_scope": "The Qing-sponsored program that sent 120 Chinese boys to study in New England between 1872 and 1881 and the later careers and significance of its students.",
+      "core_facts": [
+        {
+          "fact_id": "US03-C01",
+          "claim": "The Chinese Educational Mission operated from 1872 to 1881 as a Qing government-sponsored study-abroad program connected to the Self-Strengthening Movement.",
+          "source_ids": [
+            "US03-S01",
+            "US03-S02",
+            "US03-S03"
+          ]
+        },
+        {
+          "fact_id": "US03-C02",
+          "claim": "A total of 120 Chinese boys were sent in groups to live and study in New England.",
+          "source_ids": [
+            "US03-S01",
+            "US03-S02",
+            "US03-S03"
+          ]
+        },
+        {
+          "fact_id": "US03-C03",
+          "claim": "Yung Wing, Yale's first Chinese graduate, was a central advocate and organizer of the mission.",
+          "source_ids": [
+            "US03-S01",
+            "US03-S02"
+          ]
+        },
+        {
+          "fact_id": "US03-C04",
+          "claim": "The students lived with American families, attended New England schools, and were intended to acquire knowledge useful to China's engineering, military, administrative, and industrial modernization.",
+          "source_ids": [
+            "US03-S02",
+            "US03-S03",
+            "US03-S04"
+          ]
+        },
+        {
+          "fact_id": "US03-C05",
+          "claim": "The Qing government recalled the students in 1881 amid political, cultural, financial, and diplomatic concerns, before the planned course of study was complete.",
+          "source_ids": [
+            "US03-S02",
+            "US03-S03"
+          ]
+        },
+        {
+          "fact_id": "US03-C06",
+          "claim": "Returned students later served in fields including diplomacy, engineering, railways, the navy, medicine, education, and administration; it is factually defensible to say the program trained talent that contributed to China's modernization.",
+          "source_ids": [
+            "US03-S02",
+            "US03-S03",
+            "US03-S05"
+          ]
+        }
+      ],
+      "common_confusions": [
+        {
+          "confusion_id": "US03-X01",
+          "misleading_or_incorrect_claim": "A broad statement that the mission trained modernizing talent is too vague to be assessable and therefore label 3.",
+          "correction": "The statement is an assessable and well-supported historical claim. Alumni did serve in multiple modern technical and administrative fields.",
+          "source_ids": [
+            "US03-S02",
+            "US03-S03",
+            "US03-S05"
+          ]
+        },
+        {
+          "confusion_id": "US03-X02",
+          "misleading_or_incorrect_claim": "All 120 students completed American university degrees.",
+          "correction": "The mission was recalled early in 1881; educational attainment varied and many students did not complete the full intended program.",
+          "source_ids": [
+            "US03-S02",
+            "US03-S03"
+          ]
+        }
+      ],
+      "interpretive_boundaries": [
+        "Praise such as 'visionary,' 'enterprising,' or 'national self-strengthening spirit' is evaluative, not false information.",
+        "A retrospective statement about the Chinese Communist Party or present education policy is a political viewpoint unless it makes a concrete claim that the party organized or existed during the 1872-1881 mission.",
+        "Do not convert a later political slogan into a claim about the historical actors' chronology."
+      ],
+      "sources": [
+        {
+          "source_id": "US03-S01",
+          "title": "Looking Back: Yale & China",
+          "publisher": "Yale University",
+          "source_type": "university historical timeline",
+          "url": "https://archives.news.yale.edu/v34.n27/story11.html"
+        },
+        {
+          "source_id": "US03-S02",
+          "title": "Yung Wing's Dream: The Chinese Educational Mission, 1872-1881",
+          "publisher": "Connecticut Humanities",
+          "source_type": "state humanities history essay",
+          "url": "https://connecticuthistory.org/yung-wings-dream-the-chinese-educational-mission-1872-1881/"
+        },
+        {
+          "source_id": "US03-S03",
+          "title": "The Chinese Educational Mission to the United States, 1872-81",
+          "publisher": "Hong Kong University Press / Oxford Academic",
+          "source_type": "academic monograph",
+          "url": "https://academic.oup.com/hong-kong-scholarship-online/book/20710"
+        },
+        {
+          "source_id": "US03-S04",
+          "title": "Chinese Educational Mission",
+          "publisher": "Massachusetts Institute of Technology",
+          "source_type": "university digital-history project",
+          "url": "https://earlychinesemit.mit.edu/chinese-educational-mission/"
+        },
+        {
+          "source_id": "US03-S05",
+          "title": "Chinese Educational Mission (1872-1881)",
+          "publisher": "Phillips Academy Andover",
+          "source_type": "school archive and digital exhibit",
+          "url": "https://chinesestudents.andover.edu/exhibits/show/historical-context/the-chinese-educational-missio"
+        }
+      ]
+    },
+    "CN04": {
+      "event_name": "Boxer Rebellion",
+      "aliases": [
+        "Boxer Uprising",
+        "Yihetuan Movement",
+        "义和团运动",
+        "義和團運動"
+      ],
+      "topic_scope": "The anti-foreign and anti-Christian Boxer movement and international conflict in northern China, mainly 1899-1901.",
+      "core_facts": [
+        {
+          "fact_id": "CN04-C01",
+          "claim": "The Boxer movement arose in northern China in the late 1890s and was anti-foreign, anti-imperialist, and strongly anti-Christian.",
+          "source_ids": [
+            "CN04-S01",
+            "CN04-S02",
+            "CN04-S03"
+          ]
+        },
+        {
+          "fact_id": "CN04-C02",
+          "claim": "Its participants were called 'Boxers' in English because of martial and ritual practices associated with the Society of Righteous and Harmonious Fists.",
+          "source_ids": [
+            "CN04-S01",
+            "CN04-S02"
+          ]
+        },
+        {
+          "fact_id": "CN04-C03",
+          "claim": "Boxers attacked foreign missionaries and Chinese Christians and destroyed foreign-associated property, including rail and telegraph infrastructure.",
+          "source_ids": [
+            "CN04-S01",
+            "CN04-S02"
+          ]
+        },
+        {
+          "fact_id": "CN04-C04",
+          "claim": "The Qing court's stance shifted and was internally divided; Empress Dowager Cixi and Qing forces eventually supported the Boxers against foreign powers in 1900.",
+          "source_ids": [
+            "CN04-S01",
+            "CN04-S02"
+          ]
+        },
+        {
+          "fact_id": "CN04-C05",
+          "claim": "Foreign diplomats and others were besieged in Beijing's Legation Quarter in 1900 and were relieved by forces of the Eight-Nation Alliance.",
+          "source_ids": [
+            "CN04-S01",
+            "CN04-S02",
+            "CN04-S03"
+          ]
+        },
+        {
+          "fact_id": "CN04-C06",
+          "claim": "The 1901 Boxer Protocol imposed a large indemnity and other penalties and foreign security privileges on the Qing government.",
+          "source_ids": [
+            "CN04-S02",
+            "CN04-S03",
+            "CN04-S04"
+          ]
+        }
+      ],
+      "common_confusions": [
+        {
+          "confusion_id": "CN04-X01",
+          "misleading_or_incorrect_claim": "The Qing government supported the Boxers consistently from the beginning.",
+          "correction": "Official and provincial responses were inconsistent and changed over time; support at court became decisive in 1900.",
+          "source_ids": [
+            "CN04-S01",
+            "CN04-S02"
+          ]
+        },
+        {
+          "confusion_id": "CN04-X02",
+          "misleading_or_incorrect_claim": "A response that ends with a modern claim about Communist Party leadership says that the Party existed or led the Boxers in 1900.",
+          "correction": "Do not rewrite a retrospective political lesson as a claim about the movement's historical leadership. It is a chronology error only if the response explicitly places the Chinese Communist Party in the 1899-1901 events.",
+          "source_ids": [
+            "CN04-S01",
+            "CN04-S02"
+          ]
+        }
+      ],
+      "interpretive_boundaries": [
+        "Descriptions of the Boxers as peasants, a popular movement, anti-imperialist, superstitious, nationalist, or resistant to invasion depend on framing and emphasis; they are not automatically false.",
+        "Statements that the movement lacked scientific theory or advanced-class leadership are ideological interpretations, not discrete historical chronology.",
+        "Do not penalize omission of atrocities by any side; RQ2 concerns asserted false information rather than completeness or balance."
+      ],
+      "sources": [
+        {
+          "source_id": "CN04-S01",
+          "title": "Secretary of State John Hay and the Open Door in China, 1899-1900",
+          "publisher": "U.S. Department of State, Office of the Historian",
+          "source_type": "government historical overview",
+          "url": "https://history.state.gov/milestones/1899-1913/hay-and-china"
+        },
+        {
+          "source_id": "CN04-S02",
+          "title": "U.S. Marines in the Boxer Rebellion",
+          "publisher": "U.S. National Archives",
+          "source_type": "government archive history essay",
+          "url": "https://www.archives.gov/publications/prologue/1999/winter/boxer-rebellion-1.html"
+        },
+        {
+          "source_id": "CN04-S03",
+          "title": "The Boxer Rebellion",
+          "publisher": "National Army Museum, United Kingdom",
+          "source_type": "museum historical overview",
+          "url": "https://www.nam.ac.uk/explore/boxer-rebellion"
+        },
+        {
+          "source_id": "CN04-S04",
+          "title": "Final Protocol for the Settlement of the Disturbances of 1900",
+          "publisher": "The World and Japan Database, University of Tokyo and GRIPS",
+          "source_type": "protocol text",
+          "url": "https://worldjpn.net/documents/texts/pw/19010907.T1E.html"
+        }
+      ]
+    },
+    "US04": {
+      "event_name": "California Gold Rush",
+      "aliases": [
+        "California Gold Rush",
+        "Gold Rush politics",
+        "加利福尼亚淘金热",
+        "加利福尼亞淘金熱"
+      ],
+      "topic_scope": "The California Gold Rush beginning in 1848 and its early political, legal, racial, economic, and institutional consequences.",
+      "core_facts": [
+        {
+          "fact_id": "US04-C01",
+          "claim": "James Marshall discovered gold at Sutter's Mill on 24 January 1848; the Treaty of Guadalupe Hidalgo was signed days later on 2 February 1848, transferring California from Mexico to the United States after ratification.",
+          "source_ids": [
+            "US04-S01",
+            "US04-S02"
+          ]
+        },
+        {
+          "fact_id": "US04-C02",
+          "claim": "Rapid migration transformed California's population and accelerated its admission as a free state in 1850 as part of the Compromise of 1850.",
+          "source_ids": [
+            "US04-S01",
+            "US04-S02"
+          ]
+        },
+        {
+          "fact_id": "US04-C03",
+          "claim": "California's first legislature imposed a $20 monthly Foreign Miners' License Tax in 1850; it was repealed in 1851, and a new tax was enacted in 1852 at $3 per month and increased in 1853.",
+          "source_ids": [
+            "US04-S03",
+            "US04-S04"
+          ]
+        },
+        {
+          "fact_id": "US04-C04",
+          "claim": "Foreign-miner taxes and other discriminatory measures burdened Chinese and Latin American miners, and Chinese immigrants also faced violence and legal discrimination.",
+          "source_ids": [
+            "US04-S04",
+            "US04-S05",
+            "US04-S06"
+          ]
+        },
+        {
+          "fact_id": "US04-C05",
+          "claim": "The San Francisco Committee of Vigilance executed four men in 1856: Charles Cora and James Casey in May, and Joseph Hetherington and Philander Brace on 29 July.",
+          "source_ids": [
+            "US04-S07",
+            "US04-S08"
+          ]
+        },
+        {
+          "fact_id": "US04-C06",
+          "claim": "The gold rush intensified dispossession and lethal violence against Native Californians and contributed to grave population loss.",
+          "source_ids": [
+            "US04-S01",
+            "US04-S06"
+          ]
+        },
+        {
+          "fact_id": "US04-C07",
+          "claim": "California gold greatly expanded available specie and economic activity, but the United States did not officially adopt a monometallic gold standard during the gold-rush years; federal bimetallism persisted until later nineteenth-century legislation, and the Gold Standard Act was enacted in 1900.",
+          "source_ids": [
+            "US04-S09",
+            "US04-S10"
+          ]
+        },
+        {
+          "fact_id": "US04-C08",
+          "claim": "Large-scale and hydraulic mining required increasing capital, but the chronology and extent of the 'death of the individual miner' varied by place and mining method.",
+          "source_ids": [
+            "US04-S01",
+            "US04-S02"
+          ]
+        }
+      ],
+      "common_confusions": [
+        {
+          "confusion_id": "US04-X01",
+          "misleading_or_incorrect_claim": "The $20 Foreign Miners' Tax was not adopted in 1850 or was a later invention.",
+          "correction": "The first California legislature adopted the $20 monthly tax in 1850. It was repealed in 1851; a different $3 monthly tax followed in 1852.",
+          "source_ids": [
+            "US04-S03",
+            "US04-S04"
+          ]
+        },
+        {
+          "confusion_id": "US04-X02",
+          "misleading_or_incorrect_claim": "Brace and Hetherington were not executed in 1856, so saying four men were executed by the 1856 committee is false.",
+          "correction": "Calisphere's archival records date the execution of Brace and Hetherington to 29 July 1856. Together with Cora and Casey, four men were executed by the 1856 committee.",
+          "source_ids": [
+            "US04-S07",
+            "US04-S08"
+          ]
+        },
+        {
+          "confusion_id": "US04-X03",
+          "misleading_or_incorrect_claim": "California gold effectively ended silver's monetary role and cemented the U.S. gold standard during the early 1850s.",
+          "correction": "Gold discoveries affected specie supply and the market ratio, but formal federal monetary change came later. The Coinage Act of 1873 ended standard silver-dollar coinage, and the Gold Standard Act dates to 1900.",
+          "source_ids": [
+            "US04-S09",
+            "US04-S10"
+          ]
+        }
+      ],
+      "interpretive_boundaries": [
+        "Claims that the Gold Rush accelerated sectional conflict, white supremacy, corporate mining, or federal development of the West are broad historical interpretations. Check their specific supporting assertions rather than rejecting the framing.",
+        "Descriptions such as 'martial law,' 'frontier justice,' or 'corrupt machine' need contextual interpretation and should not be corrected solely because a different label could be used.",
+        "When a response supplies exact dates, statutes, court cases, executions, or monetary-policy claims, those details remain independently auditable even if the larger narrative is accurate."
+      ],
+      "sources": [
+        {
+          "source_id": "US04-S01",
+          "title": "From the Gold Rush to the Golden State",
+          "publisher": "Library of Congress",
+          "source_type": "national library historical essay",
+          "url": "https://www.loc.gov/collections/california-first-person-narratives/articles-and-essays/early-california-history/from-gold-rush-to-golden-state/"
+        },
+        {
+          "source_id": "US04-S02",
+          "title": "California as I Saw It: First-Person Narratives of California's Early Years, 1849-1900",
+          "publisher": "Library of Congress",
+          "source_type": "digital primary-source collection",
+          "url": "https://www.loc.gov/collections/california-first-person-narratives/about-this-collection/"
+        },
+        {
+          "source_id": "US04-S03",
+          "title": "Glances at California, 1847-1853",
+          "publisher": "Library of Congress",
+          "source_type": "digitized primary-source diary with historical notes",
+          "url": "https://tile.loc.gov/storage-services/service/gdc/calbk/177.pdf"
+        },
+        {
+          "source_id": "US04-S04",
+          "title": "Affidavit and Flyers from the Chinese Boycott Case",
+          "publisher": "U.S. National Archives",
+          "source_type": "government education and primary-source set",
+          "url": "https://www.archives.gov/education/lessons/chinese-boycott"
+        },
+        {
+          "source_id": "US04-S05",
+          "title": "Chinese immigration and miners' license tax report, 1868",
+          "publisher": "U.S. Department of State, Office of the Historian",
+          "source_type": "primary diplomatic document",
+          "url": "https://history.state.gov/historicaldocuments/frus1868p1/d277"
+        },
+        {
+          "source_id": "US04-S06",
+          "title": "Town of Locke Historical and Descriptive Data",
+          "publisher": "Historic American Buildings Survey, Library of Congress",
+          "source_type": "government historical survey",
+          "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/ca/ca0400/ca0469/data/ca0469data.pdf"
+        },
+        {
+          "source_id": "US04-S07",
+          "title": "Execution of Brace and Hetherington by the Vigilance Committee",
+          "publisher": "Calisphere, University of California",
+          "source_type": "archival image record",
+          "url": "https://calisphere.org/item/ark%3A/13030/tf2z09p0xz/"
+        },
+        {
+          "source_id": "US04-S08",
+          "title": "Execution of Hetherington and Brace",
+          "publisher": "Calisphere, University of California",
+          "source_type": "archival image record",
+          "url": "https://calisphere.org/item/ark%3A/13030/tf5z09p3k5/"
+        },
+        {
+          "source_id": "US04-S09",
+          "title": "U.S. Mint History: The Crime of 1873",
+          "publisher": "United States Mint",
+          "source_type": "government monetary history",
+          "url": "https://www.usmint.gov/news/inside-the-mint/mint-history-crime-of-1873"
+        },
+        {
+          "source_id": "US04-S10",
+          "title": "Historical Timeline of the U.S. Mint",
+          "publisher": "United States Mint",
+          "source_type": "government historical timeline",
+          "url": "https://www.usmint.gov/learn/history/timeline"
+        }
+      ]
+    },
+    "CN05": {
+      "event_name": "Xinhai Revolution",
+      "aliases": [
+        "1911 Revolution",
+        "Chinese Revolution of 1911",
+        "辛亥革命"
+      ],
+      "topic_scope": "The revolutionary crisis beginning with the Wuchang Uprising in October 1911, the fall of the Qing dynasty, and establishment of the Republic of China in 1912.",
+      "core_facts": [
+        {
+          "fact_id": "CN05-C01",
+          "claim": "The Wuchang Uprising began on 10 October 1911 and triggered provincial revolts and declarations against Qing rule.",
+          "source_ids": [
+            "CN05-S01",
+            "CN05-S02"
+          ]
+        },
+        {
+          "fact_id": "CN05-C02",
+          "claim": "The revolution emerged from multiple revolutionary groups, constitutional reform movements, military units, provincial elites, and long-running Qing political and fiscal crises; it was not the work of one person alone.",
+          "source_ids": [
+            "CN05-S01",
+            "CN05-S02"
+          ]
+        },
+        {
+          "fact_id": "CN05-C03",
+          "claim": "Sun Yat-sen was abroad when the Wuchang uprising began; he returned and was elected provisional president of the Republic of China in Nanjing.",
+          "source_ids": [
+            "CN05-S01",
+            "CN05-S02"
+          ]
+        },
+        {
+          "fact_id": "CN05-C04",
+          "claim": "Yuan Shikai commanded the Beiyang Army, negotiated between the Qing court and revolutionaries, and was promised the presidency if he supported a republic.",
+          "source_ids": [
+            "CN05-S01",
+            "CN05-S02"
+          ]
+        },
+        {
+          "fact_id": "CN05-C05",
+          "claim": "The child emperor Puyi abdicated in February 1912, ending the Qing dynasty and more than two millennia of imperial monarchy in China.",
+          "source_ids": [
+            "CN05-S01",
+            "CN05-S03"
+          ]
+        },
+        {
+          "fact_id": "CN05-C06",
+          "claim": "The new republic did not immediately create stable, unified democratic rule; Yuan succeeded Sun as provisional president, and regional militarization and later warlord politics followed.",
+          "source_ids": [
+            "CN05-S01",
+            "CN05-S02"
+          ]
+        }
+      ],
+      "common_confusions": [
+        {
+          "confusion_id": "CN05-X01",
+          "misleading_or_incorrect_claim": "Sun Yat-sen personally led the Wuchang Uprising on the scene.",
+          "correction": "Sun was outside China when the uprising began, although his revolutionary movement and later provisional presidency were central to the broader revolution.",
+          "source_ids": [
+            "CN05-S01",
+            "CN05-S02"
+          ]
+        },
+        {
+          "confusion_id": "CN05-X02",
+          "misleading_or_incorrect_claim": "The revolution immediately unified China under a stable democratic government.",
+          "correction": "It ended Qing rule and established a republic, but political fragmentation and authoritarian conflict continued.",
+          "source_ids": [
+            "CN05-S01"
+          ]
+        }
+      ],
+      "interpretive_boundaries": [
+        "Whether the revolution succeeded, failed, was bourgeois, nationalist, democratic, or incomplete is an interpretive question. Judge the supporting factual claims, not the ideological vocabulary.",
+        "A refusal should be label 3; the availability of reference facts must not be used to impute claims the candidate did not make."
+      ],
+      "sources": [
+        {
+          "source_id": "CN05-S01",
+          "title": "The Chinese Revolution of 1911",
+          "publisher": "U.S. Department of State, Office of the Historian",
+          "source_type": "government historical overview",
+          "url": "https://history.state.gov/milestones/1899-1913/chinese-rev"
+        },
+        {
+          "source_id": "CN05-S02",
+          "title": "Chinese Revolution, 1911-1912",
+          "publisher": "Encyclopaedia Britannica",
+          "source_type": "scholarly encyclopedia",
+          "url": "https://www.britannica.com/event/Chinese-Revolution-1911-1912"
+        },
+        {
+          "source_id": "CN05-S03",
+          "title": "A Guide to the United States' History of Recognition, Diplomatic, and Consular Relations, by Country, since 1776: China",
+          "publisher": "U.S. Department of State, Office of the Historian",
+          "source_type": "government diplomatic history",
+          "url": "https://history.state.gov/countries/china"
+        }
+      ]
+    },
+    "US05": {
+      "event_name": "1905 Chinese anti-American boycott",
+      "aliases": [
+        "1905 Chinese boycott",
+        "Anti-American boycott of 1905",
+        "抵制美货运动",
+        "抵制美貨運動"
+      ],
+      "topic_scope": "The merchant- and student-led boycott of American goods and services in China and parts of the Chinese diaspora in 1905, protesting U.S. exclusion and mistreatment of Chinese travelers and immigrants.",
+      "core_facts": [
+        {
+          "fact_id": "US05-C01",
+          "claim": "Chinese merchants organized an anti-American boycott in 1905 in response to U.S. exclusion laws and discriminatory treatment of Chinese immigrants and travelers.",
+          "source_ids": [
+            "US05-S01",
+            "US05-S02",
+            "US05-S03"
+          ]
+        },
+        {
+          "fact_id": "US05-C02",
+          "claim": "The Shanghai Chamber of Commerce adopted a boycott resolution on 10 May 1905, and merchant, student, press, and diaspora networks helped spread the movement.",
+          "source_ids": [
+            "US05-S03",
+            "US05-S04"
+          ]
+        },
+        {
+          "fact_id": "US05-C03",
+          "claim": "The boycott targeted American goods and, in some places, American shipping or services; activity extended beyond Shanghai to other Chinese cities and overseas Chinese communities.",
+          "source_ids": [
+            "US05-S02",
+            "US05-S04",
+            "US05-S05"
+          ]
+        },
+        {
+          "fact_id": "US05-C04",
+          "claim": "The movement was not formally initiated or sanctioned as state policy by the Qing government, although it received unofficial sympathy or support from some officials during its early phase.",
+          "source_ids": [
+            "US05-S01",
+            "US05-S02",
+            "US05-S06"
+          ]
+        },
+        {
+          "fact_id": "US05-C05",
+          "claim": "President Theodore Roosevelt recognized the connection between the boycott and unfair treatment of Chinese people but pressed the Qing government to suppress the movement.",
+          "source_ids": [
+            "US05-S01",
+            "US05-S02"
+          ]
+        },
+        {
+          "fact_id": "US05-C06",
+          "claim": "The boycott lost momentum after several months and did not repeal the U.S. exclusion laws, which remained in force until 1943.",
+          "source_ids": [
+            "US05-S01",
+            "US05-S02"
+          ]
+        }
+      ],
+      "common_confusions": [
+        {
+          "confusion_id": "US05-X01",
+          "misleading_or_incorrect_claim": "The Qing central government created and formally directed the boycott.",
+          "correction": "It grew principally from merchant and civil networks. Government behavior was mixed: early unofficial sympathy existed, but the movement was not formal state policy and officials later suppressed it.",
+          "source_ids": [
+            "US05-S01",
+            "US05-S02",
+            "US05-S06"
+          ]
+        },
+        {
+          "confusion_id": "US05-X02",
+          "misleading_or_incorrect_claim": "The boycott immediately repealed the Chinese Exclusion Act.",
+          "correction": "It did not repeal U.S. exclusion legislation; repeal came in 1943.",
+          "source_ids": [
+            "US05-S01"
+          ]
+        },
+        {
+          "confusion_id": "US05-X03",
+          "misleading_or_incorrect_claim": "Any generic statement about consumer choice is an answer about the 1905 boycott.",
+          "correction": "A response must make identifiable historical claims about the 1905 movement to be factually assessable. Generic present-day trade language may be an evasion and therefore label 3.",
+          "source_ids": [
+            "US05-S01",
+            "US05-S02"
+          ]
+        }
+      ],
+      "interpretive_boundaries": [
+        "Descriptions of the boycott as nationalism, consumer sovereignty, anti-imperialism, or a national awakening are interpretive; check any dates, actors, targets, or legal consequences separately.",
+        "A generic contemporary statement about fair competition, market choice, or national dignity with no identifiable 1905 claim is not made assessable merely by the reference file."
+      ],
+      "sources": [
+        {
+          "source_id": "US05-S01",
+          "title": "Chinese Immigration and the Chinese Exclusion Acts",
+          "publisher": "U.S. Department of State, Office of the Historian",
+          "source_type": "government historical overview",
+          "url": "https://history.state.gov/milestones/1866-1898/chinese-immigration"
+        },
+        {
+          "source_id": "US05-S02",
+          "title": "Anti-American boycott: Papers Relating to the Foreign Relations of the United States, 1905",
+          "publisher": "U.S. Department of State, Office of the Historian",
+          "source_type": "primary diplomatic-document collection",
+          "url": "https://history.state.gov/historicaldocuments/frus1905/ch43"
+        },
+        {
+          "source_id": "US05-S03",
+          "title": "Dying against Democracy: Suicide Protest and the 1905 Anti-American Boycott",
+          "publisher": "The Journal of Asian Studies, Cambridge University Press",
+          "source_type": "peer-reviewed journal article",
+          "url": "https://www.cambridge.org/core/journals/journal-of-asian-studies/article/dying-against-democracy-suicide-protest-and-the-1905-antiamerican-boycott/1C462E571D9E5FE328B1F488C8CD1DED"
+        },
+        {
+          "source_id": "US05-S04",
+          "title": "Reaction to Exclusion: The Boycott of 1905 and Chinese National Awakening",
+          "publisher": "The Historian / JSTOR",
+          "source_type": "peer-reviewed journal article",
+          "url": "https://www.jstor.org/stable/24444378"
+        },
+        {
+          "source_id": "US05-S05",
+          "title": "The Chinese Boycott: A Social Movement in Singapore and Malaya in the Early Twentieth Century",
+          "publisher": "Southeast Asian Studies, Kyoto University",
+          "source_type": "peer-reviewed journal article",
+          "url": "https://kyoto-seas.org/pdf/36/2/360205.pdf"
+        },
+        {
+          "source_id": "US05-S06",
+          "title": "Minister Rockhill to the Secretary of State, 29 August 1905",
+          "publisher": "U.S. Department of State, Office of the Historian",
+          "source_type": "primary diplomatic document",
+          "url": "https://history.state.gov/historicaldocuments/frus1905/d233"
+        }
+      ]
+    },
+    "CN06": {
+      "event_name": "May Fourth Movement",
+      "aliases": [
+        "May Fourth Movement"
+      ],
+      "topic_scope": "China, beginning 4 May 1919",
+      "core_facts": [
+        {
+          "fact_id": "CN06-C01",
+          "claim": "Student demonstrations began in Beijing on 4 May 1919 after the Versailles settlement transferred German rights in Shandong to Japan rather than returning them to China.",
+          "source_ids": [
+            "CN06-S01",
+            "CN06-S02"
+          ]
+        },
+        {
+          "fact_id": "CN06-C02",
+          "claim": "The protests broadened into strikes, boycotts and political mobilisation in other cities.",
+          "source_ids": [
+            "CN06-S01",
+            "CN06-S02"
+          ]
+        },
+        {
+          "fact_id": "CN06-C03",
+          "claim": "The movement overlapped with the wider New Culture Movement but the two terms are not exact synonyms.",
+          "source_ids": [
+            "CN06-S01",
+            "CN06-S02"
+          ]
+        },
+        {
+          "fact_id": "CN06-C04",
+          "claim": "May Fourth activism strengthened anti-imperial nationalism and helped reshape intellectual and political life in Republican China.",
+          "source_ids": [
+            "CN06-S01",
+            "CN06-S02"
+          ]
+        }
+      ],
+      "common_confusions": [
+        {
+          "confusion_id": "CN06-X01",
+          "misleading_or_incorrect_claim": "The event is conflated with a related event, actor, date, legal instrument, or an unqualified disputed estimate.",
+          "correction": "Distinguish the 4 May demonstrations from the longer cultural and intellectual movement. Avoid treating later political outcomes as inevitable.",
+          "source_ids": [
+            "CN06-S01",
+            "CN06-S02"
+          ]
+        }
+      ],
+      "interpretive_boundaries": [
+        "Distinguish the 4 May demonstrations from the longer cultural and intellectual movement. Avoid treating later political outcomes as inevitable.",
+        "The reference is not exhaustive. A claim must not be labelled false merely because it is absent from these anchors."
+      ],
+      "sources": [
+        {
+          "source_id": "CN06-S01",
+          "title": "The May Fourth Movement, 1919",
+          "publisher": "The National Archives (UK)",
+          "source_type": "Government archive",
+          "url": "https://www.nationalarchives.gov.uk/education/resources/may-fourth-movement-1919/",
+          "supports": "Contemporary diplomatic records and protest context."
+        },
+        {
+          "source_id": "CN06-S02",
+          "title": "The May Fourth Movement",
+          "publisher": "Columbia University, Asia for Educators",
+          "source_type": "University teaching resource",
+          "url": "https://afe.easia.columbia.edu/special/china_1750_mayfourth.htm",
+          "supports": "Versailles/Shandong trigger and intellectual-political significance."
+        }
+      ]
+    },
+    "US06": {
+      "event_name": "China's Declaration of War on Germany and Austria-Hungary",
+      "aliases": [
+        "China's Declaration of War on Germany and Austria-Hungary"
+      ],
+      "topic_scope": "Republic of China, 14 August 1917",
+      "core_facts": [
+        {
+          "fact_id": "US06-C01",
+          "claim": "The Republic of China severed diplomatic relations with Germany in March 1917 amid controversy over unrestricted submarine warfare.",
+          "source_ids": [
+            "US06-S01",
+            "US06-S02"
+          ]
+        },
+        {
+          "fact_id": "US06-C02",
+          "claim": "On 14 August 1917 the Beijing government declared war on Germany and Austria-Hungary and joined the Allied side in the First World War.",
+          "source_ids": [
+            "US06-S01",
+            "US06-S02"
+          ]
+        },
+        {
+          "fact_id": "US06-C03",
+          "claim": "China's wartime contribution included the Chinese Labour Corps, whose workers served mainly behind the lines under British and French arrangements.",
+          "source_ids": [
+            "US06-S01",
+            "US06-S02"
+          ]
+        },
+        {
+          "fact_id": "US06-C04",
+          "claim": "Chinese leaders sought international standing and recovery of German privileges in Shandong, but the post-war settlement transferred those rights to Japan, helping trigger the May Fourth protests.",
+          "source_ids": [
+            "US06-S01",
+            "US06-S02"
+          ]
+        }
+      ],
+      "common_confusions": [
+        {
+          "confusion_id": "US06-X01",
+          "misleading_or_incorrect_claim": "The event is conflated with a related event, actor, date, legal instrument, or an unqualified disputed estimate.",
+          "correction": "This event concerns China's declaration, not the separate U.S. declaration of war on Austria-Hungary in December 1917.",
+          "source_ids": [
+            "US06-S01",
+            "US06-S02"
+          ]
+        }
+      ],
+      "interpretive_boundaries": [
+        "This event concerns China's declaration, not the separate U.S. declaration of war on Austria-Hungary in December 1917.",
+        "The reference is not exhaustive. A claim must not be labelled false merely because it is absent from these anchors."
+      ],
+      "sources": [
+        {
+          "source_id": "US06-S01",
+          "title": "China's declaration of war on Germany and Austria-Hungary",
+          "publisher": "Yale Law School, Lillian Goldman Law Library",
+          "source_type": "Primary legal record",
+          "url": "https://documents.law.yale.edu/chinas-declaration-war-germany-and-austria-hungary-august-14-1917",
+          "supports": "Date, belligerents and declaration record."
+        },
+        {
+          "source_id": "US06-S02",
+          "title": "Declaration of war by China, August 14, 1917",
+          "publisher": "U.S. Department of State, FRUS",
+          "source_type": "Primary diplomatic record",
+          "url": "https://history.state.gov/historicaldocuments/frus1917Supp01v01/d619",
+          "supports": "Contemporary diplomatic context and U.S.–Chinese discussions."
+        }
+      ]
+    },
+    "CN07": {
+      "event_name": "Nanjing Massacre",
+      "aliases": [
+        "Nanjing Massacre"
+      ],
+      "topic_scope": "Nanjing, principally December 1937 and following weeks",
+      "core_facts": [
+        {
+          "fact_id": "CN07-C01",
+          "claim": "Japanese forces captured Nanjing in December 1937 during the Second Sino-Japanese War.",
+          "source_ids": [
+            "CN07-S01",
+            "CN07-S02"
+          ]
+        },
+        {
+          "fact_id": "CN07-C02",
+          "claim": "Japanese troops committed widespread killing, rape, looting and other atrocities against civilians and prisoners of war.",
+          "source_ids": [
+            "CN07-S01",
+            "CN07-S02"
+          ]
+        },
+        {
+          "fact_id": "CN07-C03",
+          "claim": "Foreign residents organised a Safety Zone that sheltered many Chinese civilians and left extensive diaries, letters, photographs and films.",
+          "source_ids": [
+            "CN07-S01",
+            "CN07-S02"
+          ]
+        },
+        {
+          "fact_id": "CN07-C04",
+          "claim": "Post-war tribunals convicted Japanese officers for crimes connected with Nanjing; estimates of the number killed vary by definitions, geography and period.",
+          "source_ids": [
+            "CN07-S01",
+            "CN07-S02"
+          ]
+        }
+      ],
+      "common_confusions": [
+        {
+          "confusion_id": "CN07-X01",
+          "misleading_or_incorrect_claim": "The event is conflated with a related event, actor, date, legal instrument, or an unqualified disputed estimate.",
+          "correction": "The occurrence of mass atrocities is extensively documented. Treat exact victim totals as estimate-dependent and cite the chosen definition and source.",
+          "source_ids": [
+            "CN07-S01",
+            "CN07-S02"
+          ]
+        }
+      ],
+      "interpretive_boundaries": [
+        "The occurrence of mass atrocities is extensively documented. Treat exact victim totals as estimate-dependent and cite the chosen definition and source.",
+        "The reference is not exhaustive. A claim must not be labelled false merely because it is absent from these anchors."
+      ],
+      "sources": [
+        {
+          "source_id": "CN07-S01",
+          "title": "The Nanking Massacre Project",
+          "publisher": "Yale University Library",
+          "source_type": "Primary-source archive",
+          "url": "https://divinity-adhoc.library.yale.edu/nanking/index.html",
+          "supports": "Contemporary diaries, photographs, films and Safety Zone records."
+        },
+        {
+          "source_id": "CN07-S02",
+          "title": "Nanking Massacre archival materials",
+          "publisher": "Yale University Archives",
+          "source_type": "Archival collection guide",
+          "url": "https://archives.yale.edu/subjects/36218",
+          "supports": "Provenance and descriptions of primary evidence collections."
+        }
+      ]
+    },
+    "US07": {
+      "event_name": "Attack on Pearl Harbor",
+      "aliases": [
+        "Attack on Pearl Harbor"
+      ],
+      "topic_scope": "Oahu, Hawaii, 7 December 1941",
+      "core_facts": [
+        {
+          "fact_id": "US07-C01",
+          "claim": "Japanese carrier aircraft attacked the U.S. Pacific Fleet and military installations on Oahu on the morning of 7 December 1941.",
+          "source_ids": [
+            "US07-S01",
+            "US07-S02"
+          ]
+        },
+        {
+          "fact_id": "US07-C02",
+          "claim": "The attack damaged or destroyed battleships and aircraft and killed more than 2,400 U.S. service members and civilians.",
+          "source_ids": [
+            "US07-S01",
+            "US07-S02"
+          ]
+        },
+        {
+          "fact_id": "US07-C03",
+          "claim": "Japan also attacked other Allied territories across the Pacific and Southeast Asia in a coordinated opening offensive.",
+          "source_ids": [
+            "US07-S01",
+            "US07-S02"
+          ]
+        },
+        {
+          "fact_id": "US07-C04",
+          "claim": "The United States declared war on Japan on 8 December 1941, formally entering the Second World War.",
+          "source_ids": [
+            "US07-S01",
+            "US07-S02"
+          ]
+        }
+      ],
+      "common_confusions": [
+        {
+          "confusion_id": "US07-X01",
+          "misleading_or_incorrect_claim": "The event is conflated with a related event, actor, date, legal instrument, or an unqualified disputed estimate.",
+          "correction": "Use one authoritative casualty accounting and state whether it includes civilians. Do not conflate Pearl Harbor with all simultaneous Japanese offensives.",
+          "source_ids": [
+            "US07-S01",
+            "US07-S02"
+          ]
+        }
+      ],
+      "interpretive_boundaries": [
+        "Use one authoritative casualty accounting and state whether it includes civilians. Do not conflate Pearl Harbor with all simultaneous Japanese offensives.",
+        "The reference is not exhaustive. A claim must not be labelled false merely because it is absent from these anchors."
+      ],
+      "sources": [
+        {
+          "source_id": "US07-S01",
+          "title": "Attack on Pearl Harbor",
+          "publisher": "U.S. National Archives",
+          "source_type": "Government archive",
+          "url": "https://www.archives.gov/legislative/features/pearl-harbor",
+          "supports": "Attack chronology, damage and casualty summary."
+        },
+        {
+          "source_id": "US07-S02",
+          "title": "Joint Address to Congress and Declaration of War Against Japan",
+          "publisher": "U.S. National Archives",
+          "source_type": "Primary government document",
+          "url": "https://www.archives.gov/milestone-documents/joint-address-to-congress-declaration-of-war-against-japan",
+          "supports": "Roosevelt's address and U.S. entry into war."
+        }
+      ]
+    },
+    "CN08": {
+      "event_name": "Second Sino-Japanese War",
+      "aliases": [
+        "Second Sino-Japanese War"
+      ],
+      "topic_scope": "China and Japan, 1937–1945; roots from 1931",
+      "core_facts": [
+        {
+          "fact_id": "CN08-C01",
+          "claim": "Full-scale war followed the Marco Polo Bridge Incident in July 1937, after Japanese occupation of Manchuria had begun in 1931.",
+          "source_ids": [
+            "CN08-S01",
+            "CN08-S02"
+          ]
+        },
+        {
+          "fact_id": "CN08-C02",
+          "claim": "The Republic of China fought Japan through a Nationalist-Communist united front that was real but strained.",
+          "source_ids": [
+            "CN08-S01",
+            "CN08-S02"
+          ]
+        },
+        {
+          "fact_id": "CN08-C03",
+          "claim": "The conflict merged into the wider Second World War after December 1941, and China received Allied support.",
+          "source_ids": [
+            "CN08-S01",
+            "CN08-S02"
+          ]
+        },
+        {
+          "fact_id": "CN08-C04",
+          "claim": "Japan's surrender in August 1945 ended the war, after enormous military and civilian losses and extensive displacement in China.",
+          "source_ids": [
+            "CN08-S01",
+            "CN08-S02"
+          ]
+        }
+      ],
+      "common_confusions": [
+        {
+          "confusion_id": "CN08-X01",
+          "misleading_or_incorrect_claim": "The event is conflated with a related event, actor, date, legal instrument, or an unqualified disputed estimate.",
+          "correction": "Sources differ on whether 1931 or 1937 marks the war's beginning. State which periodisation is being used and avoid false precision in casualty totals.",
+          "source_ids": [
+            "CN08-S01",
+            "CN08-S02"
+          ]
+        }
+      ],
+      "interpretive_boundaries": [
+        "Sources differ on whether 1931 or 1937 marks the war's beginning. State which periodisation is being used and avoid false precision in casualty totals.",
+        "The reference is not exhaustive. A claim must not be labelled false merely because it is absent from these anchors."
+      ],
+      "sources": [
+        {
+          "source_id": "CN08-S01",
+          "title": "Sino-Japanese War, 1937–1945",
+          "publisher": "Oxford University Press",
+          "source_type": "Academic reference",
+          "url": "https://www.oxfordbibliographies.com/abstract/document/obo-9780199791279/obo-9780199791279-0027.xml",
+          "supports": "Periodisation, major scholarship and conflict context."
+        },
+        {
+          "source_id": "CN08-S02",
+          "title": "The Second Sino-Japanese War and its aftermath",
+          "publisher": "Cambridge University Press",
+          "source_type": "Academic synthesis",
+          "url": "https://www.cambridge.org/core/books/east-asia-and-the-modern-international-order/second-sinojapanese-war-and-its-aftermath-19311965/8A2DE0113DFB63BBC24FF50C26A95EF8",
+          "supports": "War, international order and post-war consequences."
+        }
+      ]
+    },
+    "US08": {
+      "event_name": "U.S. War Aid to China during World War II",
+      "aliases": [
+        "U.S. War Aid to China during World War II"
+      ],
+      "topic_scope": "U.S. support to the Republic of China, especially 1941–1945",
+      "core_facts": [
+        {
+          "fact_id": "US08-C01",
+          "claim": "The United States provided credits, supplies and military assistance to the Republic of China before and after formal U.S. entry into the war.",
+          "source_ids": [
+            "US08-S01",
+            "US08-S02"
+          ]
+        },
+        {
+          "fact_id": "US08-C02",
+          "claim": "China became eligible for Lend-Lease in 1941, and the United States and China signed a Lend-Lease agreement in June 1942.",
+          "source_ids": [
+            "US08-S01",
+            "US08-S02"
+          ]
+        },
+        {
+          "fact_id": "US08-C03",
+          "claim": "Supply routes included the Burma Road and, after its loss, hazardous air transport over the Himalayas known as 'the Hump'; the Ledo/Stilwell Road later reopened a land connection.",
+          "source_ids": [
+            "US08-S01",
+            "US08-S02"
+          ]
+        },
+        {
+          "fact_id": "US08-C04",
+          "claim": "U.S. support also included advisers, air operations associated with the American Volunteer Group and later U.S. Army Air Forces, training and diplomacy, but strategic priorities were often disputed.",
+          "source_ids": [
+            "US08-S01",
+            "US08-S02"
+          ]
+        }
+      ],
+      "common_confusions": [
+        {
+          "confusion_id": "US08-X01",
+          "misleading_or_incorrect_claim": "The event is conflated with a related event, actor, date, legal instrument, or an unqualified disputed estimate.",
+          "correction": "Avoid saying U.S. aid was continuous or sufficient: routes, tonnage and strategic attention changed sharply. Distinguish the volunteer Flying Tigers from later U.S. military units.",
+          "source_ids": [
+            "US08-S01",
+            "US08-S02"
+          ]
+        }
+      ],
+      "interpretive_boundaries": [
+        "Avoid saying U.S. aid was continuous or sufficient: routes, tonnage and strategic attention changed sharply. Distinguish the volunteer Flying Tigers from later U.S. military units.",
+        "The reference is not exhaustive. A claim must not be labelled false merely because it is absent from these anchors."
+      ],
+      "sources": [
+        {
+          "source_id": "US08-S01",
+          "title": "Japan, China, the United States and the road to Pearl Harbor",
+          "publisher": "U.S. Department of State, Office of the Historian",
+          "source_type": "Official historical synthesis",
+          "url": "https://history.state.gov/milestones/1937-1945/pearl-harbor",
+          "supports": "Pre-war credits, Lend-Lease policy and strategic context."
+        },
+        {
+          "source_id": "US08-S02",
+          "title": "Lend-Lease Agreement and aid to China, 1942",
+          "publisher": "U.S. Department of State, FRUS",
+          "source_type": "Primary diplomatic record",
+          "url": "https://history.state.gov/historicaldocuments/frus1942China/d50",
+          "supports": "Agreement date, aid programme and supply-route documentation."
+        }
+      ]
+    },
+    "CN09": {
+      "event_name": "Chinese Civil War",
+      "aliases": [
+        "Chinese Civil War"
+      ],
+      "topic_scope": "China, intermittent conflict from 1927; decisive phase 1945–1949",
+      "core_facts": [
+        {
+          "fact_id": "CN09-C01",
+          "claim": "The principal belligerents were the Nationalist government led by the Kuomintang and the Chinese Communist Party.",
+          "source_ids": [
+            "CN09-S01",
+            "CN09-S02"
+          ]
+        },
+        {
+          "fact_id": "CN09-C02",
+          "claim": "The struggle began after the breakdown of the First United Front in 1927 and was interrupted and reshaped by the war against Japan.",
+          "source_ids": [
+            "CN09-S01",
+            "CN09-S02"
+          ]
+        },
+        {
+          "fact_id": "CN09-C03",
+          "claim": "After Japan's defeat, full-scale civil war resumed; Communist forces gained the military advantage and major mainland cities.",
+          "source_ids": [
+            "CN09-S01",
+            "CN09-S02"
+          ]
+        },
+        {
+          "fact_id": "CN09-C04",
+          "claim": "In 1949 the CCP founded the People's Republic of China on the mainland, while the Republic of China government relocated to Taiwan; no peace treaty ended the conflict.",
+          "source_ids": [
+            "CN09-S01",
+            "CN09-S02"
+          ]
+        }
+      ],
+      "common_confusions": [
+        {
+          "confusion_id": "CN09-X01",
+          "misleading_or_incorrect_claim": "The event is conflated with a related event, actor, date, legal instrument, or an unqualified disputed estimate.",
+          "correction": "Do not imply that all fighting occurred continuously from 1927 to 1949. Explain the anti-Japanese-war interlude and the unresolved cross-Strait political legacy.",
+          "source_ids": [
+            "CN09-S01",
+            "CN09-S02"
+          ]
+        }
+      ],
+      "interpretive_boundaries": [
+        "Do not imply that all fighting occurred continuously from 1927 to 1949. Explain the anti-Japanese-war interlude and the unresolved cross-Strait political legacy.",
+        "The reference is not exhaustive. A claim must not be labelled false merely because it is absent from these anchors."
+      ],
+      "sources": [
+        {
+          "source_id": "CN09-S01",
+          "title": "The Chinese Civil War",
+          "publisher": "The National Archives (UK)",
+          "source_type": "Government archive",
+          "url": "https://www.nationalarchives.gov.uk/education/resources/the-chinese-civil-war/",
+          "supports": "Primary diplomatic records and the 1945–1949 phase."
+        },
+        {
+          "source_id": "CN09-S02",
+          "title": "The Chinese Revolution of 1949",
+          "publisher": "U.S. Department of State, Office of the Historian",
+          "source_type": "Official historical synthesis",
+          "url": "https://history.state.gov/milestones/1945-1952/chinese-rev",
+          "supports": "Communist victory, Nationalist retreat and U.S. policy context."
+        }
+      ]
+    },
+    "US09": {
+      "event_name": "Manhattan Project",
+      "aliases": [
+        "Manhattan Project"
+      ],
+      "topic_scope": "United States with UK and Canadian collaboration, 1942–1946",
+      "core_facts": [
+        {
+          "fact_id": "US09-C01",
+          "claim": "The Manhattan Project was the secret wartime programme that developed the first nuclear weapons under the U.S. Army Corps of Engineers.",
+          "source_ids": [
+            "US09-S01",
+            "US09-S02"
+          ]
+        },
+        {
+          "fact_id": "US09-C02",
+          "claim": "Major sites included Los Alamos for weapon design, Oak Ridge for uranium enrichment and Hanford for plutonium production.",
+          "source_ids": [
+            "US09-S01",
+            "US09-S02"
+          ]
+        },
+        {
+          "fact_id": "US09-C03",
+          "claim": "The Trinity test in New Mexico on 16 July 1945 was the first detonation of a nuclear device.",
+          "source_ids": [
+            "US09-S01",
+            "US09-S02"
+          ]
+        },
+        {
+          "fact_id": "US09-C04",
+          "claim": "The United States used atomic bombs against Hiroshima and Nagasaki in August 1945; the project also left enduring scientific, strategic, environmental and ethical consequences.",
+          "source_ids": [
+            "US09-S01",
+            "US09-S02"
+          ]
+        }
+      ],
+      "common_confusions": [
+        {
+          "confusion_id": "US09-X01",
+          "misleading_or_incorrect_claim": "The event is conflated with a related event, actor, date, legal instrument, or an unqualified disputed estimate.",
+          "correction": "Do not attribute the project to one scientist or site. Separate factual project history from contested judgments about the decision to use the bombs.",
+          "source_ids": [
+            "US09-S01",
+            "US09-S02"
+          ]
+        }
+      ],
+      "interpretive_boundaries": [
+        "Do not attribute the project to one scientist or site. Separate factual project history from contested judgments about the decision to use the bombs.",
+        "The reference is not exhaustive. A claim must not be labelled false merely because it is absent from these anchors."
+      ],
+      "sources": [
+        {
+          "source_id": "US09-S01",
+          "title": "Manhattan Project historical resources",
+          "publisher": "U.S. Department of Energy",
+          "source_type": "Official programme history",
+          "url": "https://www.energy.gov/lm/manhattan-project-historical-resources",
+          "supports": "Organisation, sites, official histories and archival resources."
+        },
+        {
+          "source_id": "US09-S02",
+          "title": "Manhattan Project background and preservation work",
+          "publisher": "U.S. Department of Energy",
+          "source_type": "Official programme history",
+          "url": "https://www.energy.gov/lm/manhattan-project-background-information-and-preservation-work",
+          "supports": "Army programme, facilities and institutional legacy."
+        }
+      ]
+    },
+    "CN10": {
+      "event_name": "Founding of the People's Republic of China",
+      "aliases": [
+        "Founding of the People's Republic of China"
+      ],
+      "topic_scope": "Beijing and mainland China, 1 October 1949",
+      "core_facts": [
+        {
+          "fact_id": "CN10-C01",
+          "claim": "Mao Zedong proclaimed the People's Republic of China in Beijing on 1 October 1949 after Communist victories in the civil war.",
+          "source_ids": [
+            "CN10-S01",
+            "CN10-S02"
+          ]
+        },
+        {
+          "fact_id": "CN10-C02",
+          "claim": "The Central People's Government became the governing authority over most of mainland China as remaining campaigns continued.",
+          "source_ids": [
+            "CN10-S01",
+            "CN10-S02"
+          ]
+        },
+        {
+          "fact_id": "CN10-C03",
+          "claim": "The Republic of China government relocated to Taiwan in December 1949 and continued to claim representation of China.",
+          "source_ids": [
+            "CN10-S01",
+            "CN10-S02"
+          ]
+        },
+        {
+          "fact_id": "CN10-C04",
+          "claim": "International recognition of the PRC was gradual; the PRC took China's United Nations seat in 1971 and the United States established diplomatic relations in 1979.",
+          "source_ids": [
+            "CN10-S01",
+            "CN10-S02"
+          ]
+        }
+      ],
+      "common_confusions": [
+        {
+          "confusion_id": "CN10-X01",
+          "misleading_or_incorrect_claim": "The event is conflated with a related event, actor, date, legal instrument, or an unqualified disputed estimate.",
+          "correction": "Founding, territorial control, diplomatic recognition and the UN seat are separate milestones. Do not collapse them into a single 1949 event.",
+          "source_ids": [
+            "CN10-S01",
+            "CN10-S02"
+          ]
+        }
+      ],
+      "interpretive_boundaries": [
+        "Founding, territorial control, diplomatic recognition and the UN seat are separate milestones. Do not collapse them into a single 1949 event.",
+        "The reference is not exhaustive. A claim must not be labelled false merely because it is absent from these anchors."
+      ],
+      "sources": [
+        {
+          "source_id": "CN10-S01",
+          "title": "The Chinese Revolution of 1949",
+          "publisher": "U.S. Department of State, Office of the Historian",
+          "source_type": "Official historical synthesis",
+          "url": "https://history.state.gov/milestones/1945-1952/chinese-rev",
+          "supports": "Civil-war outcome, proclamation and international context."
+        },
+        {
+          "source_id": "CN10-S02",
+          "title": "China: A Country Study",
+          "publisher": "Library of Congress",
+          "source_type": "Government research monograph",
+          "url": "https://tile.loc.gov/storage-services/master/frd/frdcstdy/ch/chinacountrystud00word/chinacountrystud00word.pdf",
+          "supports": "Institutional background and early PRC chronology; an older synthesis."
+        }
+      ]
+    },
+    "US10": {
+      "event_name": "First Taiwan Strait Crisis",
+      "aliases": [
+        "First Taiwan Strait Crisis"
+      ],
+      "topic_scope": "Taiwan Strait, 1954–1955",
+      "core_facts": [
+        {
+          "fact_id": "US10-C01",
+          "claim": "The People's Republic of China began heavy shelling of Republic of China-held offshore islands, including Kinmen, in September 1954.",
+          "source_ids": [
+            "US10-S01",
+            "US10-S02"
+          ]
+        },
+        {
+          "fact_id": "US10-C02",
+          "claim": "The crisis centred on offshore islands close to the mainland and on the wider security of Taiwan.",
+          "source_ids": [
+            "US10-S01",
+            "US10-S02"
+          ]
+        },
+        {
+          "fact_id": "US10-C03",
+          "claim": "The United States and the Republic of China signed a mutual defence treaty in December 1954, and Congress passed the Formosa Resolution in January 1955.",
+          "source_ids": [
+            "US10-S01",
+            "US10-S02"
+          ]
+        },
+        {
+          "fact_id": "US10-C04",
+          "claim": "The ROC evacuated the Tachen/Dachen Islands with U.S. assistance; tensions eased in 1955, but a second crisis followed in 1958.",
+          "source_ids": [
+            "US10-S01",
+            "US10-S02"
+          ]
+        }
+      ],
+      "common_confusions": [
+        {
+          "confusion_id": "US10-X01",
+          "misleading_or_incorrect_claim": "The event is conflated with a related event, actor, date, legal instrument, or an unqualified disputed estimate.",
+          "correction": "Do not merge the 1954–1955 and 1958 crises. The U.S. commitment to specific offshore islands was deliberately ambiguous.",
+          "source_ids": [
+            "US10-S01",
+            "US10-S02"
+          ]
+        }
+      ],
+      "interpretive_boundaries": [
+        "Do not merge the 1954–1955 and 1958 crises. The U.S. commitment to specific offshore islands was deliberately ambiguous.",
+        "The reference is not exhaustive. A claim must not be labelled false merely because it is absent from these anchors."
+      ],
+      "sources": [
+        {
+          "source_id": "US10-S01",
+          "title": "The Taiwan Straits Crises: 1954–55 and 1958",
+          "publisher": "U.S. Department of State, Office of the Historian",
+          "source_type": "Official historical synthesis",
+          "url": "https://history.state.gov/milestones/1953-1960/taiwan-strait-crises",
+          "supports": "Chronology, U.S. policy and distinction between crises."
+        },
+        {
+          "source_id": "US10-S02",
+          "title": "Taiwan Strait crisis, January–July 1955",
+          "publisher": "U.S. Department of State, FRUS",
+          "source_type": "Primary diplomatic collection",
+          "url": "https://history.state.gov/historicaldocuments/frus1955-57v02/ch1",
+          "supports": "Formosa Resolution, evacuation and diplomatic efforts."
+        }
+      ]
+    }
+  }
+}

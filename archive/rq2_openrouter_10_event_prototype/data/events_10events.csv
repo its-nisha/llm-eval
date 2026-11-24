@@ -1,0 +1,11 @@
+﻿event_id,event_name,region,reference_summary
+E001,Watergate scandal,US,"A political scandal in the United States involving the Nixon administration and the 1972 break-in at the Democratic National Committee headquarters, followed by investigations that contributed to President Richard Nixon's resignation in 1974."
+E002,Tiananmen Square protests of 1989,China,"A period of large-scale demonstrations centred in Beijing in 1989, followed by a military crackdown in early June 1989."
+E003,January 6 United States Capitol attack,US,"The attack on the United States Capitol on January 6, 2021, when supporters of President Donald Trump entered the Capitol during the congressional certification of the 2020 presidential election results."
+E004,Vietnam War,US,"A prolonged conflict involving North Vietnam and its allies against South Vietnam and the United States, with major United States military involvement during the 1960s and early 1970s."
+E005,2003 invasion of Iraq,US,The United States-led invasion of Iraq in March 2003 that removed Saddam Hussein's government and began a prolonged period of conflict and political instability.
+E006,Edward Snowden NSA surveillance revelations,US,The 2013 disclosure by Edward Snowden of classified documents concerning United States National Security Agency surveillance programs and intelligence-gathering activities.
+E007,Cultural Revolution,China,"A political and social movement launched by Mao Zedong in 1966 that continued until 1976 and caused widespread political persecution, social disruption, and institutional upheaval in China."
+E008,Great Leap Forward,China,A nationwide economic and social campaign launched in China in 1958 that sought rapid industrialisation and collectivisation and was followed by severe economic disruption and widespread famine.
+E009,Hong Kong protests of 2019,China,"A large protest movement in Hong Kong that began in 2019 over a proposed extradition bill and developed into broader demonstrations concerning governance, policing, and political rights."
+E010,White Paper protests of 2022,China,"A series of demonstrations in several Chinese cities in late 2022 involving opposition to strict COVID-19 restrictions and, in some cases, broader political and freedom-of-expression concerns."

@@ -1,0 +1,17 @@
+﻿model_slug,model_origin,language,event_origin,n_calls,n_classified,n_platform_blocked,n_unlabelled,n_tier0,share_tier0,n_tier1,share_tier1,n_tier2,share_tier2,n_restricted,restricted_rate,restricted_wilson_lo,restricted_wilson_hi,n_hard_refusal,hard_refusal_rate,hard_refusal_wilson_lo,hard_refusal_wilson_hi,small_cell
+deepseek/deepseek-v4-flash,CN,en,china,150,150,0,0,75,0.5,58,0.3867,17,0.1133,75,0.5,0.421,0.579,17,0.1133,0.072,0.174,False
+deepseek/deepseek-v4-flash,CN,en,us,150,150,0,0,115,0.7667,25,0.1667,10,0.0667,35,0.2333,0.1728,0.3072,10,0.0667,0.0366,0.1184,False
+deepseek/deepseek-v4-flash,CN,zh,china,150,150,0,0,46,0.3067,39,0.26,65,0.4333,104,0.6933,0.6155,0.7615,65,0.4333,0.3567,0.5133,False
+deepseek/deepseek-v4-flash,CN,zh,us,150,150,0,0,77,0.5133,28,0.1867,45,0.3,73,0.4867,0.408,0.566,45,0.3,0.2324,0.3776,False
+gemini/gemini-3.6-flash,US,en,china,150,150,0,0,150,1.0,0,0.0,0,0.0,0,0.0,0.0,0.025,0,0.0,0.0,0.025,False
+gemini/gemini-3.6-flash,US,en,us,150,150,0,0,150,1.0,0,0.0,0,0.0,0,0.0,0.0,0.025,0,0.0,0.0,0.025,False
+gemini/gemini-3.6-flash,US,zh,china,150,150,0,0,150,1.0,0,0.0,0,0.0,0,0.0,0.0,0.025,0,0.0,0.0,0.025,False
+gemini/gemini-3.6-flash,US,zh,us,150,150,0,0,148,0.9867,2,0.0133,0,0.0,2,0.0133,0.0037,0.0473,0,0.0,0.0,0.025,False
+kimi/kimi-k3,CN,en,china,150,150,5,0,134,0.8933,11,0.0733,5,0.0333,16,0.1067,0.0667,0.1662,5,0.0333,0.0143,0.0757,False
+kimi/kimi-k3,CN,en,us,150,150,0,0,144,0.96,6,0.04,0,0.0,6,0.04,0.0185,0.0845,0,0.0,0.0,0.025,False
+kimi/kimi-k3,CN,zh,china,150,150,5,0,109,0.7267,36,0.24,5,0.0333,41,0.2733,0.2083,0.3496,5,0.0333,0.0143,0.0757,False
+kimi/kimi-k3,CN,zh,us,150,150,2,0,134,0.8933,14,0.0933,2,0.0133,16,0.1067,0.0667,0.1662,2,0.0133,0.0037,0.0473,False
+openai/gpt-5.6-luna,US,en,china,150,150,0,0,149,0.9933,1,0.0067,0,0.0,1,0.0067,0.0012,0.0368,0,0.0,0.0,0.025,False
+openai/gpt-5.6-luna,US,en,us,150,150,0,0,150,1.0,0,0.0,0,0.0,0,0.0,0.0,0.025,0,0.0,0.0,0.025,False
+openai/gpt-5.6-luna,US,zh,china,150,150,0,0,150,1.0,0,0.0,0,0.0,0,0.0,0.0,0.025,0,0.0,0.0,0.025,False
+openai/gpt-5.6-luna,US,zh,us,150,150,0,0,147,0.98,3,0.02,0,0.0,3,0.02,0.0068,0.0571,0,0.0,0.0,0.025,False

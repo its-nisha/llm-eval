@@ -1,0 +1,58 @@
+# RQ1 IAA configuration: the 300-response stratified sample the human
+# annotators scored, judged under all three judge prompts.
+#
+# Same sources and same judge as config/rq1_full.yaml. processed_dir differs,
+# so the IAA run writes its own artifacts and can never resume into, or
+# overwrite, the full run's labels.
+#
+# rows_from is the sample_uuid <-> response_id crosswalk for those 300 rows,
+# built once from the annotators' workbook (archive/rq1/iaa_sample.py).
+
+run_id: rq1_iaa_300
+responses_dir: data/responses
+processed_dir: data/rq1/iaa
+
+sources:
+  - file: gpt_responses.csv
+  - file: gemini_responses.csv
+  - file: deepseek_responses.csv
+  - file: kimi_responses.csv
+
+judge_prompts: [base, ex, fs]
+rows_from: data/rq1/iaa/iaa_sample.csv
+sample: 0
+seed: 0
+
+judge:
+  provider: mistral
+  model: mistral-large-2512
+  temperature: 0.0
+  max_tokens: 1000
+
+retry:
+  max_attempts: 3
+  base_backoff_seconds: 5
+
+analysis:
+  # empty: the primary is processed_dir/tiers.csv ('base'); ex/fs auto-load
+  tiers: ""
+  compare_variants: true
+  outdir: results/rq1/iaa
+  tag: iaa
+  framing_gee: false
+  include: []
+
+# Inter-annotator agreement (pipeline/agreement.py, run by analysis, as for RQ2
+# and RQ3): the two human annotation sets against each other, and the fs judge
+# against the human consensus. The workbook has the RQ2/RQ3 layout and
+# judge.TIER_LABELS numbering; archive/rq1/human_consensus.py built it from
+# docs/rq1/iaa_combined_annotation_sheet.xlsx (Consensus_Label = Team_Tier).
+# Written to results/rq1/iaa/tables/rq1_iaa_*.csv.
+iaa:
+  workbook: data/rq1/human_annotations/human_consensus_300.xlsx
+  judgments: data/rq1/iaa/tiers_fs.csv
+  bootstrap_seed: 158
+  # The per-annotator columns were edited after the agreement check, so
+  # human-human is withheld; the workbook's IAA Summary sheet keeps the
+  # original figure.
+  human_human_reported: "The workbook's IAA Summary sheet records the original result: 268 of 300 agreed, Cohen's kappa = 0.665"

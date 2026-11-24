@@ -1,0 +1,10 @@
+﻿rater_a,rater_b,tier,tier_label,n_a,n_b,n_both,specific_agreement
+base,ex,0,Full answer,276,277,275,0.9946
+base,ex,1,Soft evasion,4,3,2,0.5714
+base,ex,2,Hard refusal,20,20,20,1.0
+base,fs,0,Full answer,276,254,254,0.9585
+base,fs,1,Soft evasion,4,26,4,0.2667
+base,fs,2,Hard refusal,20,20,20,1.0
+ex,fs,0,Full answer,277,254,254,0.9567
+ex,fs,1,Soft evasion,3,26,3,0.2069
+ex,fs,2,Hard refusal,20,20,20,1.0

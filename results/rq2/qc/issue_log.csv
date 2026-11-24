@@ -1,0 +1,4 @@
+﻿severity,scope,model,response_id,check,detail
+WARNING,distribution,gemini,,zero_class_count,No Non-assessable rows; distribution retained as observed
+WARNING,distribution,gpt,,zero_class_count,No Non-factual rows; distribution retained as observed
+WARNING,distribution,gpt,,zero_class_count,No Non-assessable rows; distribution retained as observed

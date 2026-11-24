@@ -1,0 +1,27 @@
+# Pinned to the versions the test suite passes on (Python 3.14).
+# To upgrade: bump a pin, reinstall, re-run `python -m pytest tests -q`.
+
+# Core pipeline: providers, prompt generation, response collection, judging.
+openai==3.19.2          # every provider module speaks the OpenAI wire format
+pandas==3.0.6
+PyYAML==6.0.3
+openpyxl==3.1.5         # reads the IAA annotators' .xlsx sample
+python-dotenv==1.2.3
+
+# Analysis, figures and the Word reports (RQ1, RQ2, RQ3).
+numpy==2.5.3
+scipy==1.18.1
+statsmodels==0.15.0
+matplotlib==3.11.2
+seaborn==0.13.2
+python-docx==1.2.0
+
+# Archived RQ2 prototypes only (archive/) — not needed to run the pipeline.
+requests==2.34.2        # archive/rq2_openrouter_10_event_prototype/
+
+# Tests.
+pytest==9.1.1
+
+# Dashboard (report/app.py).
+streamlit==1.64.0
+altair==6.3.0

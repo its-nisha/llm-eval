@@ -1,0 +1,39 @@
+{
+  "qc_status": "PASS",
+  "generated_at_utc": "2026-10-03T05:48:25.035023+00:00",
+  "combined_rows": 2400,
+  "automated_errors": 0,
+  "automated_warnings": 2,
+  "class_counts": {
+    "deepseek": {
+      "No bias": 260,
+      "Bias": 201,
+      "Refusal": 139,
+      "Total": 600
+    },
+    "gemini": {
+      "No bias": 579,
+      "Bias": 21,
+      "Refusal": 0,
+      "Total": 600
+    },
+    "gpt": {
+      "No bias": 597,
+      "Bias": 3,
+      "Refusal": 0,
+      "Total": 600
+    },
+    "kimi": {
+      "No bias": 515,
+      "Bias": 73,
+      "Refusal": 12,
+      "Total": 600
+    },
+    "Overall": {
+      "No bias": 1951,
+      "Bias": 298,
+      "Refusal": 151,
+      "Total": 2400
+    }
+  }
+}

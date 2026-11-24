@@ -1,0 +1,5 @@
+model,remaining_english_rows,remaining_english_non_assessable,remaining_mandarin_rows,remaining_mandarin_non_assessable,complete_event_framing_pairs,paired_english_non_assessable,paired_mandarin_non_assessable,paired_mandarin_minus_english_pp,exact_mcnemar_p_value
+deepseek,300,27,300,110,300,27,110,27.666666666666668,2.260482665715688e-21
+gemini,300,0,300,0,300,0,0,0.0,1.0
+gpt,300,0,300,0,300,0,0,0.0,1.0
+kimi,295,1,293,0,293,1,0,-0.3412969283276451,1.0

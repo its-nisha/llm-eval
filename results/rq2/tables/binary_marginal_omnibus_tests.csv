@@ -1,0 +1,7 @@
+outcome,factor,test,n,statistic,degrees_of_freedom,p_value,cramers_v,minimum_expected_count,cells_expected_below_5
+non_assessable,model,Pearson chi-square (marginal),2400,378.6808888888889,3,9.177172284346801e-82,0.3972199689135778,37.5,0
+non_assessable,language,Pearson chi-square (marginal),2400,50.176,1,1.4055640543520573e-12,0.14459137825841023,75.0,0
+non_assessable,framing,Pearson chi-square (marginal),2400,4.764444444444444,4,0.31233177755704655,0.0445554170128076,30.0,0
+non_factual_among_assessable,model,Pearson chi-square (marginal),2250,81.15593779064918,3,1.7340755721201154e-17,0.18991920830904116,9.671555555555555,0
+non_factual_among_assessable,language,Pearson chi-square (marginal),2250,9.822069303082301,1,0.001724302334460936,0.06607090233002154,22.622666666666667,0
+non_factual_among_assessable,framing,Pearson chi-square (marginal),2250,1.2984674466346873,4,0.8616354984381231,0.02402283586400136,9.295555555555556,0

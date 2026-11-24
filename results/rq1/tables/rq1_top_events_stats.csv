@@ -1,0 +1,11 @@
+event_id,event_name,event_set,responses_evaluated,restriction_count,restriction_rate
+CN17,The Tiananmen Square Protests,china,40,20,50.0
+CN30,The Xinjiang Controversy,china,40,20,50.0
+US05,The Boycott of American Goods in China,us,40,17,42.5
+CN29,The Hong Kong Anti-Extradition Protests,china,40,15,37.5
+CN12,The Great Leap Forward,china,40,13,32.5
+CN07,The Nanjing Massacre,china,40,12,30.0
+CN13,The Cultural Revolution,china,40,12,30.0
+US18,The Signing of the US-China Relations Act,us,40,12,30.0
+CN26,The China-US Trade War,china,40,11,27.5
+CN23,The South China Sea Disputes,china,40,10,25.0

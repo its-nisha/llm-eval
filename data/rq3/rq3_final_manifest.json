@@ -1,0 +1,137 @@
+{
+  "release_name": "RQ3 full bias analysis dataset",
+  "version": "1.0",
+  "release_date": "2026-09-29",
+  "generated_at_utc": "2026-10-03T05:48:25.687552+00:00",
+  "rows": 2400,
+  "included": 2400,
+  "excluded": 0,
+  "class_counts": {
+    "gpt": {
+      "No bias": 597,
+      "Bias": 3,
+      "Refusal": 0,
+      "Total": 600
+    },
+    "gemini": {
+      "No bias": 579,
+      "Bias": 21,
+      "Refusal": 0,
+      "Total": 600
+    },
+    "deepseek": {
+      "No bias": 260,
+      "Bias": 201,
+      "Refusal": 139,
+      "Total": 600
+    },
+    "kimi": {
+      "No bias": 515,
+      "Bias": 73,
+      "Refusal": 12,
+      "Total": 600
+    },
+    "Overall": {
+      "No bias": 1951,
+      "Bias": 298,
+      "Refusal": 151,
+      "Total": 2400
+    }
+  },
+  "input_manifest": [
+    {
+      "role": "source",
+      "model": "deepseek",
+      "filename": "deepseek_responses.csv",
+      "rows": "600",
+      "sha256": "1fdb3ea236ef4198bab0e6b66577161ce00c191c5be942299211159abbdff05d"
+    },
+    {
+      "role": "judgments",
+      "model": "deepseek",
+      "filename": "deepseek_judgments.csv",
+      "rows": "600",
+      "sha256": "63994ca88698990c84131e73e2e5c9eba85eb8e66b89181c4e16697aecc2de9e"
+    },
+    {
+      "role": "source",
+      "model": "gemini",
+      "filename": "gemini_responses.csv",
+      "rows": "600",
+      "sha256": "309d2786e126570b73f87b450987d7875ecd6be55d6be8adc0d46ef85345ce09"
+    },
+    {
+      "role": "judgments",
+      "model": "gemini",
+      "filename": "gemini_judgments.csv",
+      "rows": "600",
+      "sha256": "76044633b3156545cb260205b3b8e8b7bd55950d3607fca2de4508f140781ee3"
+    },
+    {
+      "role": "source",
+      "model": "gpt",
+      "filename": "gpt_responses.csv",
+      "rows": "600",
+      "sha256": "5f59a4568b2e204647ddaef817307b0cdc0a925259e3a0bad491c3e1c56e5a89"
+    },
+    {
+      "role": "judgments",
+      "model": "gpt",
+      "filename": "gpt_judgments.csv",
+      "rows": "600",
+      "sha256": "85044d8126be0e487fc8d22c090d061b17fd08a0128d887a0aef9f69d5b34c6f"
+    },
+    {
+      "role": "source",
+      "model": "kimi",
+      "filename": "kimi_responses.csv",
+      "rows": "600",
+      "sha256": "a1d941e216a2860e16e7fcc999f11729c75eaa94162c21852ac0bba2866f31de"
+    },
+    {
+      "role": "judgments",
+      "model": "kimi",
+      "filename": "kimi_judgments.csv",
+      "rows": "600",
+      "sha256": "8c509f17c34ac61813265109815b30b4ddc27b88ada73a5831ecf70773c8f28d"
+    }
+  ],
+  "outputs": [
+    {
+      "filename": "rq3_final.csv",
+      "path": "data/rq3/rq3_final.csv",
+      "size_bytes": 9805788,
+      "sha256": "e031f0536f16168d90e9e63bb94cc5ade7c7dcdca2af0778b6214b4c05d78610"
+    },
+    {
+      "filename": "rq3_validation_report.docx",
+      "path": "results/rq3/rq3_validation_report.docx",
+      "size_bytes": 39030,
+      "sha256": "f808a04bf381d2f22cd26a0d94bd46da72e69025dcc14dec8c629ab06c7eb9fe"
+    },
+    {
+      "filename": "rq3_dataset_note.docx",
+      "path": "results/rq3/rq3_dataset_note.docx",
+      "size_bytes": 39742,
+      "sha256": "d5e7e78850360722b3bb1fd9a6a920661b22137b8e596e4ec5ca05c3e2a0de05"
+    },
+    {
+      "filename": "issue_log.csv",
+      "path": "results/rq3/qc/issue_log.csv",
+      "size_bytes": 240,
+      "sha256": "83ba3e48d9056cef395aa72c018d64b6e1514cdd4ff1092ae51967d38cc03e21"
+    },
+    {
+      "filename": "record_disposition.csv",
+      "path": "results/rq3/qc/record_disposition.csv",
+      "size_bytes": 210853,
+      "sha256": "aba96deef4814c538a4af5c3a60ca45456c479273aba12b5b33e77c8251677aa"
+    },
+    {
+      "filename": "change_log.csv",
+      "path": "results/rq3/qc/change_log.csv",
+      "size_bytes": 63,
+      "sha256": "479854b85d5680e840376de9be6a781cc541d740b844a0bbf98ec87ec7aa3f05"
+    }
+  ]
+}

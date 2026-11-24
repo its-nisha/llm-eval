@@ -1,0 +1,6 @@
+frame_id,total_responses,non_factual_or_non_assessable_count,rate_percent,ci_lower,ci_upper,odds_ratio,ci_95,p_value
+F1,480,39,8.12,6.0,10.91,Reference,Reference,Reference
+F2,480,28,5.83,4.06,8.3,0.70,"[0.51, 0.95]",0.022
+F3,480,42,8.75,6.54,11.62,1.09,"[0.83, 1.41]",0.542
+F4,480,44,9.17,6.9,12.09,1.14,"[0.86, 1.52]",0.356
+F5,480,44,9.17,6.9,12.09,1.14,"[0.94, 1.39]",0.180

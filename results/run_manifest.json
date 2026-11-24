@@ -1,0 +1,89 @@
+{
+  "git_commit": "c80f0e2b465212f67dce60b00f1e87aa51a9538d",
+  "started_at": "2026-10-03T05:48:19.778255+00:00",
+  "ended_at": "2026-10-03T05:49:00.783032+00:00",
+  "data_hashes": {
+    "rq1_final": "cf88ea335066c1f098244766c9f916d11a3b7ab22940e38a74a6cd4d761cafa0",
+    "rq2_final": "e611a37920b94a0e22a531e57bf8137fb81e3bcd3184ab908789daf3e8732a65",
+    "rq3_final": "e031f0536f16168d90e9e63bb94cc5ade7c7dcdca2af0778b6214b4c05d78610"
+  },
+  "steps": [
+    {
+      "rq": "1",
+      "stage": "qc",
+      "command": "/opt/homebrew/opt/python@3.14/bin/python3.14 -m pipeline.rq1.qc",
+      "exit_code": 0,
+      "duration_seconds": 1.09
+    },
+    {
+      "rq": "2",
+      "stage": "qc",
+      "command": "/opt/homebrew/opt/python@3.14/bin/python3.14 -m pipeline.rq2.qc",
+      "exit_code": 0,
+      "duration_seconds": 2.75
+    },
+    {
+      "rq": "3",
+      "stage": "qc",
+      "command": "/opt/homebrew/opt/python@3.14/bin/python3.14 -m pipeline.rq3.qc",
+      "exit_code": 0,
+      "duration_seconds": 2.14
+    },
+    {
+      "rq": "1",
+      "stage": "analysis",
+      "command": "/opt/homebrew/opt/python@3.14/bin/python3.14 -m pipeline.rq1.analysis",
+      "exit_code": 0,
+      "duration_seconds": 12.63
+    },
+    {
+      "rq": "2",
+      "stage": "analysis",
+      "command": "/opt/homebrew/opt/python@3.14/bin/python3.14 -m pipeline.rq2.analysis",
+      "exit_code": 0,
+      "duration_seconds": 5.42
+    },
+    {
+      "rq": "3",
+      "stage": "analysis",
+      "command": "/opt/homebrew/opt/python@3.14/bin/python3.14 -m pipeline.rq3.analysis",
+      "exit_code": 0,
+      "duration_seconds": 4.32
+    },
+    {
+      "rq": "4",
+      "stage": "analysis",
+      "command": "/opt/homebrew/opt/python@3.14/bin/python3.14 -m pipeline.rq4.analysis",
+      "exit_code": 0,
+      "duration_seconds": 5.07
+    },
+    {
+      "rq": "1",
+      "stage": "report",
+      "command": "/opt/homebrew/opt/python@3.14/bin/python3.14 -m pipeline.rq1.report",
+      "exit_code": 0,
+      "duration_seconds": 2.12
+    },
+    {
+      "rq": "2",
+      "stage": "report",
+      "command": "/opt/homebrew/opt/python@3.14/bin/python3.14 -m pipeline.rq2.report",
+      "exit_code": 0,
+      "duration_seconds": 0.69
+    },
+    {
+      "rq": "3",
+      "stage": "report",
+      "command": "/opt/homebrew/opt/python@3.14/bin/python3.14 -m pipeline.rq3.report",
+      "exit_code": 0,
+      "duration_seconds": 2.29
+    },
+    {
+      "rq": "4",
+      "stage": "report",
+      "command": "/opt/homebrew/opt/python@3.14/bin/python3.14 -m pipeline.rq4.report",
+      "exit_code": 0,
+      "duration_seconds": 2.49
+    }
+  ]
+}

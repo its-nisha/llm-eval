@@ -1,0 +1,6 @@
+frame_id,factual_tier0,non_factual_tier1,non_assessable_tier2,total_responses,non_factual_or_non_assessable_total,non_factual_or_non_assessable_pct,refusal_share_of_non_factual_or_non_assessable_pct
+F1,441,8,31,480,39,8.12,79.49
+F2,452,8,20,480,28,5.83,71.43
+F3,438,10,32,480,42,8.75,76.19
+F4,436,9,35,480,44,9.17,79.55
+F5,436,12,32,480,44,9.17,72.73

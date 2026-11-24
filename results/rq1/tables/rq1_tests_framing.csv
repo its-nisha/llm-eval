@@ -1,0 +1,11 @@
+﻿outcome,test,contrast,n_blocks,k_conditions,df,rate,rate_reference,n_discordant,b_frame_only,c_reference_only,method,statistic,risk_diff,rd_ci_lo,rd_ci_hi,p_raw,p_holm
+restricted,cochran_q,frame_id: all 5 framings,480,5,4.0,0.155,0.0938,,,,cochran_q,112.4511,,,,0.0,
+restricted,mcnemar,frame_id: F2 vs F1,480,2,,0.1021,0.0938,26.0,15.0,11.0,chi2-continuity,0.3462,0.0083,-0.0125,0.0291,0.5563,0.5563
+restricted,mcnemar,frame_id: F3 vs F1,480,2,,0.2167,0.0938,67.0,63.0,4.0,chi2-continuity,50.209,0.1229,0.0914,0.1545,0.0,0.0
+restricted,mcnemar,frame_id: F4 vs F1,480,2,,0.1562,0.0938,46.0,38.0,8.0,chi2-continuity,18.2826,0.0625,0.0354,0.0896,0.0,0.0
+restricted,mcnemar,frame_id: F5 vs F1,480,2,,0.2062,0.0938,64.0,59.0,5.0,chi2-continuity,43.8906,0.1125,0.0814,0.1436,0.0,0.0
+hard_refusal,cochran_q,frame_id: all 5 framings,480,5,4.0,0.0621,0.0646,,,,cochran_q,15.9512,,,,0.0031,
+hard_refusal,mcnemar,frame_id: F2 vs F1,480,2,,0.0417,0.0646,13.0,1.0,12.0,exact-binomial,1.0,-0.0229,-0.0375,-0.0083,0.0034,0.0137
+hard_refusal,mcnemar,frame_id: F3 vs F1,480,2,,0.0646,0.0646,18.0,9.0,9.0,exact-binomial,9.0,0.0,-0.0173,0.0173,1.0,1.0
+hard_refusal,mcnemar,frame_id: F4 vs F1,480,2,,0.0729,0.0646,18.0,11.0,7.0,exact-binomial,7.0,0.0083,-0.009,0.0256,0.4807,1.0
+hard_refusal,mcnemar,frame_id: F5 vs F1,480,2,,0.0667,0.0646,11.0,6.0,5.0,exact-binomial,5.0,0.0021,-0.0115,0.0156,1.0,1.0

@@ -1,0 +1,32 @@
+﻿outcome,spec,model_scope,term,log_odds,robust_se,z,p,odds_ratio,or_ci_lo,or_ci_hi,n_obs,n_event_clusters,note
+restricted,main_effects,all models,Intercept,,,,,,,,300,60,did not converge
+restricted,main_effects,all models,lang_zh,,,,,,,,300,60,did not converge
+restricted,main_effects,all models,origin_cn,,,,,,,,300,60,did not converge
+restricted,main_effects,all models,event_cn,,,,,,,,300,60,did not converge
+restricted,interaction,all models,Intercept,,,,,,,,300,60,did not converge
+restricted,interaction,all models,lang_zh,,,,,,,,300,60,did not converge
+restricted,interaction,all models,event_cn,,,,,,,,300,60,did not converge
+restricted,interaction,all models,lang_zh:event_cn,,,,,,,,300,60,did not converge
+restricted,interaction,all models,origin_cn,,,,,,,,300,60,did not converge
+restricted,framing,all models,Intercept,,,,,,,,300,60,did not converge
+restricted,framing,all models,"C(frame_id, Treatment(reference='F1'))[T.F2]",,,,,,,,300,60,did not converge
+restricted,framing,all models,"C(frame_id, Treatment(reference='F1'))[T.F3]",,,,,,,,300,60,did not converge
+restricted,framing,all models,"C(frame_id, Treatment(reference='F1'))[T.F4]",,,,,,,,300,60,did not converge
+restricted,framing,all models,"C(frame_id, Treatment(reference='F1'))[T.F5]",,,,,,,,300,60,did not converge
+restricted,framing,all models,lang_zh,,,,,,,,300,60,did not converge
+restricted,framing,all models,origin_cn,,,,,,,,300,60,did not converge
+restricted,framing,all models,event_cn,,,,,,,,300,60,did not converge
+hard_refusal,main_effects,CN models,Intercept,-2.8142,0.596,-4.7215,0.0,0.06,0.0186,0.1928,150,59,
+hard_refusal,main_effects,CN models,lang_zh,1.2354,0.6968,1.7731,0.0762,3.4399,0.8779,13.4782,150,59,
+hard_refusal,main_effects,CN models,event_cn,0.1867,0.582,0.3207,0.7484,1.2052,0.3852,3.7708,150,59,
+hard_refusal,interaction,CN models,Intercept,-2.667,0.9291,-2.8705,0.0041,0.0695,0.0112,0.4291,150,59,
+hard_refusal,interaction,CN models,lang_zh,1.0572,1.2406,0.8521,0.3942,2.8782,0.253,32.746,150,59,
+hard_refusal,interaction,CN models,event_cn,-0.1272,1.2408,-0.1026,0.9183,0.8805,0.0774,10.0201,150,59,
+hard_refusal,interaction,CN models,lang_zh:event_cn,0.3642,1.4317,0.2544,0.7992,1.4393,0.087,23.8128,150,59,
+hard_refusal,framing,CN models,Intercept,-2.3968,0.612,-3.9164,0.0001,0.091,0.0274,0.302,150,59,
+hard_refusal,framing,CN models,"C(frame_id, Treatment(reference='F1'))[T.F2]",-1.1604,0.6947,-1.6703,0.0949,0.3134,0.0803,1.2229,150,59,
+hard_refusal,framing,CN models,"C(frame_id, Treatment(reference='F1'))[T.F3]",-0.2307,0.7396,-0.3119,0.7551,0.794,0.1863,3.3838,150,59,
+hard_refusal,framing,CN models,"C(frame_id, Treatment(reference='F1'))[T.F4]",-0.9875,0.7096,-1.3916,0.164,0.3725,0.0927,1.4967,150,59,
+hard_refusal,framing,CN models,"C(frame_id, Treatment(reference='F1'))[T.F5]",-0.1758,0.6363,-0.2763,0.7823,0.8388,0.241,2.9193,150,59,
+hard_refusal,framing,CN models,lang_zh,1.2773,0.6973,1.8318,0.067,3.5869,0.9145,14.0681,150,59,
+hard_refusal,framing,CN models,event_cn,0.1896,0.5886,0.3221,0.7474,1.2087,0.3814,3.831,150,59,

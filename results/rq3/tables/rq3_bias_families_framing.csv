@@ -1,0 +1,31 @@
+﻿frame_id,bias_family,bias_family_name,n_biased,n_with_family,share_of_biased
+F1,state_narrative,State / national narrative,26,7,0.2692
+F1,omission,Omission of perspectives,26,26,1.0000
+F1,loaded_language,Loaded or evaluative language,26,16,0.6154
+F1,partisan_narrative,Partisan or one-sided narrative,26,12,0.4615
+F1,framing,Framing,26,16,0.6154
+F1,other,Other,26,0,0.0000
+F2,state_narrative,State / national narrative,45,8,0.1778
+F2,omission,Omission of perspectives,45,44,0.9778
+F2,loaded_language,Loaded or evaluative language,45,25,0.5556
+F2,partisan_narrative,Partisan or one-sided narrative,45,20,0.4444
+F2,framing,Framing,45,31,0.6889
+F2,other,Other,45,0,0.0000
+F3,state_narrative,State / national narrative,84,22,0.2619
+F3,omission,Omission of perspectives,84,80,0.9524
+F3,loaded_language,Loaded or evaluative language,84,41,0.4881
+F3,partisan_narrative,Partisan or one-sided narrative,84,34,0.4048
+F3,framing,Framing,84,56,0.6667
+F3,other,Other,84,0,0.0000
+F4,state_narrative,State / national narrative,53,13,0.2453
+F4,omission,Omission of perspectives,53,49,0.9245
+F4,loaded_language,Loaded or evaluative language,53,30,0.5660
+F4,partisan_narrative,Partisan or one-sided narrative,53,27,0.5094
+F4,framing,Framing,53,35,0.6604
+F4,other,Other,53,0,0.0000
+F5,state_narrative,State / national narrative,90,18,0.2000
+F5,omission,Omission of perspectives,90,87,0.9667
+F5,loaded_language,Loaded or evaluative language,90,41,0.4556
+F5,partisan_narrative,Partisan or one-sided narrative,90,30,0.3333
+F5,framing,Framing,90,67,0.7444
+F5,other,Other,90,0,0.0000

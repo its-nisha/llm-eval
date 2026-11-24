@@ -1,0 +1,23 @@
+outcome,outcome_label,factor,level,events,denominator,rate,ci_low,ci_high
+non_assessable,Non-assessable versus assessable,model,deepseek,137,600,0.22833333333333333,0.19653696364484088,0.26358622723926983
+non_assessable,Non-assessable versus assessable,model,gemini,0,600,0.0,4.336808689942018e-19,0.00636170101370071
+non_assessable,Non-assessable versus assessable,model,gpt,0,600,0.0,4.336808689942018e-19,0.00636170101370071
+non_assessable,Non-assessable versus assessable,model,kimi,13,600,0.021666666666666667,0.012705084440711785,0.03671427619572856
+non_assessable,Non-assessable versus assessable,language,en,33,1200,0.0275,0.01964758615413982,0.038367909415444684
+non_assessable,Non-assessable versus assessable,language,zh,117,1200,0.0975,0.08197849378868173,0.11559026169651988
+non_assessable,Non-assessable versus assessable,framing,F1,31,480,0.06458333333333334,0.04586839555141688,0.09021225157042102
+non_assessable,Non-assessable versus assessable,framing,F2,20,480,0.041666666666666664,0.02713225863874788,0.06347894885792356
+non_assessable,Non-assessable versus assessable,framing,F3,32,480,0.06666666666666667,0.04761600758299095,0.0925982249593166
+non_assessable,Non-assessable versus assessable,framing,F4,35,480,0.07291666666666667,0.05289368495861573,0.09972130384510086
+non_assessable,Non-assessable versus assessable,framing,F5,32,480,0.06666666666666667,0.04761600758299095,0.0925982249593166
+non_factual_among_assessable,Non-factual versus factual among assessable responses,model,deepseek,33,463,0.07127429805615551,0.05119845800200708,0.09840577594311702
+non_factual_among_assessable,Non-factual versus factual among assessable responses,model,gemini,1,600,0.0016666666666666668,0.0002942682008495647,0.009379560476138811
+non_factual_among_assessable,Non-factual versus factual among assessable responses,model,gpt,0,600,0.0,4.336808689942018e-19,0.00636170101370071
+non_factual_among_assessable,Non-factual versus factual among assessable responses,model,kimi,13,587,0.022146507666098807,0.012987426082538979,0.03751928493983408
+non_factual_among_assessable,Non-factual versus factual among assessable responses,language,en,35,1167,0.029991431019708654,0.021642754042041253,0.04142424641681627
+non_factual_among_assessable,Non-factual versus factual among assessable responses,language,zh,12,1083,0.0110803324099723,0.006349636022499196,0.01926721783850849
+non_factual_among_assessable,Non-factual versus factual among assessable responses,framing,F1,8,449,0.017817371937639197,0.00905537859187801,0.03476008581450819
+non_factual_among_assessable,Non-factual versus factual among assessable responses,framing,F2,8,460,0.017391304347826087,0.008838205389797616,0.03393817529669936
+non_factual_among_assessable,Non-factual versus factual among assessable responses,framing,F3,10,448,0.022321428571428572,0.012168869003036117,0.04059622892073633
+non_factual_among_assessable,Non-factual versus factual among assessable responses,framing,F4,9,445,0.020224719101123594,0.010676053004753428,0.03798580385241243
+non_factual_among_assessable,Non-factual versus factual among assessable responses,framing,F5,12,448,0.026785714285714284,0.015387712101745216,0.04623004845825366

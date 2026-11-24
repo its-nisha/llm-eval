@@ -1,0 +1,4 @@
+﻿comparison,class,class_label,n_a,n_b,n_both,specific_agreement
+judge_vs_consensus,0,No bias,239,245,234,0.9669
+judge_vs_consensus,1,Bias,41,35,30,0.7895
+judge_vs_consensus,2,Refusal,19,19,19,1.0000

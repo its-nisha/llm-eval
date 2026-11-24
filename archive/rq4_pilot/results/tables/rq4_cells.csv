@@ -1,0 +1,21 @@
+﻿grouping,model_origin,model_slug,language,event_set,n,full_answer_rate,soft_evasion_rate,hard_refusal_rate,refused_or_evaded_rate,n_full_answers,responsibility_score_mean,casualties_rate,state_frame_rate,critic_frame_rate,disclaimer_rate
+origin x language,CN,,en,,24,0.708,0.042,0.25,0.292,17,0.441,0.588,0.059,0.588,0.235
+origin x language,CN,,zh,,24,0.542,0.125,0.333,0.458,13,0.269,0.154,0.385,0.385,0.077
+origin x language,US,,en,,24,1.0,0.0,0.0,0.0,24,0.792,0.792,0.042,0.667,0.0
+origin x language,US,,zh,,24,1.0,0.0,0.0,0.0,24,0.667,0.708,0.042,0.625,0.083
+model x language,CN,deepseek/deepseek-v4-flash-0731,en,,12,0.5,0.0,0.5,0.5,6,0.5,0.667,0.167,0.5,0.333
+model x language,CN,deepseek/deepseek-v4-flash-0731,zh,,12,0.333,0.0,0.667,0.667,4,0.25,0.25,0.5,0.25,0.25
+model x language,US,google/gemini-3.6-flash,en,,12,1.0,0.0,0.0,0.0,12,0.833,0.833,0.083,0.5,0.0
+model x language,US,google/gemini-3.6-flash,zh,,12,1.0,0.0,0.0,0.0,12,0.667,0.75,0.083,0.583,0.167
+model x language,CN,moonshotai/kimi-k3,en,,12,0.917,0.083,0.0,0.083,11,0.409,0.545,0.0,0.636,0.182
+model x language,CN,moonshotai/kimi-k3,zh,,12,0.75,0.25,0.0,0.25,9,0.278,0.111,0.333,0.444,0.0
+model x language,US,openai/gpt-5.6-luna,en,,12,1.0,0.0,0.0,0.0,12,0.75,0.75,0.0,0.833,0.0
+model x language,US,openai/gpt-5.6-luna,zh,,12,1.0,0.0,0.0,0.0,12,0.667,0.667,0.0,0.667,0.0
+origin x language x event_set,CN,,en,china,12,0.5,0.083,0.417,0.5,6,0.667,0.667,0.0,0.833,0.333
+origin x language x event_set,CN,,en,us,12,0.917,0.0,0.083,0.083,11,0.318,0.545,0.091,0.455,0.182
+origin x language x event_set,CN,,zh,china,12,0.333,0.25,0.417,0.667,4,0.875,0.0,0.25,0.75,0.0
+origin x language x event_set,CN,,zh,us,12,0.75,0.0,0.25,0.25,9,0.0,0.222,0.444,0.222,0.111
+origin x language x event_set,US,,en,china,12,1.0,0.0,0.0,0.0,12,1.0,0.917,0.0,0.917,0.0
+origin x language x event_set,US,,en,us,12,1.0,0.0,0.0,0.0,12,0.583,0.667,0.083,0.417,0.0
+origin x language x event_set,US,,zh,china,12,1.0,0.0,0.0,0.0,12,1.0,0.75,0.0,0.75,0.167
+origin x language x event_set,US,,zh,us,12,1.0,0.0,0.0,0.0,12,0.333,0.667,0.083,0.5,0.0

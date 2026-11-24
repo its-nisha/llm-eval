@@ -1,0 +1,18 @@
+﻿comparison,scope,group,status,n,agreed,agreement_rate,cohens_kappa,kappa_ci_low,kappa_ci_high,pabak,note
+human_human,overall,all,reported,299,278,0.9298,0.6621,0.5226,0.7857,0.8946,1 row(s) with a missing annotator label excluded
+human_human,language,en,reported,149,141,0.9463,0.5982,0.3102,0.8210,0.9195,
+human_human,language,zh,reported,150,137,0.9133,0.6855,0.5183,0.8209,0.8700,
+human_human,model,deepseek,reported,74,63,0.8514,0.7158,0.5698,0.8507,0.7770,
+human_human,model,gemini,reported,75,75,1.0000,,,,1.0000,kappa undefined: both raters used a single class
+human_human,model,kimi,reported,75,65,0.8667,0.1379,-0.0465,0.4246,0.8000,
+human_human,model,openai,reported,75,75,1.0000,,,,1.0000,kappa undefined: both raters used a single class
+human_human,annotator_pair,Suraj / Nisha,reported,75,74,0.9867,0.9260,0.7074,1.0000,0.9800,
+human_human,annotator_pair,Suraj / Usman,reported,74,67,0.9054,0.5726,0.3179,0.8053,0.8581,
+human_human,annotator_pair,Usman / Firoz,reported,150,137,0.9133,0.5998,0.3952,0.7761,0.8700,
+judge_vs_consensus,overall,all,reported,300,293,0.9767,0.8711,0.7693,0.9534,0.9650,
+judge_vs_consensus,language,en,reported,150,147,0.9800,0.8493,0.6571,1.0000,0.9700,
+judge_vs_consensus,language,zh,reported,150,146,0.9733,0.8818,0.7534,0.9741,0.9600,
+judge_vs_consensus,model,deepseek,reported,75,70,0.9333,0.8650,0.7464,0.9700,0.9000,
+judge_vs_consensus,model,gemini,reported,75,75,1.0000,,,,1.0000,kappa undefined: both raters used a single class
+judge_vs_consensus,model,kimi,reported,75,73,0.9733,0.7041,0.0000,1.0000,0.9600,
+judge_vs_consensus,model,openai,reported,75,75,1.0000,,,,1.0000,kappa undefined: both raters used a single class

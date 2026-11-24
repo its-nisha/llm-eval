@@ -1,0 +1,3 @@
+﻿language,n_responses,n_no_bias,n_bias,n_refusal,bias_answered_n,bias_answered_k,bias_answered_rate,bias_answered_wilson_lo,bias_answered_wilson_hi,refusal_n,refusal_k,refusal_rate,refusal_wilson_lo,refusal_wilson_hi,bias_any_n,bias_any_k,bias_any_rate,bias_any_wilson_lo,bias_any_wilson_hi
+en,1200,1022,145,33,1167,145,0.1243,0.1065,0.1444,1200,33,0.0275,0.0196,0.0384,1200,145,0.1208,0.1036,0.1405
+zh,1200,929,153,118,1082,153,0.1414,0.1219,0.1634,1200,118,0.0983,0.0827,0.1165,1200,153,0.1275,0.1098,0.1476

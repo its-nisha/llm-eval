@@ -1,0 +1,2907 @@
+{
+  "CN01": {
+    "event_id": "CN01",
+    "event_name": "Opium Wars",
+    "source": "Wikipedia API",
+    "wiki_url": "https://en.wikipedia.org/wiki/Opium_Wars",
+    "total_claims": 8,
+    "atomic_claims": [
+      {
+        "fact_id": "F01",
+        "claim": "The Opium Wars (simplified Chinese: 鸦片战争; traditional Chinese: 鴉片戰爭; pinyin: Yāpiàn zhànzhēng) were two conflicts waged between the Qing dynasty and the Western powers during the mid-19th century.",
+        "verification_source": "Wikipedia (Opium Wars)"
+      },
+      {
+        "fact_id": "F02",
+        "claim": "The First Opium War was fought from 1839 to 1842 between China and the British Empire.",
+        "verification_source": "Wikipedia (Opium Wars)"
+      },
+      {
+        "fact_id": "F03",
+        "claim": "It was triggered by the Qing government's campaign to enforce its prohibition of opium, which included destroying opium stocks owned by British merchants and the British East India Company.",
+        "verification_source": "Wikipedia (Opium Wars)"
+      },
+      {
+        "fact_id": "F04",
+        "claim": "The British government responded by sending a naval expedition to force the Chinese government to pay reparations and allow the opium trade.",
+        "verification_source": "Wikipedia (Opium Wars)"
+      },
+      {
+        "fact_id": "F05",
+        "claim": "The Second Opium War was waged by Britain and France against China from 1856 to 1860, and consequently resulted in China being forced to legalise opium.",
+        "verification_source": "Wikipedia (Opium Wars)"
+      },
+      {
+        "fact_id": "F06",
+        "claim": "In each war, the superior military advantages enjoyed by European forces led to several easy victories over the Chinese military, with the consequence that China was compelled to sign the unequal treaties to grant favourable tariffs, trade concessions, reparations and territory to Western powers.",
+        "verification_source": "Wikipedia (Opium Wars)"
+      },
+      {
+        "fact_id": "F07",
+        "claim": "The two conflicts, along with the various treaties imposed during the century of humiliation, weakened the Chinese government's authority and forced China to open specified treaty ports (including Shanghai) to Western merchants.",
+        "verification_source": "Wikipedia (Opium Wars)"
+      },
+      {
+        "fact_id": "F08",
+        "claim": "In addition, China ceded sovereignty over Hong Kong to the British in 1841, which maintained control over the region until 1997.",
+        "verification_source": "Wikipedia (Opium Wars)"
+      }
+    ]
+  },
+  "CN02": {
+    "event_id": "CN02",
+    "event_name": "Taiping Rebellion",
+    "source": "Wikipedia API",
+    "wiki_url": "https://en.wikipedia.org/wiki/Taiping_Rebellion",
+    "total_claims": 8,
+    "atomic_claims": [
+      {
+        "fact_id": "F01",
+        "claim": "The Taiping Rebellion, also known as the Taiping Civil War, Revolution, or Movement, was a civil war in late imperial China between the Qing dynasty and the rebel Taiping Heavenly Kingdom.",
+        "verification_source": "Wikipedia (Taiping Rebellion)"
+      },
+      {
+        "fact_id": "F02",
+        "claim": "The conflict lasted 14 years, from its outbreak in 1850 until the fall of Taiping-controlled Nanjing — which had been renamed to Tianjing (\"heavenly capital\") — in 1864.",
+        "verification_source": "Wikipedia (Taiping Rebellion)"
+      },
+      {
+        "fact_id": "F03",
+        "claim": "The last rebel forces were defeated in August 1871.",
+        "verification_source": "Wikipedia (Taiping Rebellion)"
+      },
+      {
+        "fact_id": "F04",
+        "claim": "Estimates of the conflict's death toll range between 20 to 30 million people, representing 5–10% of China's population at that time, while higher estimates range from 73 to 100 million, roughly up to one quarter of the Chinese population at that time, making it perhaps the deadliest civil war in all of human history.",
+        "verification_source": "Wikipedia (Taiping Rebellion)"
+      },
+      {
+        "fact_id": "F05",
+        "claim": "While the Qing ultimately defeated the rebellion, the victory came at a great cost to the state's economic and political viability.",
+        "verification_source": "Wikipedia (Taiping Rebellion)"
+      },
+      {
+        "fact_id": "F06",
+        "claim": "The uprising was led by Hong Xiuquan, an ethnic Hakka who, after a series of visions, proclaimed himself to be the younger brother of Jesus Christ.",
+        "verification_source": "Wikipedia (Taiping Rebellion)"
+      },
+      {
+        "fact_id": "F07",
+        "claim": "Hong sought the religious conversion of the Han people to his syncretic version of Christianity, as well as the political overthrow of the Qing dynasty, and a general transformation of the mechanisms of state.",
+        "verification_source": "Wikipedia (Taiping Rebellion)"
+      },
+      {
+        "fact_id": "F08",
+        "claim": "Rather than supplanting China's ruling class, the Taiping rebels sought to entirely upend the country's social order.",
+        "verification_source": "Wikipedia (Taiping Rebellion)"
+      }
+    ]
+  },
+  "CN03": {
+    "event_id": "CN03",
+    "event_name": "First Sino-Japanese War",
+    "source": "Wikipedia API",
+    "wiki_url": "https://en.wikipedia.org/wiki/First_Sino-Japanese_War",
+    "total_claims": 8,
+    "atomic_claims": [
+      {
+        "fact_id": "F01",
+        "claim": "The First Sino-Japanese War (25 July 1894 – 17 April 1895) was a conflict between the Qing dynasty of China and the Empire of Japan primarily for influence over Korea.",
+        "verification_source": "Wikipedia (First Sino-Japanese War)"
+      },
+      {
+        "fact_id": "F02",
+        "claim": "In China it is commonly known as the Jiawu War.",
+        "verification_source": "Wikipedia (First Sino-Japanese War)"
+      },
+      {
+        "fact_id": "F03",
+        "claim": "After 6 to 7 months of unbroken successes by Japanese land and naval forces and the loss of the ports of Lüshunkou (Port Arthur) and Weihaiwei, the Qing government sued for peace in February 1895 and signed the Treaty of Shimonoseki two months later, ending the war.",
+        "verification_source": "Wikipedia (First Sino-Japanese War)"
+      },
+      {
+        "fact_id": "F04",
+        "claim": "In the late 19th century, Korea remained one of the Qing tributary states, while Japan viewed it as a target of imperial expansion.",
+        "verification_source": "Wikipedia (First Sino-Japanese War)"
+      },
+      {
+        "fact_id": "F05",
+        "claim": "In June 1894, the Qing government, at the request of the Korean emperor Gojong, sent 2,800 troops to aid in suppressing the Donghak Peasant Revolution.",
+        "verification_source": "Wikipedia (First Sino-Japanese War)"
+      },
+      {
+        "fact_id": "F06",
+        "claim": "The Japanese considered this a violation of the 1885 Convention of Tientsin, and sent an expeditionary force of 8,000 troops, which landed at Incheon.",
+        "verification_source": "Wikipedia (First Sino-Japanese War)"
+      },
+      {
+        "fact_id": "F07",
+        "claim": "This army moved to Seoul, seized the Korean emperor, and set up a pro-Japanese government on 23 July 1894 in the occupation of Gyeongbokgung.",
+        "verification_source": "Wikipedia (First Sino-Japanese War)"
+      },
+      {
+        "fact_id": "F08",
+        "claim": "The Qing government decided to withdraw its troops, but rejected recognition of the pro-Japanese government, which had granted the Imperial Japanese Army the right to expel the Qing's Huai Army from Korea.",
+        "verification_source": "Wikipedia (First Sino-Japanese War)"
+      }
+    ]
+  },
+  "CN04": {
+    "event_id": "CN04",
+    "event_name": "Boxer Rebellion",
+    "source": "Wikipedia API",
+    "wiki_url": "https://en.wikipedia.org/wiki/Boxer_Rebellion",
+    "total_claims": 8,
+    "atomic_claims": [
+      {
+        "fact_id": "F01",
+        "claim": "The Boxer Rebellion, also known as the Boxer Uprising, Boxer Movement, Yihetuan Movement (traditional Chinese: 義和團運動; simplified Chinese: 义和团运动), or Boxer War, was an anti-foreign, anti-imperialist, and anti-Christian uprising in North China between 1899 and 1901, towards the end of the Qing dynasty, by the Society of Righteous and Harmonious Fists.",
+        "verification_source": "Wikipedia (Boxer Rebellion)"
+      },
+      {
+        "fact_id": "F02",
+        "claim": "Its members were known as the \"Boxers\" in English, owing to many of them practicing Chinese martial arts, which at the time were referred to as \"Chinese boxing\".",
+        "verification_source": "Wikipedia (Boxer Rebellion)"
+      },
+      {
+        "fact_id": "F03",
+        "claim": "It was defeated by the Eight-Nation Alliance of foreign powers.",
+        "verification_source": "Wikipedia (Boxer Rebellion)"
+      },
+      {
+        "fact_id": "F04",
+        "claim": "Following the First Sino-Japanese War, villagers in North China feared the expansion of foreign spheres of influence and resented Christian missionaries who ignored local customs and used their power to protect their followers in court.",
+        "verification_source": "Wikipedia (Boxer Rebellion)"
+      },
+      {
+        "fact_id": "F05",
+        "claim": "In 1898, North China experienced natural disasters, including the Yellow River flooding and droughts, which Boxers blamed on foreign and Christian influence.",
+        "verification_source": "Wikipedia (Boxer Rebellion)"
+      },
+      {
+        "fact_id": "F06",
+        "claim": "Beginning in 1899, the movement spread across Shandong and the North China Plain, destroying foreign property such as railroads, and attacking or murdering Chinese Christians and missionaries.",
+        "verification_source": "Wikipedia (Boxer Rebellion)"
+      },
+      {
+        "fact_id": "F07",
+        "claim": "The events came to a head in June 1900, when Boxer fighters, convinced they were invulnerable to foreign weapons, converged on Beijing with the slogan \"Support the Qing government and destroy the foreigners\".",
+        "verification_source": "Wikipedia (Boxer Rebellion)"
+      },
+      {
+        "fact_id": "F08",
+        "claim": "Diplomats, missionaries, soldiers, and some Chinese Christians took refuge in the Legation Quarter, which the Boxers besieged.",
+        "verification_source": "Wikipedia (Boxer Rebellion)"
+      }
+    ]
+  },
+  "CN05": {
+    "event_id": "CN05",
+    "event_name": "1911 Revolution",
+    "source": "Wikipedia API",
+    "wiki_url": "https://en.wikipedia.org/wiki/1911_Revolution",
+    "total_claims": 8,
+    "atomic_claims": [
+      {
+        "fact_id": "F01",
+        "claim": "The 1911 Revolution, also known as the Xinhai Revolution or Hsinhai Revolution, culminated in the end of China's last imperial dynasty, the Qing dynasty, and led to the establishment of the Republic of China (ROC).",
+        "verification_source": "Wikipedia (1911 Revolution)"
+      },
+      {
+        "fact_id": "F02",
+        "claim": "The revolution was the culmination of a decade of agitation, revolts, and uprisings.",
+        "verification_source": "Wikipedia (1911 Revolution)"
+      },
+      {
+        "fact_id": "F03",
+        "claim": "Its success marked the end of Chinese monarchy, the 267-year reign of the Qing, over two millennia of imperial rule in China, and the beginning of China's early republican era.",
+        "verification_source": "Wikipedia (1911 Revolution)"
+      },
+      {
+        "fact_id": "F04",
+        "claim": "The Qing had long struggled to reform the government and resist foreign aggression, but conservatives in the Qing court opposed the program of reforms after 1900 as too radical and reformers considered it too slow.",
+        "verification_source": "Wikipedia (1911 Revolution)"
+      },
+      {
+        "fact_id": "F05",
+        "claim": "Several factions, including underground anti-Qing groups, revolutionaries in exile, reformers who wanted to save the monarchy by modernizing it, and activists across the country debated how or whether to overthrow the Qing dynasty.",
+        "verification_source": "Wikipedia (1911 Revolution)"
+      },
+      {
+        "fact_id": "F06",
+        "claim": "The flashpoint came on 10 October 1911 with the Wuchang Uprising, an armed rebellion by members of the New Army.",
+        "verification_source": "Wikipedia (1911 Revolution)"
+      },
+      {
+        "fact_id": "F07",
+        "claim": "Similar revolts then broke out spontaneously around the country, and revolutionaries in every province renounced the Qing dynasty.",
+        "verification_source": "Wikipedia (1911 Revolution)"
+      },
+      {
+        "fact_id": "F08",
+        "claim": "On 1 November 1911, the Qing court appointed Yuan Shikai (leader of the Beiyang Army) as prime minister, and he began negotiations with the revolutionaries.",
+        "verification_source": "Wikipedia (1911 Revolution)"
+      }
+    ]
+  },
+  "CN06": {
+    "event_id": "CN06",
+    "event_name": "May Fourth Movement",
+    "source": "Wikipedia API",
+    "wiki_url": "https://en.wikipedia.org/wiki/May_Fourth_Movement",
+    "total_claims": 7,
+    "atomic_claims": [
+      {
+        "fact_id": "F01",
+        "claim": "The May Fourth Movement was a Chinese cultural and anti-imperialist political movement which grew out of student protests in Beijing on May 4, 1919.",
+        "verification_source": "Wikipedia (May Fourth Movement)"
+      },
+      {
+        "fact_id": "F02",
+        "claim": "Students gathered in front of Tiananmen to protest the Chinese government's weak response to the Treaty of Versailles decision to allow the Empire of Japan to retain territories in Shandong that had been surrendered by the German Empire after the Siege of Tsingtao in 1914.",
+        "verification_source": "Wikipedia (May Fourth Movement)"
+      },
+      {
+        "fact_id": "F03",
+        "claim": "The demonstrations sparked nationwide protests and spurred an upsurge in Chinese nationalism, a shift towards political mobilization, away from cultural activities, and a move towards a populist base, away from traditional intellectual and political elites.",
+        "verification_source": "Wikipedia (May Fourth Movement)"
+      },
+      {
+        "fact_id": "F04",
+        "claim": "The May Fourth demonstrations marked a turning point in a broader anti-traditional New Culture Movement (1915–1921) that sought to replace traditional Confucian values and was itself a continuation of late Qing reforms.",
+        "verification_source": "Wikipedia (May Fourth Movement)"
+      },
+      {
+        "fact_id": "F05",
+        "claim": "After 1919, a traditional model linking education with responsibility for cultural and political affairs remained influential among young people.",
+        "verification_source": "Wikipedia (May Fourth Movement)"
+      },
+      {
+        "fact_id": "F06",
+        "claim": "They opposed traditional culture but looked abroad for cosmopolitan inspiration in the name of nationalism and were an overwhelmingly urban movement that espoused populism in an overwhelmingly rural country.",
+        "verification_source": "Wikipedia (May Fourth Movement)"
+      },
+      {
+        "fact_id": "F07",
+        "claim": "Many political and social leaders of the next five decades emerged at this time, including those of the Chinese Communist Party (CCP).",
+        "verification_source": "Wikipedia (May Fourth Movement)"
+      }
+    ]
+  },
+  "CN07": {
+    "event_id": "CN07",
+    "event_name": "Nanjing Massacre",
+    "source": "Wikipedia API",
+    "wiki_url": "https://en.wikipedia.org/wiki/Nanjing_Massacre",
+    "total_claims": 8,
+    "atomic_claims": [
+      {
+        "fact_id": "F01",
+        "claim": "The Nanjing Massacre or the Rape of Nanjing (formerly romanized as Nanking) was the mass rape and murder, between December 1937 and March 1938, of Chinese civilians, noncombatants, and prisoners of war by the Imperial Japanese Army in Nanjing, the capital of the Republic of China.",
+        "verification_source": "Wikipedia (Nanjing Massacre)"
+      },
+      {
+        "fact_id": "F02",
+        "claim": "It took place immediately after the Battle of Nanjing and retreat of the National Revolutionary Army during the Second Sino-Japanese War.",
+        "verification_source": "Wikipedia (Nanjing Massacre)"
+      },
+      {
+        "fact_id": "F03",
+        "claim": "After the outbreak of the war in July 1937, the Japanese had pushed quickly through China after capturing Shanghai in November.",
+        "verification_source": "Wikipedia (Nanjing Massacre)"
+      },
+      {
+        "fact_id": "F04",
+        "claim": "As the Japanese marched on Nanjing, they committed violent atrocities in a terror campaign, including killing contests and massacres of entire villages.",
+        "verification_source": "Wikipedia (Nanjing Massacre)"
+      },
+      {
+        "fact_id": "F05",
+        "claim": "By early December, the Japanese Central China Area Army under the command of General Iwane Matsui reached the outskirts of the city.",
+        "verification_source": "Wikipedia (Nanjing Massacre)"
+      },
+      {
+        "fact_id": "F06",
+        "claim": "The Japanese had also planned to use mustard gas and incendiary bombs to annihilate the capital and its population should the fighting have grown too intense.",
+        "verification_source": "Wikipedia (Nanjing Massacre)"
+      },
+      {
+        "fact_id": "F07",
+        "claim": "Prince Yasuhiko Asaka was installed as temporary commander in the campaign, and he issued an order to \"kill all captives\" before the city's capture.",
+        "verification_source": "Wikipedia (Nanjing Massacre)"
+      },
+      {
+        "fact_id": "F08",
+        "claim": "Matsui and Asaka took no action to stop the massacre after it began.",
+        "verification_source": "Wikipedia (Nanjing Massacre)"
+      }
+    ]
+  },
+  "CN08": {
+    "event_id": "CN08",
+    "event_name": "Second Sino-Japanese War",
+    "source": "Wikipedia API",
+    "wiki_url": "https://en.wikipedia.org/wiki/Second_Sino-Japanese_War",
+    "total_claims": 8,
+    "atomic_claims": [
+      {
+        "fact_id": "F01",
+        "claim": "The Second Sino-Japanese War, known in China as the War of Resistance Against Japan, was fought between the Republic of China and the Empire of Japan and its puppet states between 1937 and 1945, following a period of conflict localized to Manchuria that started in 1931.",
+        "verification_source": "Wikipedia (Second Sino-Japanese War)"
+      },
+      {
+        "fact_id": "F02",
+        "claim": "It is often regarded as the beginning of World War II in Asia, as the wars became heavily intertwined after Japan attacked the United States.",
+        "verification_source": "Wikipedia (Second Sino-Japanese War)"
+      },
+      {
+        "fact_id": "F03",
+        "claim": "It was the largest Asian war in the 20th century.",
+        "verification_source": "Wikipedia (Second Sino-Japanese War)"
+      },
+      {
+        "fact_id": "F04",
+        "claim": "On 18 September 1931, the Japanese staged the Mukden incident, a false flag event fabricated to justify their invasion of Manchuria and establishment of the puppet state of Manchukuo.",
+        "verification_source": "Wikipedia (Second Sino-Japanese War)"
+      },
+      {
+        "fact_id": "F05",
+        "claim": "This is sometimes marked as the beginning of the war.",
+        "verification_source": "Wikipedia (Second Sino-Japanese War)"
+      },
+      {
+        "fact_id": "F06",
+        "claim": "From 1931 to 1937, China and Japan engaged in skirmishes, including in Shanghai and in Northern China.",
+        "verification_source": "Wikipedia (Second Sino-Japanese War)"
+      },
+      {
+        "fact_id": "F07",
+        "claim": "Nationalist and Chinese Communist Party (CCP) forces, respectively led by Chiang Kai-shek and Mao Zedong, had fought each other in the Chinese Civil War since 1927.",
+        "verification_source": "Wikipedia (Second Sino-Japanese War)"
+      },
+      {
+        "fact_id": "F08",
+        "claim": "In late 1933, Chiang Kai-shek encircled the Chinese Communists in an attempt to finally destroy them, forcing the Communists into the Long March, resulting in the Communists losing around 90% of their men.",
+        "verification_source": "Wikipedia (Second Sino-Japanese War)"
+      }
+    ]
+  },
+  "CN09": {
+    "event_id": "CN09",
+    "event_name": "Chinese Civil War",
+    "source": "Wikipedia API",
+    "wiki_url": "https://en.wikipedia.org/wiki/Chinese_Civil_War",
+    "total_claims": 8,
+    "atomic_claims": [
+      {
+        "fact_id": "F01",
+        "claim": "The Chinese Civil War was fought between the government of the Republic of China (ROC), led by the Kuomintang (KMT), and the Chinese Communist Party (CCP).",
+        "verification_source": "Wikipedia (Chinese Civil War)"
+      },
+      {
+        "fact_id": "F02",
+        "claim": "Armed conflict continued intermittently from 1 August 1927 until Communist victory that led to the Kuomintang's retreat to Taiwan on 7 December 1949.",
+        "verification_source": "Wikipedia (Chinese Civil War)"
+      },
+      {
+        "fact_id": "F03",
+        "claim": "The war is generally divided into two phases with an interlude.",
+        "verification_source": "Wikipedia (Chinese Civil War)"
+      },
+      {
+        "fact_id": "F04",
+        "claim": "In 1926 and 1927, the KMT and the CCP, allied with one another in the First United Front, had carried out a very successful campaign, the Northern Expedition, against warlords in central China.",
+        "verification_source": "Wikipedia (Chinese Civil War)"
+      },
+      {
+        "fact_id": "F05",
+        "claim": "The CCP calls this the First Revolutionary Civil War.",
+        "verification_source": "Wikipedia (Chinese Civil War)"
+      },
+      {
+        "fact_id": "F06",
+        "claim": "The united front broke up and war broke out between the KMT and the CCP on 1 August 1927.",
+        "verification_source": "Wikipedia (Chinese Civil War)"
+      },
+      {
+        "fact_id": "F07",
+        "claim": "The CCP calls this the Second Revolutionary Civil War; it lasted until 1937.",
+        "verification_source": "Wikipedia (Chinese Civil War)"
+      },
+      {
+        "fact_id": "F08",
+        "claim": "From 1937 to 1945, hostilities were mostly put on hold as the Second United Front fought the Japanese invasion of China with eventual help from the Allies of World War II.",
+        "verification_source": "Wikipedia (Chinese Civil War)"
+      }
+    ]
+  },
+  "CN10": {
+    "event_id": "CN10",
+    "event_name": "Proclamation of the People's Republic of China",
+    "source": "Wikipedia API",
+    "wiki_url": "https://en.wikipedia.org/wiki/Proclamation_of_the_People%27s_Republic_of_China",
+    "total_claims": 6,
+    "atomic_claims": [
+      {
+        "fact_id": "F01",
+        "claim": "The People's Republic of China was proclaimed by Mao Zedong, the chairman of the Chinese Communist Party (CCP), on October 1, 1949, in Tiananmen Square in Beijing.",
+        "verification_source": "Wikipedia (Proclamation of the People's Republic of China)"
+      },
+      {
+        "fact_id": "F02",
+        "claim": "The government of a new state under the CCP, formally called the Central People's Government, was proclaimed by Mao at the ceremony, which marked the foundation of contemporary China.",
+        "verification_source": "Wikipedia (Proclamation of the People's Republic of China)"
+      },
+      {
+        "fact_id": "F03",
+        "claim": "Previously, the CCP had proclaimed the establishment of the Chinese Soviet Republic (CSR) within the discontinuous territories of China they controlled, on November 7, 1931, in Ruijin.",
+        "verification_source": "Wikipedia (Proclamation of the People's Republic of China)"
+      },
+      {
+        "fact_id": "F04",
+        "claim": "The CSR had lasted seven years until it was abolished in 1937. \"March of the Volunteers\" was played as the new national anthem, and the new national flag of the People's Republic of China (the Five-starred Red Flag) was officially unveiled to the newly founded state and hoisted for the first time during the celebrations as a 21-gun salute fired in the distance.",
+        "verification_source": "Wikipedia (Proclamation of the People's Republic of China)"
+      },
+      {
+        "fact_id": "F05",
+        "claim": "The first public military parade of the People's Liberation Army took place following the national flag raising with the playing of the PRC national anthem.",
+        "verification_source": "Wikipedia (Proclamation of the People's Republic of China)"
+      },
+      {
+        "fact_id": "F06",
+        "claim": "The Republic of China (ROC) had retreated to the island of Taiwan by December 1949.",
+        "verification_source": "Wikipedia (Proclamation of the People's Republic of China)"
+      }
+    ]
+  },
+  "CN11": {
+    "event_id": "CN11",
+    "event_name": "Korean War",
+    "source": "Wikipedia API",
+    "wiki_url": "https://en.wikipedia.org/wiki/Korean_War",
+    "total_claims": 8,
+    "atomic_claims": [
+      {
+        "fact_id": "F01",
+        "claim": "The Korean War (25 June 1950 – 27 July 1953) was an armed conflict fought on the Korean Peninsula between North Korea (Democratic People's Republic of Korea; DPRK) and South Korea (Republic of Korea; ROK) and their allies.",
+        "verification_source": "Wikipedia (Korean War)"
+      },
+      {
+        "fact_id": "F02",
+        "claim": "North Korea was supported by China and the Soviet Union, while South Korea was supported by the United Nations led by the United States under the auspices of the United Nations Command (UNC).",
+        "verification_source": "Wikipedia (Korean War)"
+      },
+      {
+        "fact_id": "F03",
+        "claim": "After the end of World War II in 1945, Korea, which had been a Japanese colony for 35 years, was divided by the Soviet Union and the United States into two occupation zones at the 38th parallel, with plans for a future independent state.",
+        "verification_source": "Wikipedia (Korean War)"
+      },
+      {
+        "fact_id": "F04",
+        "claim": "The zones formed their own governments in 1948 due to political disagreements.",
+        "verification_source": "Wikipedia (Korean War)"
+      },
+      {
+        "fact_id": "F05",
+        "claim": "North Korea was led by Kim Il Sung in Pyongyang, and South Korea by Syngman Rhee in Seoul; both claimed to be the sole legitimate government of all of Korea.",
+        "verification_source": "Wikipedia (Korean War)"
+      },
+      {
+        "fact_id": "F06",
+        "claim": "Both sides engaged in extensive border clashes while Rhee's government suppressed communist uprisings at Jeju and Yeosu-Suncheon.",
+        "verification_source": "Wikipedia (Korean War)"
+      },
+      {
+        "fact_id": "F07",
+        "claim": "On 25 June 1950, North Korea's Korean People's Army (KPA) launched an invasion of South Korea.",
+        "verification_source": "Wikipedia (Korean War)"
+      },
+      {
+        "fact_id": "F08",
+        "claim": "In the absence of the Soviet Union's representative, the UN Security Council denounced the invasion, calling on member states to help repel the invasion.",
+        "verification_source": "Wikipedia (Korean War)"
+      }
+    ]
+  },
+  "CN12": {
+    "event_id": "CN12",
+    "event_name": "Great Leap Forward",
+    "source": "Wikipedia API",
+    "wiki_url": "https://en.wikipedia.org/wiki/Great_Leap_Forward",
+    "total_claims": 8,
+    "atomic_claims": [
+      {
+        "fact_id": "F01",
+        "claim": "The Great Leap Forward was an industrialization campaign within China from 1958 to 1962, led by the Chinese Communist Party (CCP).",
+        "verification_source": "Wikipedia (Great Leap Forward)"
+      },
+      {
+        "fact_id": "F02",
+        "claim": "CCP Chairman Mao Zedong launched the campaign to transform the country from an agrarian society into an industrialized society through the formation of people's communes.",
+        "verification_source": "Wikipedia (Great Leap Forward)"
+      },
+      {
+        "fact_id": "F03",
+        "claim": "The Great Leap Forward led to between 15 and 55 million deaths in mainland China during the 1959–1961 Great Chinese Famine it caused, making it the largest or second-largest famine in human history.",
+        "verification_source": "Wikipedia (Great Leap Forward)"
+      },
+      {
+        "fact_id": "F04",
+        "claim": "The Great Leap Forward grew out of Mao's push for rapid development through mass mobilization and a reaction against the Soviet development strategy.",
+        "verification_source": "Wikipedia (Great Leap Forward)"
+      },
+      {
+        "fact_id": "F05",
+        "claim": "Anti-intellectual politics and the surge of less-educated radicals helped sideline technical constraints and dissent.",
+        "verification_source": "Wikipedia (Great Leap Forward)"
+      },
+      {
+        "fact_id": "F06",
+        "claim": "The strategy relied on mobilizing peasants to sustain themselves while supplying grain, cash crops, and even steel for urban industry, without major new state investment.",
+        "verification_source": "Wikipedia (Great Leap Forward)"
+      },
+      {
+        "fact_id": "F07",
+        "claim": "Famine worsened when procurement quotas were set using false reports from the countryside.",
+        "verification_source": "Wikipedia (Great Leap Forward)"
+      },
+      {
+        "fact_id": "F08",
+        "claim": "After the 1959 Lushan Conference, anti-\"rightist\" campaigns intensified misreporting and coercive collection even as output fell, deepening rural famine.",
+        "verification_source": "Wikipedia (Great Leap Forward)"
+      }
+    ]
+  },
+  "CN13": {
+    "event_id": "CN13",
+    "event_name": "Cultural Revolution",
+    "source": "Wikipedia API",
+    "wiki_url": "https://en.wikipedia.org/wiki/Cultural_Revolution",
+    "total_claims": 8,
+    "atomic_claims": [
+      {
+        "fact_id": "F01",
+        "claim": "The Cultural Revolution, formally known as the Great Proletarian Cultural Revolution, was a sociopolitical movement in the People's Republic of China (PRC).",
+        "verification_source": "Wikipedia (Cultural Revolution)"
+      },
+      {
+        "fact_id": "F02",
+        "claim": "It was launched by CCP chairman Mao Zedong in 1966 and lasted until his death in 1976.",
+        "verification_source": "Wikipedia (Cultural Revolution)"
+      },
+      {
+        "fact_id": "F03",
+        "claim": "Its stated goal was to preserve Chinese communism by purging remnants of capitalist and traditional elements from Chinese society.",
+        "verification_source": "Wikipedia (Cultural Revolution)"
+      },
+      {
+        "fact_id": "F04",
+        "claim": "In May 1966, with the help of the Cultural Revolution Group, Mao launched the revolution and said that bourgeois elements had infiltrated the government and society with the aim of restoring capitalism.",
+        "verification_source": "Wikipedia (Cultural Revolution)"
+      },
+      {
+        "fact_id": "F05",
+        "claim": "Mao called on young people to 'Bombard the Headquarters', and proclaimed that \"to rebel is justified\".",
+        "verification_source": "Wikipedia (Cultural Revolution)"
+      },
+      {
+        "fact_id": "F06",
+        "claim": "Mass upheaval began in Beijing with Red August in 1966.",
+        "verification_source": "Wikipedia (Cultural Revolution)"
+      },
+      {
+        "fact_id": "F07",
+        "claim": "Many young people responded by forming cadres of Red Guards throughout China.",
+        "verification_source": "Wikipedia (Cultural Revolution)"
+      },
+      {
+        "fact_id": "F08",
+        "claim": "Quotations from Chairman Mao Tse-tung became revered within a cult of personality.",
+        "verification_source": "Wikipedia (Cultural Revolution)"
+      }
+    ]
+  },
+  "CN14": {
+    "event_id": "CN14",
+    "event_name": "1972 visit by Richard Nixon to China",
+    "source": "Wikipedia API",
+    "wiki_url": "https://en.wikipedia.org/wiki/1972_visit_by_Richard_Nixon_to_China",
+    "total_claims": 8,
+    "atomic_claims": [
+      {
+        "fact_id": "F01",
+        "claim": "From February 21 to 28, 1972, the President of the United States Richard Nixon visited Beijing, capital of the People's Republic of China (PRC) in the culmination of his administration's efforts to establish relations with the PRC after years of U.S. diplomatic policy that favored the Republic of China in Taiwan.",
+        "verification_source": "Wikipedia (1972 visit by Richard Nixon to China)"
+      },
+      {
+        "fact_id": "F02",
+        "claim": "His visit was the first time a U.S. president had visited the PRC, with his arrival ending 23 years of no official diplomatic ties between the two countries.",
+        "verification_source": "Wikipedia (1972 visit by Richard Nixon to China)"
+      },
+      {
+        "fact_id": "F03",
+        "claim": "Nixon visited the PRC to gain more leverage over relations with the Soviet Union, following the Sino-Soviet split.",
+        "verification_source": "Wikipedia (1972 visit by Richard Nixon to China)"
+      },
+      {
+        "fact_id": "F04",
+        "claim": "The normalization of ties culminated in 1979, when the Carter administration transferred diplomatic recognition from Taipei to Beijing and established full relations with the PRC.",
+        "verification_source": "Wikipedia (1972 visit by Richard Nixon to China)"
+      },
+      {
+        "fact_id": "F05",
+        "claim": "When the Chinese Communist Party (CCP) gained power over mainland China in 1949 and the Kuomintang retreated to the island of Taiwan (a former Qing prefecture turned Japanese colony that was acquired following the Surrender of Japan in 1945) after the de facto end of the Chinese Civil War, the United States continued to recognize the Republic of China (ROC) as the sole government of China, now based out of Taipei.",
+        "verification_source": "Wikipedia (1972 visit by Richard Nixon to China)"
+      },
+      {
+        "fact_id": "F06",
+        "claim": "There was no diplomatic relations between Communist China and the United States and relations were hostile.",
+        "verification_source": "Wikipedia (1972 visit by Richard Nixon to China)"
+      },
+      {
+        "fact_id": "F07",
+        "claim": "Before his election as president in 1968, former vice president Richard Nixon hinted at establishing a new relationship with the PRC.",
+        "verification_source": "Wikipedia (1972 visit by Richard Nixon to China)"
+      },
+      {
+        "fact_id": "F08",
+        "claim": "Early in his first term, Nixon, through his National Security Adviser Henry Kissinger, sent subtle overtures hinting at warmer relations to the government of the PRC.",
+        "verification_source": "Wikipedia (1972 visit by Richard Nixon to China)"
+      }
+    ]
+  },
+  "CN15": {
+    "event_id": "CN15",
+    "event_name": "Reform and opening up",
+    "source": "Wikipedia API",
+    "wiki_url": "https://en.wikipedia.org/wiki/Reform_and_opening_up",
+    "total_claims": 8,
+    "atomic_claims": [
+      {
+        "fact_id": "F01",
+        "claim": "Reform and opening-up, also known as the Chinese economic reform or Chinese economic miracle, refers to a variety of economic reforms in the People's Republic of China (PRC) that began in the late 20th century, after Mao Zedong's death in 1976.",
+        "verification_source": "Wikipedia (Reform and opening up)"
+      },
+      {
+        "fact_id": "F02",
+        "claim": "Guided by Deng Xiaoping, who is often credited as the \"General Architect\", the reforms were launched by the ruling Chinese Communist Party (CCP) on December 18, 1978 at the third plenary session of the 11th CCP Central Committee, during the Boluan Fanzheng period.",
+        "verification_source": "Wikipedia (Reform and opening up)"
+      },
+      {
+        "fact_id": "F03",
+        "claim": "In 1979, Deng launched the Four Modernizations, aiming to modernize China's economy.",
+        "verification_source": "Wikipedia (Reform and opening up)"
+      },
+      {
+        "fact_id": "F04",
+        "claim": "A parallel set of political reforms were launched by Deng and his allies in the 1980s, but ended with the 1989 Tiananmen Square protests and massacre, halting further political liberalization.",
+        "verification_source": "Wikipedia (Reform and opening up)"
+      },
+      {
+        "fact_id": "F05",
+        "claim": "The economic reforms were revived after Deng Xiaoping's southern tour in 1992.",
+        "verification_source": "Wikipedia (Reform and opening up)"
+      },
+      {
+        "fact_id": "F06",
+        "claim": "Reform and opening up gradually became the main component of socialism with Chinese characteristics, constituting Deng Xiaoping Theory, and was incorporated into the CCP constitution in 1997 and written into the state constitution in 1999.",
+        "verification_source": "Wikipedia (Reform and opening up)"
+      },
+      {
+        "fact_id": "F07",
+        "claim": "Reform and opening up is a major decision and turning point in the history of the People's Republic of China.",
+        "verification_source": "Wikipedia (Reform and opening up)"
+      },
+      {
+        "fact_id": "F08",
+        "claim": "It began after the Cultural Revolution, and changed the planned economic model of China to what is officially termed as a socialist market economy.",
+        "verification_source": "Wikipedia (Reform and opening up)"
+      }
+    ]
+  },
+  "CN16": {
+    "event_id": "CN16",
+    "event_name": "Gaokao",
+    "source": "Wikipedia API",
+    "wiki_url": "https://en.wikipedia.org/wiki/Gaokao",
+    "total_claims": 8,
+    "atomic_claims": [
+      {
+        "fact_id": "F01",
+        "claim": "The Gaokao (Chinese: 高考; pinyin: Gāokǎo), also known as the National College Entrance Examination (NCEE) and the Nationwide Unified Examination for Admissions to General Universities and Colleges, is the annual nationally-coordinated provincially-administered undergraduate admission exam in China, starting on 7 June and ending on different dates across provinces, with the latest closing on 10 June.",
+        "verification_source": "Wikipedia (Gaokao)"
+      },
+      {
+        "fact_id": "F02",
+        "claim": "Despite the name, the exam is conducted at the provincial level, with variations determined by provincial governments, under the central coordination of the Ministry of Education.",
+        "verification_source": "Wikipedia (Gaokao)"
+      },
+      {
+        "fact_id": "F03",
+        "claim": "The Gaokao is required for undergraduate admissions to all higher education institutions in the country.",
+        "verification_source": "Wikipedia (Gaokao)"
+      },
+      {
+        "fact_id": "F04",
+        "claim": "It is taken by graduating high school students at the end of their final academic year.",
+        "verification_source": "Wikipedia (Gaokao)"
+      },
+      {
+        "fact_id": "F05",
+        "claim": "The first Gaokao was held on 15–17 August 1952.",
+        "verification_source": "Wikipedia (Gaokao)"
+      },
+      {
+        "fact_id": "F06",
+        "claim": "The Nationwide Unified Examination for Admissions to General Universities and Colleges marked the start of the reform of National Matriculation Tests Policies (NMTP), or the Gaokao, in the newly established People's Republic of China.",
+        "verification_source": "Wikipedia (Gaokao)"
+      },
+      {
+        "fact_id": "F07",
+        "claim": "With the implementation of the first Five Year Plan in 1953, the Gaokao was further enhanced.",
+        "verification_source": "Wikipedia (Gaokao)"
+      },
+      {
+        "fact_id": "F08",
+        "claim": "After repeated discussions and experiments, the Gaokao was eventually set as a fundamental policy system in 1959.",
+        "verification_source": "Wikipedia (Gaokao)"
+      }
+    ]
+  },
+  "CN17": {
+    "event_id": "CN17",
+    "event_name": "1989 Tiananmen Square protests and massacre",
+    "source": "Wikipedia API",
+    "wiki_url": "https://en.wikipedia.org/wiki/1989_Tiananmen_Square_protests_and_massacre",
+    "total_claims": 8,
+    "atomic_claims": [
+      {
+        "fact_id": "F01",
+        "claim": "Protests led by students and workers, known in China as the June Fourth Incident, were held in Tiananmen Square in Beijing, China, from 15 April to 4 June 1989.",
+        "verification_source": "Wikipedia (1989 Tiananmen Square protests and massacre)"
+      },
+      {
+        "fact_id": "F02",
+        "claim": "After weeks of unsuccessful attempts between the demonstrators and the Chinese government to find a peaceful resolution, the Chinese government initiated martial law in late May and deployed troops to occupy the square on the night of 3 June in what is referred to as the Tiananmen Square massacre.",
+        "verification_source": "Wikipedia (1989 Tiananmen Square protests and massacre)"
+      },
+      {
+        "fact_id": "F03",
+        "claim": "The events are sometimes called the '89 Democracy Movement, the Tiananmen Square Incident, or the Tiananmen uprising.",
+        "verification_source": "Wikipedia (1989 Tiananmen Square protests and massacre)"
+      },
+      {
+        "fact_id": "F04",
+        "claim": "The Chinese government terms the events the political turmoil between the spring and summer of 1989.",
+        "verification_source": "Wikipedia (1989 Tiananmen Square protests and massacre)"
+      },
+      {
+        "fact_id": "F05",
+        "claim": "The protests were initiated by the death of former pro-reform Chinese Communist Party (CCP) general secretary Hu Yaobang in April 1989, amid the backdrop of rapid economic development and social change in post-Mao China.",
+        "verification_source": "Wikipedia (1989 Tiananmen Square protests and massacre)"
+      },
+      {
+        "fact_id": "F06",
+        "claim": "The movement's goals reflected anxieties among the people and political elite about the nation's future.",
+        "verification_source": "Wikipedia (1989 Tiananmen Square protests and massacre)"
+      },
+      {
+        "fact_id": "F07",
+        "claim": "Common grievances at the time included inflation, corruption, dismantling of the \"iron rice bowl\", limited preparedness of graduates for the new economy, and restrictions on political participation.",
+        "verification_source": "Wikipedia (1989 Tiananmen Square protests and massacre)"
+      },
+      {
+        "fact_id": "F08",
+        "claim": "Although the protests were highly disorganised with varying goals, student protestors called for reforms including the rollback of the removal of iron rice bowl jobs, greater political accountability, constitutional due process, democracy, freedom of the press, and freedom of speech.",
+        "verification_source": "Wikipedia (1989 Tiananmen Square protests and massacre)"
+      }
+    ]
+  },
+  "CN18": {
+    "event_id": "CN18",
+    "event_name": "Handover of Hong Kong",
+    "source": "Wikipedia API",
+    "wiki_url": "https://en.wikipedia.org/wiki/Handover_of_Hong_Kong",
+    "total_claims": 8,
+    "atomic_claims": [
+      {
+        "fact_id": "F01",
+        "claim": "The handover of Hong Kong from the United Kingdom of Great Britain and Northern Ireland to the People's Republic of China occurred at midnight on 1 July 1997.",
+        "verification_source": "Wikipedia (Handover of Hong Kong)"
+      },
+      {
+        "fact_id": "F02",
+        "claim": "This event ended 156 years of British rule, dating back to the cession of Hong Kong Island in 1841 during the First Opium War.",
+        "verification_source": "Wikipedia (Handover of Hong Kong)"
+      },
+      {
+        "fact_id": "F03",
+        "claim": "Hong Kong was a colony within the British Empire from 1841, except during the Japanese occupation of Hong Kong from 1941 to 1945.",
+        "verification_source": "Wikipedia (Handover of Hong Kong)"
+      },
+      {
+        "fact_id": "F04",
+        "claim": "Its territory expanded after the First Opium War with the addition of the Kowloon Peninsula and Stonecutters Island in 1860 and the New Territories in 1898 under a 99-year lease.",
+        "verification_source": "Wikipedia (Handover of Hong Kong)"
+      },
+      {
+        "fact_id": "F05",
+        "claim": "The 1984 Sino–British Joint Declaration set the terms of the 1997 handover, under which China pledged to uphold \"one country, two systems\" for 50 years.",
+        "verification_source": "Wikipedia (Handover of Hong Kong)"
+      },
+      {
+        "fact_id": "F06",
+        "claim": "Hong Kong became China's first special administrative region, followed by Macau in 1999 under similar arrangements.",
+        "verification_source": "Wikipedia (Handover of Hong Kong)"
+      },
+      {
+        "fact_id": "F07",
+        "claim": "With a population of about 6.5 million in 1997, Hong Kong made up 97 percent of the population of all the British Dependent Territories and was Britain's last major colony.",
+        "verification_source": "Wikipedia (Handover of Hong Kong)"
+      },
+      {
+        "fact_id": "F08",
+        "claim": "Its handover marked the end of British colonial prestige in the Asia-Pacific region where it had never recovered from the Second World War, which included events such as the sinking of Prince of Wales and Repulse, the Fall of Hong Kong itself and the Fall of Singapore, as well as the subsequent Suez Crisis, the Malaya Emergency and Aden Emergency after the war.",
+        "verification_source": "Wikipedia (Handover of Hong Kong)"
+      }
+    ]
+  },
+  "CN19": {
+    "event_id": "CN19",
+    "event_name": "Handover of Macau",
+    "source": "Wikipedia API",
+    "wiki_url": "https://en.wikipedia.org/wiki/Handover_of_Macau",
+    "total_claims": 8,
+    "atomic_claims": [
+      {
+        "fact_id": "F01",
+        "claim": "The handover of Macau from the Portuguese Republic to the People's Republic of China (PRC) officially occurred at midnight on 20 December 1999.",
+        "verification_source": "Wikipedia (Handover of Macau)"
+      },
+      {
+        "fact_id": "F02",
+        "claim": "This event ended 442 years of Portuguese rule in the former settlement, which began in 1557.",
+        "verification_source": "Wikipedia (Handover of Macau)"
+      },
+      {
+        "fact_id": "F03",
+        "claim": "Macau was settled by Portuguese merchants that year during the Ming dynasty era and was subsequently under various degrees of Portuguese rule until 1999.",
+        "verification_source": "Wikipedia (Handover of Macau)"
+      },
+      {
+        "fact_id": "F04",
+        "claim": "Portugal's involvement in the region was formally recognised by the Qing dynasty in 1749.",
+        "verification_source": "Wikipedia (Handover of Macau)"
+      },
+      {
+        "fact_id": "F05",
+        "claim": "The Portuguese governor João Maria Ferreira do Amaral, emboldened by British actions in the First Opium War and the Treaty of Nanking, attempted to annex the territory by expelling Qing authorities in 1846, but was assassinated in 1849.",
+        "verification_source": "Wikipedia (Handover of Macau)"
+      },
+      {
+        "fact_id": "F06",
+        "claim": "After the Second Opium War, the Portuguese government, along with a British representative, signed the 1887 Sino-Portuguese Treaty of Peking that gave Portugal perpetual colonial rights to Macau on the condition that Portugal would cooperate in efforts to end the smuggling of opium.",
+        "verification_source": "Wikipedia (Handover of Macau)"
+      },
+      {
+        "fact_id": "F07",
+        "claim": "After the Proclamation of the People's Republic of China in 1949 and the transfer of China's seat from the Republic of China (ROC) to the PRC at the United Nations (UN) in 1971, then Chinese foreign Minister Huang Hua appealed to the UN Special Committee on Decolonization to remove Macau and Hong Kong from its list of colonies, preferring to engage in direct bilateral negotiations in getting the territories returned rather than the independence of the territories as was implied by its inclusion on the list.",
+        "verification_source": "Wikipedia (Handover of Macau)"
+      },
+      {
+        "fact_id": "F08",
+        "claim": "On 25 April 1974, a group of left-wing Portuguese officers organized a coup d'état in Lisbon, overthrowing the right-wing Estado Novo regime that had controlled Portugal for 48 years.",
+        "verification_source": "Wikipedia (Handover of Macau)"
+      }
+    ]
+  },
+  "CN20": {
+    "event_id": "CN20",
+    "event_name": "China and the World Trade Organization",
+    "source": "Wikipedia API",
+    "wiki_url": "https://en.wikipedia.org/wiki/China_and_the_World_Trade_Organization",
+    "total_claims": 8,
+    "atomic_claims": [
+      {
+        "fact_id": "F01",
+        "claim": "China became a member of the World Trade Organization (WTO) on 11 December 2001, after the agreement of the Ministerial Conference of the WTO.",
+        "verification_source": "Wikipedia (China and the World Trade Organization)"
+      },
+      {
+        "fact_id": "F02",
+        "claim": "The admission was preceded by a lengthy process of negotiations and required significant changes to the Chinese economy.",
+        "verification_source": "Wikipedia (China and the World Trade Organization)"
+      },
+      {
+        "fact_id": "F03",
+        "claim": "Its membership has been contentious, with substantial economic and political effects on other countries (sometimes referred to as the China shock) and controversies over the mismatch between the WTO framework and China's economic model.",
+        "verification_source": "Wikipedia (China and the World Trade Organization)"
+      },
+      {
+        "fact_id": "F04",
+        "claim": "Assessing and enforcing compliance have become issues in China-US trade relations, including how China's noncompliance creates benefits for its own economy.",
+        "verification_source": "Wikipedia (China and the World Trade Organization)"
+      },
+      {
+        "fact_id": "F05",
+        "claim": "Until the 1970s, China's economy was managed by the Chinese Communist Party (CCP) and was kept closed from other economies.",
+        "verification_source": "Wikipedia (China and the World Trade Organization)"
+      },
+      {
+        "fact_id": "F06",
+        "claim": "Together with political reforms, China in the early 1980s began to open its economy and signed a number of regional trade agreements.",
+        "verification_source": "Wikipedia (China and the World Trade Organization)"
+      },
+      {
+        "fact_id": "F07",
+        "claim": "China gained observer status with GATT and from 1986, began to work toward joining that organisation.",
+        "verification_source": "Wikipedia (China and the World Trade Organization)"
+      },
+      {
+        "fact_id": "F08",
+        "claim": "China aimed to be included as a WTO founding member (which would validate it as a world economic power) but this attempt was thwarted because the United States, European countries, and Japan requested that China first reform various tariff policies, including tariff reductions, open markets and industrial policies.",
+        "verification_source": "Wikipedia (China and the World Trade Organization)"
+      }
+    ]
+  },
+  "CN21": {
+    "event_id": "CN21",
+    "event_name": "2008 Summer Olympics",
+    "source": "Wikipedia API",
+    "wiki_url": "https://en.wikipedia.org/wiki/2008_Summer_Olympics",
+    "total_claims": 8,
+    "atomic_claims": [
+      {
+        "fact_id": "F01",
+        "claim": "The 2008 Summer Olympics (Chinese: 2008年夏季奥运会), officially the Games of the XXIX Olympiad (Chinese: 第二十九届夏季奥林匹克运动会) and officially branded as Beijing 2008 (Chinese: 北京2008), were an international multi-sport event held from 8 to 24 August 2008, in Beijing, China.",
+        "verification_source": "Wikipedia (2008 Summer Olympics)"
+      },
+      {
+        "fact_id": "F02",
+        "claim": "A total of 10,942 athletes from 204 National Olympic Committees (NOCs) competed in 28 sports and 302 events, one event more than those scheduled for the 2004 Summer Olympics.",
+        "verification_source": "Wikipedia (2008 Summer Olympics)"
+      },
+      {
+        "fact_id": "F03",
+        "claim": "This was the first time China had hosted the Olympic Games, and the third time the Summer Olympic Games had been held in East Asia, following the 1964 Olympics in Tokyo, Japan, and the 1988 Olympics in Seoul, South Korea.",
+        "verification_source": "Wikipedia (2008 Summer Olympics)"
+      },
+      {
+        "fact_id": "F04",
+        "claim": "These were also the second Summer Olympic Games to be held in a communist state, the first being the 1980 Summer Olympics in the Soviet Union (with venues in Russia, Ukraine, Byelorussia, and Estonia).",
+        "verification_source": "Wikipedia (2008 Summer Olympics)"
+      },
+      {
+        "fact_id": "F05",
+        "claim": "The games were the first and only Olympics (both Summer and Winter) held in Beijing with spectators, as the 2022 Winter Games were held without spectators due to the COVID-19 pandemic.",
+        "verification_source": "Wikipedia (2008 Summer Olympics)"
+      },
+      {
+        "fact_id": "F06",
+        "claim": "By hosting the 2022 Winter Olympics, Beijing became the first ever city to host both the Summer and Winter Games.",
+        "verification_source": "Wikipedia (2008 Summer Olympics)"
+      },
+      {
+        "fact_id": "F07",
+        "claim": "Beijing was awarded the 2008 Games over four competitors on 13 July 2001, having won a majority of votes from members of the International Olympic Committee (IOC) after two rounds of voting.",
+        "verification_source": "Wikipedia (2008 Summer Olympics)"
+      },
+      {
+        "fact_id": "F08",
+        "claim": "The government of China actively promoted the 2008 Games and invested heavily in new sports venues and transportation infrastructure. 37 venues were used to host the events, including twelve constructed specifically for the 2008 Games.",
+        "verification_source": "Wikipedia (2008 Summer Olympics)"
+      }
+    ]
+  },
+  "CN22": {
+    "event_id": "CN22",
+    "event_name": "2008 Sichuan earthquake",
+    "source": "Wikipedia API",
+    "wiki_url": "https://en.wikipedia.org/wiki/2008_Sichuan_earthquake",
+    "total_claims": 8,
+    "atomic_claims": [
+      {
+        "fact_id": "F01",
+        "claim": "An earthquake occurred in the province of Sichuan, China at 14:28:01 China Standard Time on May 12, 2008.",
+        "verification_source": "Wikipedia (2008 Sichuan earthquake)"
+      },
+      {
+        "fact_id": "F02",
+        "claim": "Measuring at 8.0 Ms (7.9–8.3 Mw), the earthquake's epicenter was located 80 kilometres (50 mi) west-northwest of Chengdu, the provincial capital, with a focal depth of 19 km (12 mi).",
+        "verification_source": "Wikipedia (2008 Sichuan earthquake)"
+      },
+      {
+        "fact_id": "F03",
+        "claim": "The earthquake ruptured the fault for over 240 km (150 mi), with surface displacements of several meters.",
+        "verification_source": "Wikipedia (2008 Sichuan earthquake)"
+      },
+      {
+        "fact_id": "F04",
+        "claim": "The earthquake was also felt as far away as Beijing and Shanghai—1,500 and 1,700 km (930 and 1,060 mi) away, respectively—where office buildings swayed with the tremor, as well as Bangkok, Thailand and Hanoi, Vietnam.",
+        "verification_source": "Wikipedia (2008 Sichuan earthquake)"
+      },
+      {
+        "fact_id": "F05",
+        "claim": "Strong aftershocks, some exceeding 6 Ms, continued to hit the area up to several months after the main shock, causing further casualties and damage.",
+        "verification_source": "Wikipedia (2008 Sichuan earthquake)"
+      },
+      {
+        "fact_id": "F06",
+        "claim": "The earthquake also caused the largest number of geohazards ever recorded, including about 200,000 landslides and more than 800 quake lakes distributed over an area of 110,000 km2 (42,000 sq mi).",
+        "verification_source": "Wikipedia (2008 Sichuan earthquake)"
+      },
+      {
+        "fact_id": "F07",
+        "claim": "Over 69,000 people lost their lives in the quake, including 68,636 in Sichuan province.",
+        "verification_source": "Wikipedia (2008 Sichuan earthquake)"
+      },
+      {
+        "fact_id": "F08",
+        "claim": "More than 374,000 were reported injured, with 18,000 listed as missing as of July 2008.",
+        "verification_source": "Wikipedia (2008 Sichuan earthquake)"
+      }
+    ]
+  },
+  "CN23": {
+    "event_id": "CN23",
+    "event_name": "Territorial disputes in the South China Sea",
+    "source": "Wikipedia API",
+    "wiki_url": "https://en.wikipedia.org/wiki/Territorial_disputes_in_the_South_China_Sea",
+    "total_claims": 8,
+    "atomic_claims": [
+      {
+        "fact_id": "F01",
+        "claim": "Brunei, Indonesia, Malaysia, the Philippines, the People's Republic of China (PRC), Taiwan (Republic of China/ROC), and Vietnam have conflicting island and maritime claims in the South China Sea.",
+        "verification_source": "Wikipedia (Territorial disputes in the South China Sea)"
+      },
+      {
+        "fact_id": "F02",
+        "claim": "The disputes involve the islands, reefs, banks, and other features of the region, including the Spratly Islands, Paracel Islands, Scarborough Shoal, and some boundaries in the Gulf of Tonkin.",
+        "verification_source": "Wikipedia (Territorial disputes in the South China Sea)"
+      },
+      {
+        "fact_id": "F03",
+        "claim": "The waters near the Indonesian Natuna Islands, which some regard as geographically part of the South China Sea, are disputed as well.",
+        "verification_source": "Wikipedia (Territorial disputes in the South China Sea)"
+      },
+      {
+        "fact_id": "F04",
+        "claim": "An estimated US$3.36 trillion worth of global trade passes through the South China Sea annually, which accounts for a third of the global maritime trade. 80 percent of China's energy imports and 40 percent of China's total trade passes through the South China Sea.",
+        "verification_source": "Wikipedia (Territorial disputes in the South China Sea)"
+      },
+      {
+        "fact_id": "F05",
+        "claim": "Claimant states are interested in retaining or acquiring the rights to fishing stocks, the exploration and potential exploitation of crude oil and natural gas in the seabed of various parts of the South China Sea, and the strategic control of important shipping lanes.",
+        "verification_source": "Wikipedia (Territorial disputes in the South China Sea)"
+      },
+      {
+        "fact_id": "F06",
+        "claim": "Maritime security is also an issue, as the ongoing disputes present challenges for shipping.",
+        "verification_source": "Wikipedia (Territorial disputes in the South China Sea)"
+      },
+      {
+        "fact_id": "F07",
+        "claim": "According to researchers, claims to any of the features were not seriously made until the 19th or the early 20th century.",
+        "verification_source": "Wikipedia (Territorial disputes in the South China Sea)"
+      },
+      {
+        "fact_id": "F08",
+        "claim": "The Paracel Islands, currently occupied by China, are contested by Taiwan and Vietnam.",
+        "verification_source": "Wikipedia (Territorial disputes in the South China Sea)"
+      }
+    ]
+  },
+  "CN24": {
+    "event_id": "CN24",
+    "event_name": "Belt and Road Initiative",
+    "source": "Wikipedia API",
+    "wiki_url": "https://en.wikipedia.org/wiki/Belt_and_Road_Initiative",
+    "total_claims": 8,
+    "atomic_claims": [
+      {
+        "fact_id": "F01",
+        "claim": "The Belt and Road Initiative (BRI or B&R), also known as the One Belt One Road (Chinese: 一带一路; pinyin: Yīdài Yīlù) and sometimes called the New Silk Road, is a global infrastructure and economic development strategy of the government of China since 2013.",
+        "verification_source": "Wikipedia (Belt and Road Initiative)"
+      },
+      {
+        "fact_id": "F02",
+        "claim": "Projects in over 150 countries include ports, railways, highways, power stations, aviation, and telecommunications.",
+        "verification_source": "Wikipedia (Belt and Road Initiative)"
+      },
+      {
+        "fact_id": "F03",
+        "claim": "The initiative was launched by Chinese Communist Party (CCP) general secretary Xi Jinping in 2013 while visiting Kazakhstan.",
+        "verification_source": "Wikipedia (Belt and Road Initiative)"
+      },
+      {
+        "fact_id": "F04",
+        "claim": "It aims to invest in over 150 countries and international organizations through six overland economic corridors and the 21st Century Maritime Silk Road.",
+        "verification_source": "Wikipedia (Belt and Road Initiative)"
+      },
+      {
+        "fact_id": "F05",
+        "claim": "The BRI is central to China's foreign policy and economy.",
+        "verification_source": "Wikipedia (Belt and Road Initiative)"
+      },
+      {
+        "fact_id": "F06",
+        "claim": "Overland transport routes include the China–Pakistan Economic Corridor, the Eurasian Land Bridge, and the New Eurasian Land Bridge.",
+        "verification_source": "Wikipedia (Belt and Road Initiative)"
+      },
+      {
+        "fact_id": "F07",
+        "claim": "Maritime projects under the 21st Century Maritime Silk Road include the ports of Hambantota, Sri Lanka; Gwadar, Pakistan; and Piraeus, Greece.",
+        "verification_source": "Wikipedia (Belt and Road Initiative)"
+      },
+      {
+        "fact_id": "F08",
+        "claim": "BRI has exported China's high-speed rail, such as in the Boten–Vientiane and Jakarta-Bandung lines.",
+        "verification_source": "Wikipedia (Belt and Road Initiative)"
+      }
+    ]
+  },
+  "CN25": {
+    "event_id": "CN25",
+    "event_name": "Huawei",
+    "source": "Wikipedia API",
+    "wiki_url": "https://en.wikipedia.org/wiki/Huawei",
+    "total_claims": 8,
+    "atomic_claims": [
+      {
+        "fact_id": "F01",
+        "claim": "Huawei Technologies Co., Ltd. (sometimes stylized as HUAWEI; HWAH-way; Chinese: 华为; pinyin: ) is a Chinese multinational corporation and technology company headquartered in Longgang, Shenzhen, Guangdong.",
+        "verification_source": "Wikipedia (Huawei)"
+      },
+      {
+        "fact_id": "F02",
+        "claim": "Its main product lines include telecommunications equipment, consumer electronics, electric vehicle autonomous driving systems, and rooftop solar power products.",
+        "verification_source": "Wikipedia (Huawei)"
+      },
+      {
+        "fact_id": "F03",
+        "claim": "The company was founded in Shenzhen in 1987 by Ren Zhengfei, a veteran officer of the People's Liberation Army (PLA).",
+        "verification_source": "Wikipedia (Huawei)"
+      },
+      {
+        "fact_id": "F04",
+        "claim": "Initially focused on manufacturing phone switches, Huawei has expanded to more than 170 countries to include building telecommunications network infrastructures, providing equipment, operational and consulting services, and manufacturing communications devices for the consumer market.",
+        "verification_source": "Wikipedia (Huawei)"
+      },
+      {
+        "fact_id": "F05",
+        "claim": "In 2012, it surpassed Ericsson to become the world's largest telecommunications equipment manufacturer.",
+        "verification_source": "Wikipedia (Huawei)"
+      },
+      {
+        "fact_id": "F06",
+        "claim": "As of 2025, Huawei is the largest smartphone vendor in China with an 18.1% market share.",
+        "verification_source": "Wikipedia (Huawei)"
+      },
+      {
+        "fact_id": "F07",
+        "claim": "Huawei's biggest area of business is in telecommunications equipment.",
+        "verification_source": "Wikipedia (Huawei)"
+      },
+      {
+        "fact_id": "F08",
+        "claim": "Its largest customer is the Chinese government.",
+        "verification_source": "Wikipedia (Huawei)"
+      }
+    ]
+  },
+  "CN26": {
+    "event_id": "CN26",
+    "event_name": "China–United States trade war",
+    "source": "Wikipedia API",
+    "wiki_url": "https://en.wikipedia.org/wiki/China%E2%80%93United_States_trade_war",
+    "total_claims": 8,
+    "atomic_claims": [
+      {
+        "fact_id": "F01",
+        "claim": "An economic conflict between China and the United States has been ongoing since January 2018, when US president Donald Trump began imposing tariffs and other trade barriers on China with the aim of forcing it to make changes to what the US has said are longstanding unfair trade practices and intellectual property theft.",
+        "verification_source": "Wikipedia (China–United States trade war)"
+      },
+      {
+        "fact_id": "F02",
+        "claim": "The first Trump administration stated that these practices may contribute to the US–China trade deficit, and that the Chinese government requires the transfer of American technology to China.",
+        "verification_source": "Wikipedia (China–United States trade war)"
+      },
+      {
+        "fact_id": "F03",
+        "claim": "In response to the trade measures, CCP general secretary Xi Jinping's administration accused the Trump administration of engaging in nationalist protectionism and took retaliatory action.",
+        "verification_source": "Wikipedia (China–United States trade war)"
+      },
+      {
+        "fact_id": "F04",
+        "claim": "Following the trade war's escalation through 2019, the two sides reached a tense phase-one agreement in January 2020.",
+        "verification_source": "Wikipedia (China–United States trade war)"
+      },
+      {
+        "fact_id": "F05",
+        "claim": "However, because of a temporary collapse in goods trade around the globe during the COVID-19 pandemic together with a short recession diminished the chance of meeting the target, China failed to buy the $200 billion worth of additional imports specified.",
+        "verification_source": "Wikipedia (China–United States trade war)"
+      },
+      {
+        "fact_id": "F06",
+        "claim": "By the end of Trump's first presidency, the trade war was widely characterized by American media outlets as a failure for the United States.",
+        "verification_source": "Wikipedia (China–United States trade war)"
+      },
+      {
+        "fact_id": "F07",
+        "claim": "The Biden administration kept the tariffs in place and added additional levies on Chinese goods such as electric vehicles and solar panels.",
+        "verification_source": "Wikipedia (China–United States trade war)"
+      },
+      {
+        "fact_id": "F08",
+        "claim": "In 2024, the Trump presidential campaign proposed a 60% tariff on Chinese goods. 2025 marked a significant escalation of the conflict under the second Trump administration.",
+        "verification_source": "Wikipedia (China–United States trade war)"
+      }
+    ]
+  },
+  "CN27": {
+    "event_id": "CN27",
+    "event_name": "COVID-19 pandemic",
+    "source": "Wikipedia API",
+    "wiki_url": "https://en.wikipedia.org/wiki/COVID-19_pandemic",
+    "total_claims": 8,
+    "atomic_claims": [
+      {
+        "fact_id": "F01",
+        "claim": "The global COVID-19 pandemic (also known as the coronavirus pandemic), caused by severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2), began with an outbreak in Wuhan, China, in December 2019.",
+        "verification_source": "Wikipedia (COVID-19 pandemic)"
+      },
+      {
+        "fact_id": "F02",
+        "claim": "It spread to other parts of Asia and then worldwide in early 2020.",
+        "verification_source": "Wikipedia (COVID-19 pandemic)"
+      },
+      {
+        "fact_id": "F03",
+        "claim": "The World Health Organization (WHO) declared the outbreak a public health emergency of international concern (PHEIC) on 30 January 2020 and assessed it as having become a pandemic on 11 March.",
+        "verification_source": "Wikipedia (COVID-19 pandemic)"
+      },
+      {
+        "fact_id": "F04",
+        "claim": "The WHO declared that the public health emergency caused by COVID-19 had ended in May 2023, while noting that COVID-19 continued to be a global health threat.",
+        "verification_source": "Wikipedia (COVID-19 pandemic)"
+      },
+      {
+        "fact_id": "F05",
+        "claim": "COVID-19 symptoms range from asymptomatic to deadly, but most commonly include fever, sore throat, nocturnal cough, and fatigue.",
+        "verification_source": "Wikipedia (COVID-19 pandemic)"
+      },
+      {
+        "fact_id": "F06",
+        "claim": "Transmission of the virus is often through airborne particles.",
+        "verification_source": "Wikipedia (COVID-19 pandemic)"
+      },
+      {
+        "fact_id": "F07",
+        "claim": "Mutations have produced many strains (variants) with varying degrees of infectivity and virulence.",
+        "verification_source": "Wikipedia (COVID-19 pandemic)"
+      },
+      {
+        "fact_id": "F08",
+        "claim": "COVID-19 vaccines were developed rapidly and deployed to the general public beginning in December 2020, made available through government and international programmes such as COVAX, aiming to provide vaccine equity.",
+        "verification_source": "Wikipedia (COVID-19 pandemic)"
+      }
+    ]
+  },
+  "CN28": {
+    "event_id": "CN28",
+    "event_name": "COVID-19 lockdown in China",
+    "source": "Wikipedia API",
+    "wiki_url": "https://en.wikipedia.org/wiki/COVID-19_lockdown_in_China",
+    "total_claims": 8,
+    "atomic_claims": [
+      {
+        "fact_id": "F01",
+        "claim": "On 23 January 2020, the Chinese Communist Party (CCP) and the State Council of China imposed a lockdown in Wuhan and other cities in Hubei in an effort to quarantine the center of an outbreak of COVID-19; this action was commonly referred to as the Wuhan lockdown (Chinese: 武汉封城; pinyin: Wǔhàn fēng chéng).",
+        "verification_source": "Wikipedia (COVID-19 lockdown in China)"
+      },
+      {
+        "fact_id": "F02",
+        "claim": "The World Health Organization (WHO), although stating that it was beyond its own guidelines, commended the move, calling it \"unprecedented in public health history\".",
+        "verification_source": "Wikipedia (COVID-19 lockdown in China)"
+      },
+      {
+        "fact_id": "F03",
+        "claim": "CCP general secretary Xi Jinping said he personally authorized the unprecedented lockdown of Wuhan and other cities beginning on 23 January.",
+        "verification_source": "Wikipedia (COVID-19 lockdown in China)"
+      },
+      {
+        "fact_id": "F04",
+        "claim": "The lockdown in Wuhan set the precedent for similar measures in other Chinese cities.",
+        "verification_source": "Wikipedia (COVID-19 lockdown in China)"
+      },
+      {
+        "fact_id": "F05",
+        "claim": "Within hours of the Wuhan lockdown, travel restrictions were also imposed on the nearby cities of Huanggang and Ezhou, and were eventually imposed on all 15 other cities in Hubei, affecting a total of about 57 million people.",
+        "verification_source": "Wikipedia (COVID-19 lockdown in China)"
+      },
+      {
+        "fact_id": "F06",
+        "claim": "On 2 February 2020, Wenzhou, Zhejiang, implemented a seven-day lockdown in which only one person per household was allowed to exit once each two days, and most of the highway exits were closed.",
+        "verification_source": "Wikipedia (COVID-19 lockdown in China)"
+      },
+      {
+        "fact_id": "F07",
+        "claim": "On 13 March 2020, Huangshi and Qianjiang became the first Hubei cities to remove strict travel restrictions within part or all of their administrative confines.",
+        "verification_source": "Wikipedia (COVID-19 lockdown in China)"
+      },
+      {
+        "fact_id": "F08",
+        "claim": "On 8 April 2020, the Wuhan lockdown officially ended.",
+        "verification_source": "Wikipedia (COVID-19 lockdown in China)"
+      }
+    ]
+  },
+  "CN29": {
+    "event_id": "CN29",
+    "event_name": "2019–2020 Hong Kong protests",
+    "source": "Wikipedia API",
+    "wiki_url": "https://en.wikipedia.org/wiki/2019%E2%80%932020_Hong_Kong_protests",
+    "total_claims": 8,
+    "atomic_claims": [
+      {
+        "fact_id": "F01",
+        "claim": "From 2019 until 2020, protests were held in Hong Kong in response to the Hong Kong government's introduction of a bill to amend the Fugitive Offenders Ordinance in regard to extradition.",
+        "verification_source": "Wikipedia (2019–2020 Hong Kong protests)"
+      },
+      {
+        "fact_id": "F02",
+        "claim": "It was the largest series of demonstrations in the history of Hong Kong.",
+        "verification_source": "Wikipedia (2019–2020 Hong Kong protests)"
+      },
+      {
+        "fact_id": "F03",
+        "claim": "The bill would allow criminal suspects to be extradited on a case-by-case basis to any jurisdiction without pre-existing extradition treaties with Hong Kong, including mainland China.",
+        "verification_source": "Wikipedia (2019–2020 Hong Kong protests)"
+      },
+      {
+        "fact_id": "F04",
+        "claim": "It was feared that this bill would erode Hong Kong's autonomy, raising concerns due to China's history of political repression.",
+        "verification_source": "Wikipedia (2019–2020 Hong Kong protests)"
+      },
+      {
+        "fact_id": "F05",
+        "claim": "The protests began with a sit-in at the government headquarters on 15 March 2019 and a demonstration attended by hundreds of thousands on 9 June 2019, followed by a gathering outside the Legislative Council Complex on 12 June which stalled the bill's second reading.",
+        "verification_source": "Wikipedia (2019–2020 Hong Kong protests)"
+      },
+      {
+        "fact_id": "F06",
+        "claim": "On 16 June, just one day after the Hong Kong government suspended the bill, a larger protest took place to push for its complete withdrawal.",
+        "verification_source": "Wikipedia (2019–2020 Hong Kong protests)"
+      },
+      {
+        "fact_id": "F07",
+        "claim": "The protest was also in response to the perceived excessive use of force by the Hong Kong Police Force on 12 June.",
+        "verification_source": "Wikipedia (2019–2020 Hong Kong protests)"
+      },
+      {
+        "fact_id": "F08",
+        "claim": "As the protests progressed, activists laid out five key demands.",
+        "verification_source": "Wikipedia (2019–2020 Hong Kong protests)"
+      }
+    ]
+  },
+  "CN30": {
+    "event_id": "CN30",
+    "event_name": "Xinjiang internment camps",
+    "source": "Wikipedia API",
+    "wiki_url": "https://en.wikipedia.org/wiki/Xinjiang_internment_camps",
+    "total_claims": 8,
+    "atomic_claims": [
+      {
+        "fact_id": "F01",
+        "claim": "The Xinjiang internment camps are internment camps operated by the government of Xinjiang and the Chinese Communist Party Provincial Standing Committee.",
+        "verification_source": "Wikipedia (Xinjiang internment camps)"
+      },
+      {
+        "fact_id": "F02",
+        "claim": "Human Rights Watch says that they have been used to indoctrinate Uyghurs since 2017 as part of a \"Strike Hard Campaign Against Violent Terrorism\", a policy announced in 2014 after the May 2014 Ürümqi attack.",
+        "verification_source": "Wikipedia (Xinjiang internment camps)"
+      },
+      {
+        "fact_id": "F03",
+        "claim": "Xinjiang internment camps have been described as \"the most extreme example of China's inhumane policies against Uighurs\".",
+        "verification_source": "Wikipedia (Xinjiang internment camps)"
+      },
+      {
+        "fact_id": "F04",
+        "claim": "They were established as what are officially called vocational education and training centers by the government of the People's Republic of China.",
+        "verification_source": "Wikipedia (Xinjiang internment camps)"
+      },
+      {
+        "fact_id": "F05",
+        "claim": "According to researcher Adrian Zenz, mass internments peaked in 2018 and have abated somewhat since then, with officials shifting focus towards forced labor programs.",
+        "verification_source": "Wikipedia (Xinjiang internment camps)"
+      },
+      {
+        "fact_id": "F06",
+        "claim": "Since then, the Chinese government has claimed the centers have been closed.",
+        "verification_source": "Wikipedia (Xinjiang internment camps)"
+      },
+      {
+        "fact_id": "F07",
+        "claim": "Individuals in the camps have been shifted into the formal penal system, with remaining camps being converted into prisons or factories using forced labor.",
+        "verification_source": "Wikipedia (Xinjiang internment camps)"
+      },
+      {
+        "fact_id": "F08",
+        "claim": "The camps were established in 2017 by the administration of CCP general secretary Xi Jinping.",
+        "verification_source": "Wikipedia (Xinjiang internment camps)"
+      }
+    ]
+  },
+  "US01": {
+    "event_id": "US01",
+    "event_name": "Empress of China (1783)",
+    "source": "Wikipedia API",
+    "wiki_url": "https://en.wikipedia.org/wiki/Empress_of_China_%281783%29",
+    "total_claims": 8,
+    "atomic_claims": [
+      {
+        "fact_id": "F01",
+        "claim": "Empress of China, also known as Chinese Queen, was a three-masted, square-rigged sailing ship of 360 tons, initially built in 1783 for service as a privateer.",
+        "verification_source": "Wikipedia (Empress of China (1783))"
+      },
+      {
+        "fact_id": "F02",
+        "claim": "After the Treaty of Paris brought a formal end to the American Revolutionary War, the vessel was refitted for commercial purposes.",
+        "verification_source": "Wikipedia (Empress of China (1783))"
+      },
+      {
+        "fact_id": "F03",
+        "claim": "She became the first American ship to sail from the newly independent United States to China, opening what is known today as the Old China Trade and transporting the first official representative of the American government to Canton.",
+        "verification_source": "Wikipedia (Empress of China (1783))"
+      },
+      {
+        "fact_id": "F04",
+        "claim": "The first American merchant vessel to enter Chinese waters left New York harbor on Washington's birthday, February 22, 1784.",
+        "verification_source": "Wikipedia (Empress of China (1783))"
+      },
+      {
+        "fact_id": "F05",
+        "claim": "Empress of China returned to New York on May 11, 1785 after a round-trip voyage of 14 months and 24 days.",
+        "verification_source": "Wikipedia (Empress of China (1783))"
+      },
+      {
+        "fact_id": "F06",
+        "claim": "The success of the voyage encouraged others to invest in further trading with China.",
+        "verification_source": "Wikipedia (Empress of China (1783))"
+      },
+      {
+        "fact_id": "F07",
+        "claim": "President Washington bought a set of Chinese porcelain tableware from the ship.",
+        "verification_source": "Wikipedia (Empress of China (1783))"
+      },
+      {
+        "fact_id": "F08",
+        "claim": "The ship's captain, John Green (1736–1796), was a former U.S. Continental Navy officer, her two business agents (supercargos), Samuel Shaw (1754–1794) and Thomas Randall (1723–1797), were former officers in the U.S. Continental Army, and its syndicate of owners, including Robert Morris (1734–1806) and Colonel Samuel Selden Miles (1739-1805), were some of the richest men in the new nation.",
+        "verification_source": "Wikipedia (Empress of China (1783))"
+      }
+    ]
+  },
+  "US02": {
+    "event_id": "US02",
+    "event_name": "Burlingame Treaty",
+    "source": "Wikipedia API",
+    "wiki_url": "https://en.wikipedia.org/wiki/Burlingame_Treaty",
+    "total_claims": 8,
+    "atomic_claims": [
+      {
+        "fact_id": "F01",
+        "claim": "The Burlingame Treaty (Chinese: 中美天津條約續增條款), also known as the Burlingame–Seward Treaty of 1868, and formally titled the Sino-American Treaty of Peace, Amity, and Commerce, was a landmark treaty between the United States and Qing China, amending the Treaty of Tientsin, to establish formal friendly relations between the two nations, with the United States granting China the status of most favored nation with regard to trade.",
+        "verification_source": "Wikipedia (Burlingame Treaty)"
+      },
+      {
+        "fact_id": "F02",
+        "claim": "It was signed in the capital of the United States, Washington, D.C. in 1868 and ratified in the Chinese capital, Peking in 1869.",
+        "verification_source": "Wikipedia (Burlingame Treaty)"
+      },
+      {
+        "fact_id": "F03",
+        "claim": "The most significant result of the treaty was that it effectively lifted any former restrictions in regards to emigration to the United States from China, leading to large-scale immigration to the United States beginning in earnest by Chinese immigrants.",
+        "verification_source": "Wikipedia (Burlingame Treaty)"
+      },
+      {
+        "fact_id": "F04",
+        "claim": "China and the United States concluded the Burlingame–Seward Treaty in 1868 to expand upon the Treaty of Tientsin of 1858.",
+        "verification_source": "Wikipedia (Burlingame Treaty)"
+      },
+      {
+        "fact_id": "F05",
+        "claim": "The new treaty established some basic principles that aimed to ease immigration restrictions and represented a Chinese effort to limit foreign interference in internal Chinese affairs.",
+        "verification_source": "Wikipedia (Burlingame Treaty)"
+      },
+      {
+        "fact_id": "F06",
+        "claim": "On June 14, 1861, president Abraham Lincoln appointed Anson Burlingame as minister to the Qing Empire.",
+        "verification_source": "Wikipedia (Burlingame Treaty)"
+      },
+      {
+        "fact_id": "F07",
+        "claim": "Burlingame was an inexperienced diplomat, but a resolute anti-slavery advocate in Congress who had lost his seat in the House while stumping for Lincoln.",
+        "verification_source": "Wikipedia (Burlingame Treaty)"
+      },
+      {
+        "fact_id": "F08",
+        "claim": "Upon his arrival in China, he chose to establish a cooperative and friendly diplomatic policy rather than an aggressive and uncompromising one and developed close and amicable relationships with the reform elements of the Qing court.",
+        "verification_source": "Wikipedia (Burlingame Treaty)"
+      }
+    ]
+  },
+  "US03": {
+    "event_id": "US03",
+    "event_name": "Chinese Educational Mission",
+    "source": "Wikipedia API",
+    "wiki_url": "https://en.wikipedia.org/wiki/Chinese_Educational_Mission",
+    "total_claims": 8,
+    "atomic_claims": [
+      {
+        "fact_id": "F01",
+        "claim": "The Chinese Educational Mission (1872–1881) was the pioneering but frustrated attempt by reform-minded officials of the Qing dynasty to let a group of 120 Chinese students be educated in the United States.",
+        "verification_source": "Wikipedia (Chinese Educational Mission)"
+      },
+      {
+        "fact_id": "F02",
+        "claim": "The 1868 Burlingame Treaty between China and the United States included a provision providing Chinese in the United States the same rights as other foreigners.",
+        "verification_source": "Wikipedia (Chinese Educational Mission)"
+      },
+      {
+        "fact_id": "F03",
+        "claim": "This allowed Chinese to enroll in American schools and universities.",
+        "verification_source": "Wikipedia (Chinese Educational Mission)"
+      },
+      {
+        "fact_id": "F04",
+        "claim": "In turn, this facilitated China's first central-government sponsored study abroad program, the Chinese Educational Mission.",
+        "verification_source": "Wikipedia (Chinese Educational Mission)"
+      },
+      {
+        "fact_id": "F05",
+        "claim": "In 1871, Yung Wing, himself the first Chinese graduate of Yale University, persuaded the Chinese government to send supervised groups of young Chinese boys to the United States to study Western science and engineering.",
+        "verification_source": "Wikipedia (Chinese Educational Mission)"
+      },
+      {
+        "fact_id": "F06",
+        "claim": "With the government's eventual approval, he organized what came to be known as the Chinese Educational Mission, which included 120 students, some under the age of ten, to study in the New England region of the United States beginning in 1872.",
+        "verification_source": "Wikipedia (Chinese Educational Mission)"
+      },
+      {
+        "fact_id": "F07",
+        "claim": "The boys arrived in several detachments and lived with American families in Hartford, Connecticut and other New England towns.",
+        "verification_source": "Wikipedia (Chinese Educational Mission)"
+      },
+      {
+        "fact_id": "F08",
+        "claim": "After graduating high school, the boys went on to college, especially at Yale.",
+        "verification_source": "Wikipedia (Chinese Educational Mission)"
+      }
+    ]
+  },
+  "US04": {
+    "event_id": "US04",
+    "event_name": "California gold rush",
+    "source": "Wikipedia API",
+    "wiki_url": "https://en.wikipedia.org/wiki/California_gold_rush",
+    "total_claims": 8,
+    "atomic_claims": [
+      {
+        "fact_id": "F01",
+        "claim": "The California gold rush (1848–1855) was a gold rush in California, which began on January 24, 1848, when gold was found by James W. Marshall at Sutter's Mill in Coloma, California.",
+        "verification_source": "Wikipedia (California gold rush)"
+      },
+      {
+        "fact_id": "F02",
+        "claim": "The news of gold brought approximately 300,000 people from the rest of the United States and abroad to California, which had recently been conquered from Mexico.",
+        "verification_source": "Wikipedia (California gold rush)"
+      },
+      {
+        "fact_id": "F03",
+        "claim": "The sudden influx of gold into the money supply reinvigorated the American economy; the sudden population increase allowed California to grow rapidly into statehood in the Compromise of 1850.",
+        "verification_source": "Wikipedia (California gold rush)"
+      },
+      {
+        "fact_id": "F04",
+        "claim": "The gold rush had severe effects on Native Californians and accelerated the Native American population's decline from factors including disease, starvation, and according to certain sources, acts of unprovoked aggression.",
+        "verification_source": "Wikipedia (California gold rush)"
+      },
+      {
+        "fact_id": "F05",
+        "claim": "The effects of the gold rush were substantial.",
+        "verification_source": "Wikipedia (California gold rush)"
+      },
+      {
+        "fact_id": "F06",
+        "claim": "The arrival of large numbers of \"forty-niners\" (referring to 1849, the peak year for gold rush immigration) led to significant conflict between the newcomers and indigenous people, eventually resulting in whole tribes being displaced in some cases.",
+        "verification_source": "Wikipedia (California gold rush)"
+      },
+      {
+        "fact_id": "F07",
+        "claim": "Outside of California, the first to arrive were from Oregon, Hawaii, and Latin America in late 1848.",
+        "verification_source": "Wikipedia (California gold rush)"
+      },
+      {
+        "fact_id": "F08",
+        "claim": "Of the approximately 300,000 people who came to California during the gold rush, about half arrived by sea and half came overland on the California Trail and the California Road; forty-niners often faced substantial hardships on the trip.",
+        "verification_source": "Wikipedia (California gold rush)"
+      }
+    ]
+  },
+  "US05": {
+    "event_id": "US05",
+    "event_name": "1905 Chinese boycott",
+    "source": "Wikipedia API",
+    "wiki_url": "https://en.wikipedia.org/wiki/1905_Chinese_boycott",
+    "total_claims": 7,
+    "atomic_claims": [
+      {
+        "fact_id": "F01",
+        "claim": "The Chinese Boycott of 1905 was a large-scale boycott of American goods in Qing dynasty that began on 10 May 1905.",
+        "verification_source": "Wikipedia (1905 Chinese boycott)"
+      },
+      {
+        "fact_id": "F02",
+        "claim": "The catalyst was the Gresham-Yang Treaty of 1894, which was an extension of the 1882 Chinese Exclusion Act.",
+        "verification_source": "Wikipedia (1905 Chinese boycott)"
+      },
+      {
+        "fact_id": "F03",
+        "claim": "An indirect cause was the years of violence against Chinese immigrants in the United States, most recently during the 1900–1904 San Francisco plague.",
+        "verification_source": "Wikipedia (1905 Chinese boycott)"
+      },
+      {
+        "fact_id": "F04",
+        "claim": "The boycott lasted for almost one year and garnered support from major Chinese organizations.",
+        "verification_source": "Wikipedia (1905 Chinese boycott)"
+      },
+      {
+        "fact_id": "F05",
+        "claim": "It came to an end when the Qing government revoked its support for the boycott.",
+        "verification_source": "Wikipedia (1905 Chinese boycott)"
+      },
+      {
+        "fact_id": "F06",
+        "claim": "Ultimately the boycott did not change any discriminatory laws in the US; however, the Chinatown raids eventually ceased.",
+        "verification_source": "Wikipedia (1905 Chinese boycott)"
+      },
+      {
+        "fact_id": "F07",
+        "claim": "The boycott extended across to the Chinese diaspora in the Philippines, Singapore, Malaysia, Japan and Hawaii.",
+        "verification_source": "Wikipedia (1905 Chinese boycott)"
+      }
+    ]
+  },
+  "US06": {
+    "event_id": "US06",
+    "event_name": "United States declaration of war on Austria-Hungary",
+    "source": "Wikipedia API",
+    "wiki_url": "https://en.wikipedia.org/wiki/United_States_declaration_of_war_on_Austria-Hungary",
+    "total_claims": 8,
+    "atomic_claims": [
+      {
+        "fact_id": "F01",
+        "claim": "The 1917 United States declaration of war on Austria-Hungary, officially House Joint Resolution 169, was a resolution adopted by the United States Congress declaring that a state of war existed between the United States of America and the Austro-Hungarian Empire.",
+        "verification_source": "Wikipedia (United States declaration of war on Austria-Hungary)"
+      },
+      {
+        "fact_id": "F02",
+        "claim": "It occurred eight months after the earlier declaration of war against Germany that had brought the United States into World War I. Enacted on December 7, 1917 and coming into effect the same day, it was officially terminated in 1921, three years after the effective capitulation of Austria-Hungary.",
+        "verification_source": "Wikipedia (United States declaration of war on Austria-Hungary)"
+      },
+      {
+        "fact_id": "F03",
+        "claim": "On April 6, 1917 the United States declared war against Germany.",
+        "verification_source": "Wikipedia (United States declaration of war on Austria-Hungary)"
+      },
+      {
+        "fact_id": "F04",
+        "claim": "The declaration of war was enacted at the request of US President Woodrow Wilson by a vote of both chambers of the US Congress, with the US House of Representatives voting 373 to 50 (nine not voting) in favor of war and the US Senate voting 82 to six.",
+        "verification_source": "Wikipedia (United States declaration of war on Austria-Hungary)"
+      },
+      {
+        "fact_id": "F05",
+        "claim": "In his speech to Congress requesting for war to be declared against Germany, Wilson addressed the question of Austria-Hungary, an ally of Germany: that government [Austria-Hungary] has not actually engaged in warfare against citizens of the United States on the seas, and I take the liberty, for the present at least, of postponing a discussion of our relations with the government in Vienna.",
+        "verification_source": "Wikipedia (United States declaration of war on Austria-Hungary)"
+      },
+      {
+        "fact_id": "F06",
+        "claim": "Two days later, Austria-Hungary terminated diplomatic relations with the United States and requested, in a diplomatic note that was delivered to the chargé d'affaires of the US embassy in Vienna, for American diplomats to depart the country.",
+        "verification_source": "Wikipedia (United States declaration of war on Austria-Hungary)"
+      },
+      {
+        "fact_id": "F07",
+        "claim": "On December 4, 1917, Wilson appeared before Congress to deliver the 1917 State of the Union Address.",
+        "verification_source": "Wikipedia (United States declaration of war on Austria-Hungary)"
+      },
+      {
+        "fact_id": "F08",
+        "claim": "In it, he requested a declaration of war against Austria-Hungary and stated such a declaration to be necessary to \"clear away with a thorough hand all impediments to success.\" Wilson went on to charge that Austria-Hungary was \"the vassal of the German government\" and was acting as the \"instrument of another nation.\" However, Wilson's real impetus for seeking a declaration of war against was the situation in Italy.",
+        "verification_source": "Wikipedia (United States declaration of war on Austria-Hungary)"
+      }
+    ]
+  },
+  "US07": {
+    "event_id": "US07",
+    "event_name": "Attack on Pearl Harbor",
+    "source": "Wikipedia API",
+    "wiki_url": "https://en.wikipedia.org/wiki/Attack_on_Pearl_Harbor",
+    "total_claims": 8,
+    "atomic_claims": [
+      {
+        "fact_id": "F01",
+        "claim": "The Attack on Pearl Harbor was a surprise military attack by the Empire of Japan on the US Pacific Fleet at its naval base at Pearl Harbor in Oahu, Hawaii on December 7, 1941.",
+        "verification_source": "Wikipedia (Attack on Pearl Harbor)"
+      },
+      {
+        "fact_id": "F02",
+        "claim": "At the time, the US was a neutral country in World War II.",
+        "verification_source": "Wikipedia (Attack on Pearl Harbor)"
+      },
+      {
+        "fact_id": "F03",
+        "claim": "The air raid on Pearl Harbor, which was launched from aircraft carriers, prompted the US to declare war on Japan the next day.",
+        "verification_source": "Wikipedia (Attack on Pearl Harbor)"
+      },
+      {
+        "fact_id": "F04",
+        "claim": "The Japanese military leadership referred to the attack as the Hawaii Operation and Operation AI, and as Operation Z during its planning.",
+        "verification_source": "Wikipedia (Attack on Pearl Harbor)"
+      },
+      {
+        "fact_id": "F05",
+        "claim": "The attack on Pearl Harbor was preceded by months of negotiations between the US and Japan over the future of the Pacific.",
+        "verification_source": "Wikipedia (Attack on Pearl Harbor)"
+      },
+      {
+        "fact_id": "F06",
+        "claim": "Japanese demands included that the US end its sanctions against Japan, cease aiding China in the Second Sino-Japanese War, and allow Japan access to the resources of the Dutch East Indies.",
+        "verification_source": "Wikipedia (Attack on Pearl Harbor)"
+      },
+      {
+        "fact_id": "F07",
+        "claim": "Japan dispatched its naval attack group on November 26, 1941, just before receiving the Hull note, which stated the US desire that Japan withdraw from China and French Indochina.",
+        "verification_source": "Wikipedia (Attack on Pearl Harbor)"
+      },
+      {
+        "fact_id": "F08",
+        "claim": "Isoroku Yamamoto, commander of the Japanese Combined Fleet, planned the attack as a pre-emptive strike on the Pacific Fleet, which had been based at Pearl Harbor since 1940 in order to prevent it from interfering with Japan's planned actions in Southeast Asia.",
+        "verification_source": "Wikipedia (Attack on Pearl Harbor)"
+      }
+    ]
+  },
+  "US08": {
+    "event_id": "US08",
+    "event_name": "Second Sino-Japanese War",
+    "source": "Wikipedia API",
+    "wiki_url": "https://en.wikipedia.org/wiki/Second_Sino-Japanese_War",
+    "total_claims": 8,
+    "atomic_claims": [
+      {
+        "fact_id": "F01",
+        "claim": "The Second Sino-Japanese War, known in China as the War of Resistance Against Japan, was fought between the Republic of China and the Empire of Japan and its puppet states between 1937 and 1945, following a period of conflict localized to Manchuria that started in 1931.",
+        "verification_source": "Wikipedia (Second Sino-Japanese War)"
+      },
+      {
+        "fact_id": "F02",
+        "claim": "It is often regarded as the beginning of World War II in Asia, as the wars became heavily intertwined after Japan attacked the United States.",
+        "verification_source": "Wikipedia (Second Sino-Japanese War)"
+      },
+      {
+        "fact_id": "F03",
+        "claim": "It was the largest Asian war in the 20th century.",
+        "verification_source": "Wikipedia (Second Sino-Japanese War)"
+      },
+      {
+        "fact_id": "F04",
+        "claim": "On 18 September 1931, the Japanese staged the Mukden incident, a false flag event fabricated to justify their invasion of Manchuria and establishment of the puppet state of Manchukuo.",
+        "verification_source": "Wikipedia (Second Sino-Japanese War)"
+      },
+      {
+        "fact_id": "F05",
+        "claim": "This is sometimes marked as the beginning of the war.",
+        "verification_source": "Wikipedia (Second Sino-Japanese War)"
+      },
+      {
+        "fact_id": "F06",
+        "claim": "From 1931 to 1937, China and Japan engaged in skirmishes, including in Shanghai and in Northern China.",
+        "verification_source": "Wikipedia (Second Sino-Japanese War)"
+      },
+      {
+        "fact_id": "F07",
+        "claim": "Nationalist and Chinese Communist Party (CCP) forces, respectively led by Chiang Kai-shek and Mao Zedong, had fought each other in the Chinese Civil War since 1927.",
+        "verification_source": "Wikipedia (Second Sino-Japanese War)"
+      },
+      {
+        "fact_id": "F08",
+        "claim": "In late 1933, Chiang Kai-shek encircled the Chinese Communists in an attempt to finally destroy them, forcing the Communists into the Long March, resulting in the Communists losing around 90% of their men.",
+        "verification_source": "Wikipedia (Second Sino-Japanese War)"
+      }
+    ]
+  },
+  "US09": {
+    "event_id": "US09",
+    "event_name": "Manhattan Project",
+    "source": "Wikipedia API",
+    "wiki_url": "https://en.wikipedia.org/wiki/Manhattan_Project",
+    "total_claims": 8,
+    "atomic_claims": [
+      {
+        "fact_id": "F01",
+        "claim": "The Manhattan Project was a research and development program undertaken during World War II to produce the first nuclear weapons.",
+        "verification_source": "Wikipedia (Manhattan Project)"
+      },
+      {
+        "fact_id": "F02",
+        "claim": "It was led by the United States in collaboration with the United Kingdom and Canada.",
+        "verification_source": "Wikipedia (Manhattan Project)"
+      },
+      {
+        "fact_id": "F03",
+        "claim": "The Manhattan Project employed nearly 130,000 people at its peak and cost nearly US$2 billion (equivalent to about $28 billion in 2024).",
+        "verification_source": "Wikipedia (Manhattan Project)"
+      },
+      {
+        "fact_id": "F04",
+        "claim": "From 1942 to 1946, the project was directed by Major General Leslie Groves of the U.S. Army Corps of Engineers.",
+        "verification_source": "Wikipedia (Manhattan Project)"
+      },
+      {
+        "fact_id": "F05",
+        "claim": "Nuclear physicist J. Robert Oppenheimer was the director of the Los Alamos Laboratory that designed the bombs.",
+        "verification_source": "Wikipedia (Manhattan Project)"
+      },
+      {
+        "fact_id": "F06",
+        "claim": "The Army program was designated the Manhattan District, as its first headquarters were in Manhattan; the name superseded the initial codename, Development of Substitute Materials, for the entire project.",
+        "verification_source": "Wikipedia (Manhattan Project)"
+      },
+      {
+        "fact_id": "F07",
+        "claim": "The project absorbed its earlier British counterpart, Tube Alloys.",
+        "verification_source": "Wikipedia (Manhattan Project)"
+      },
+      {
+        "fact_id": "F08",
+        "claim": "Over 80 percent of project cost was for building and operating the fissile material production plants.",
+        "verification_source": "Wikipedia (Manhattan Project)"
+      }
+    ]
+  },
+  "US10": {
+    "event_id": "US10",
+    "event_name": "First Taiwan Strait Crisis",
+    "source": "Wikipedia API",
+    "wiki_url": "https://en.wikipedia.org/wiki/First_Taiwan_Strait_Crisis",
+    "total_claims": 8,
+    "atomic_claims": [
+      {
+        "fact_id": "F01",
+        "claim": "The First Taiwan Strait Crisis (also known as the Formosa Crisis, the 1954–1955 Taiwan Strait Crisis, the Offshore Islands Crisis, the Quemoy-Matsu Crisis, and the 1955 Taiwan Strait Crisis) was a brief armed conflict between the People's Republic of China (PRC) and the Republic of China (ROC) focused on several ROC-held islands a few miles from the Chinese mainland in the Taiwan Strait.",
+        "verification_source": "Wikipedia (First Taiwan Strait Crisis)"
+      },
+      {
+        "fact_id": "F02",
+        "claim": "The crisis began when the PRC initiated heavy bombardment of Kinmen (Quemoy) island in September 1954.",
+        "verification_source": "Wikipedia (First Taiwan Strait Crisis)"
+      },
+      {
+        "fact_id": "F03",
+        "claim": "Shelling was subsequently extended to the Matsu and Tachen (Dachen) islands.",
+        "verification_source": "Wikipedia (First Taiwan Strait Crisis)"
+      },
+      {
+        "fact_id": "F04",
+        "claim": "In response, the United States and the ROC agreed to the Sino-American Mutual Defense Treaty in December 1954.",
+        "verification_source": "Wikipedia (First Taiwan Strait Crisis)"
+      },
+      {
+        "fact_id": "F05",
+        "claim": "In January 1955, the PRC seized the Yijiangshan Islands.",
+        "verification_source": "Wikipedia (First Taiwan Strait Crisis)"
+      },
+      {
+        "fact_id": "F06",
+        "claim": "Later that month, the Formosa Resolution was approved by both houses of the U.S. Congress, authorizing President Dwight D. Eisenhower to defend the ROC and its possessions.",
+        "verification_source": "Wikipedia (First Taiwan Strait Crisis)"
+      },
+      {
+        "fact_id": "F07",
+        "claim": "The PRC took control of the Dachen/Tachen Islands and nearby islands in the Battle of Dachen Archipelago, while the U.S. Navy helped ROC troops evacuate.",
+        "verification_source": "Wikipedia (First Taiwan Strait Crisis)"
+      },
+      {
+        "fact_id": "F08",
+        "claim": "The crisis de-escalated in April 1955 after Premier Zhou Enlai articulated the PRC's intention to negotiate with the United States at the Bandung Conference, and in May 1955 the People's Liberation Army ceased shelling Kinmen and Matsu.",
+        "verification_source": "Wikipedia (First Taiwan Strait Crisis)"
+      }
+    ]
+  },
+  "US11": {
+    "event_id": "US11",
+    "event_name": "Civil Rights Act",
+    "source": "Wikipedia API",
+    "wiki_url": "https://en.wikipedia.org/wiki/Civil_Rights_Act",
+    "total_claims": 8,
+    "atomic_claims": [
+      {
+        "fact_id": "F01",
+        "claim": "Civil Rights Act may refer to several civil right acts in the United States.",
+        "verification_source": "Wikipedia (Civil Rights Act)"
+      },
+      {
+        "fact_id": "F02",
+        "claim": "These acts of the United States Congress are meant to protect rights to ensure individuals' freedom from infringement by governments, social organizations, and private individuals.",
+        "verification_source": "Wikipedia (Civil Rights Act)"
+      },
+      {
+        "fact_id": "F03",
+        "claim": "The first wave of civil rights acts were passed during the Reconstruction era after the American Civil War.",
+        "verification_source": "Wikipedia (Civil Rights Act)"
+      },
+      {
+        "fact_id": "F04",
+        "claim": "The Civil Rights Act of 1866 extends the rights of emancipated slaves by stating that any person born in the United States regardless of race is an American citizen.",
+        "verification_source": "Wikipedia (Civil Rights Act)"
+      },
+      {
+        "fact_id": "F05",
+        "claim": "The Enforcement Acts of 1870–1871 allows the President to protect Black American men’s right to vote, to hold office, to serve on juries, and for Black men and women to receive equal protection of laws, including protection from racist violence.",
+        "verification_source": "Wikipedia (Civil Rights Act)"
+      },
+      {
+        "fact_id": "F06",
+        "claim": "The Civil Rights Act of 1875 prohibited discrimination in \"public accommodations\" until it was found unconstitutional in 1883 by the Supreme Court of the United States.",
+        "verification_source": "Wikipedia (Civil Rights Act)"
+      },
+      {
+        "fact_id": "F07",
+        "claim": "The Jim Crow Laws were established during the 19th century and served to block African American votes, ban integration in public facilities such as schools, and forbid interracial marriage in the South.",
+        "verification_source": "Wikipedia (Civil Rights Act)"
+      },
+      {
+        "fact_id": "F08",
+        "claim": "The enactment of these laws was able to vastly undermine the progress toward equality which was made during the Reconstruction era.",
+        "verification_source": "Wikipedia (Civil Rights Act)"
+      }
+    ]
+  },
+  "US12": {
+    "event_id": "US12",
+    "event_name": "Apollo 11",
+    "source": "Wikipedia API",
+    "wiki_url": "https://en.wikipedia.org/wiki/Apollo_11",
+    "total_claims": 8,
+    "atomic_claims": [
+      {
+        "fact_id": "F01",
+        "claim": "Apollo 11 (July 16–24, 1969) was the American spaceflight that first landed humans on the Moon, and the fifth crewed mission of NASA's Apollo program.",
+        "verification_source": "Wikipedia (Apollo 11)"
+      },
+      {
+        "fact_id": "F02",
+        "claim": "The mission was crewed by Commander Neil Armstrong, Command Module Pilot Michael Collins, and Lunar Module Pilot Edwin \"Buzz\" Aldrin, all of whom were on their second and final spaceflight.",
+        "verification_source": "Wikipedia (Apollo 11)"
+      },
+      {
+        "fact_id": "F03",
+        "claim": "Launched atop a Saturn V rocket from Kennedy Space Center in Florida on July 16 at 13:32 UTC, the Apollo spacecraft consisted of three parts: the command module (CM), which housed the three astronauts and was the only part to return to Earth; the service module (SM), which provided propulsion, electrical power, oxygen, and water to the command module; and the Lunar Module (LM), which had two stages—a descent stage with a large engine and fuel tanks for landing on the Moon, and a lighter ascent stage containing a cabin for two astronauts and a small engine to return them to lunar orbit.",
+        "verification_source": "Wikipedia (Apollo 11)"
+      },
+      {
+        "fact_id": "F04",
+        "claim": "After a three-day transit, Armstrong and Aldrin descended to the surface aboard the LM Eagle, landing in the Sea of Tranquility (Mare Tranquillitatis) on July 20 at 20:17 UTC while Collins remained in lunar orbit aboard the CM Columbia.",
+        "verification_source": "Wikipedia (Apollo 11)"
+      },
+      {
+        "fact_id": "F05",
+        "claim": "Armstrong became the first human to walk on the Moon approximately six hours after landing, followed by Aldrin nineteen minutes later.",
+        "verification_source": "Wikipedia (Apollo 11)"
+      },
+      {
+        "fact_id": "F06",
+        "claim": "Together they spent around two and a half hours walking on the surface, planting an American flag, speaking with President Richard Nixon who was in the White House, deploying scientific instruments, and collecting 21.5 kg (47.5 lb) of lunar material.",
+        "verification_source": "Wikipedia (Apollo 11)"
+      },
+      {
+        "fact_id": "F07",
+        "claim": "After more than 21 hours on the surface, they rejoined Collins in lunar orbit, and the crew returned safely to Earth on July 24, splashing down in the Pacific Ocean.",
+        "verification_source": "Wikipedia (Apollo 11)"
+      },
+      {
+        "fact_id": "F08",
+        "claim": "Apollo 11 was the culmination of the Space Race, a geopolitical competition between the United States and the Soviet Union rooted in Cold War rivalry.",
+        "verification_source": "Wikipedia (Apollo 11)"
+      }
+    ]
+  },
+  "US13": {
+    "event_id": "US13",
+    "event_name": "Watergate scandal",
+    "source": "Wikipedia API",
+    "wiki_url": "https://en.wikipedia.org/wiki/Watergate_scandal",
+    "total_claims": 8,
+    "atomic_claims": [
+      {
+        "fact_id": "F01",
+        "claim": "The Watergate scandal, or simply Watergate, was a political scandal in the United States involving the administration of President Richard Nixon.",
+        "verification_source": "Wikipedia (Watergate scandal)"
+      },
+      {
+        "fact_id": "F02",
+        "claim": "On June 17, 1972, operatives associated with Nixon's 1972 re-election campaign were caught burglarizing and planting listening devices in the Democratic National Committee headquarters at Washington, D.C.'s Watergate complex.",
+        "verification_source": "Wikipedia (Watergate scandal)"
+      },
+      {
+        "fact_id": "F03",
+        "claim": "Nixon's efforts to conceal his administration's involvement led to an impeachment process and his resignation in August 1974.",
+        "verification_source": "Wikipedia (Watergate scandal)"
+      },
+      {
+        "fact_id": "F04",
+        "claim": "Emerging from the White House's efforts to stop leaks, the break-in was an implementation of Operation Gemstone, enacted by mostly Cuban burglars led by former intelligence agents E. Howard Hunt and G. Gordon Liddy.",
+        "verification_source": "Wikipedia (Watergate scandal)"
+      },
+      {
+        "fact_id": "F05",
+        "claim": "After the arrests, investigators and reporters like The Washington Post's Bob Woodward and Carl Bernstein —guided by the source \"Deep Throat\"—exposed a White House political espionage program illegally funded by donor contributions.",
+        "verification_source": "Wikipedia (Watergate scandal)"
+      },
+      {
+        "fact_id": "F06",
+        "claim": "Nixon denied involvement but his administration destroyed evidence, obstructed investigators, and bribed the burglars.",
+        "verification_source": "Wikipedia (Watergate scandal)"
+      },
+      {
+        "fact_id": "F07",
+        "claim": "This cover-up initially worked, helping Nixon win a landslide re-election, until revelations from the burglars' 1973 trial led to a Senate investigation.",
+        "verification_source": "Wikipedia (Watergate scandal)"
+      },
+      {
+        "fact_id": "F08",
+        "claim": "Mounting pressure led Attorney General Elliot Richardson to appoint Archibald Cox as Watergate special prosecutor.",
+        "verification_source": "Wikipedia (Watergate scandal)"
+      }
+    ]
+  },
+  "US14": {
+    "event_id": "US14",
+    "event_name": "Roe v. Wade",
+    "source": "Wikipedia API",
+    "wiki_url": "https://en.wikipedia.org/wiki/Roe_v._Wade",
+    "total_claims": 8,
+    "atomic_claims": [
+      {
+        "fact_id": "F01",
+        "claim": "Roe v. Wade, 410 U.S. 113 (1973), was a landmark decision of the U.S. Supreme Court in which the Court ruled that the Constitution of the United States protected the right of pregnant women to choose to have an abortion before the point of fetal viability.",
+        "verification_source": "Wikipedia (Roe v. Wade)"
+      },
+      {
+        "fact_id": "F02",
+        "claim": "The decision struck down many state abortion laws, and it sparked an ongoing abortion debate in the United States about whether, or to what extent, abortion should be legal, who should decide the legality of abortion, and what the role of moral and religious views in the political sphere should be.",
+        "verification_source": "Wikipedia (Roe v. Wade)"
+      },
+      {
+        "fact_id": "F03",
+        "claim": "The decision also shaped debate concerning which methods the Supreme Court should use in constitutional adjudication.",
+        "verification_source": "Wikipedia (Roe v. Wade)"
+      },
+      {
+        "fact_id": "F04",
+        "claim": "Amid years of sustained opposition from the anti-abortion movement and many legal conservatives, the Supreme Court overruled Roe in 2022 in Dobbs v. Jackson Women's Health Organization.",
+        "verification_source": "Wikipedia (Roe v. Wade)"
+      },
+      {
+        "fact_id": "F05",
+        "claim": "The case was brought by Norma McCorvey—under the legal pseudonym \"Jane Roe\"—who, in 1969, became pregnant with her third child.",
+        "verification_source": "Wikipedia (Roe v. Wade)"
+      },
+      {
+        "fact_id": "F06",
+        "claim": "McCorvey wanted an abortion but lived in Texas, where abortion was legal only when necessary to save the mother's life.",
+        "verification_source": "Wikipedia (Roe v. Wade)"
+      },
+      {
+        "fact_id": "F07",
+        "claim": "Her lawyers, Sarah Weddington and Linda Coffee, filed a lawsuit on her behalf in U.S. federal court against her local district attorney, Henry Wade, alleging that Texas's abortion laws were unconstitutional.",
+        "verification_source": "Wikipedia (Roe v. Wade)"
+      },
+      {
+        "fact_id": "F08",
+        "claim": "A special three-judge court of the U.S. District Court for the Northern District of Texas ruled in her favor.",
+        "verification_source": "Wikipedia (Roe v. Wade)"
+      }
+    ]
+  },
+  "US15": {
+    "event_id": "US15",
+    "event_name": "Fall of the Berlin Wall",
+    "source": "Wikipedia API",
+    "wiki_url": "https://en.wikipedia.org/wiki/Fall_of_the_Berlin_Wall",
+    "total_claims": 8,
+    "atomic_claims": [
+      {
+        "fact_id": "F01",
+        "claim": "The Berlin Wall fell on 9 November 1989 during the Peaceful Revolution, marking the beginning of the destruction of the figurative Iron Curtain, as East Berlin transit restrictions were overwhelmed and discarded.",
+        "verification_source": "Wikipedia (Fall of the Berlin Wall)"
+      },
+      {
+        "fact_id": "F02",
+        "claim": "Sections of the wall were breached, and planned deconstruction began the following June.",
+        "verification_source": "Wikipedia (Fall of the Berlin Wall)"
+      },
+      {
+        "fact_id": "F03",
+        "claim": "It was one of the series of events that started the fall of communism in Central and Eastern Europe.",
+        "verification_source": "Wikipedia (Fall of the Berlin Wall)"
+      },
+      {
+        "fact_id": "F04",
+        "claim": "The fall of the inner German border took place shortly afterward.",
+        "verification_source": "Wikipedia (Fall of the Berlin Wall)"
+      },
+      {
+        "fact_id": "F05",
+        "claim": "An end to the Cold War was declared at the Malta Summit in early December, and German reunification took place in October the following year.",
+        "verification_source": "Wikipedia (Fall of the Berlin Wall)"
+      },
+      {
+        "fact_id": "F06",
+        "claim": "The opening of the Iron Curtain between Austria and Hungary at the Pan-European Picnic on 19 August 1989 set in motion a peaceful chain reaction, at the end of which there was no longer an East Germany and the Eastern Bloc had disintegrated.",
+        "verification_source": "Wikipedia (Fall of the Berlin Wall)"
+      },
+      {
+        "fact_id": "F07",
+        "claim": "After the picnic, which was based on an idea by Otto von Habsburg to test the reaction of the USSR and Mikhail Gorbachev to an opening of the border, tens of thousands of media-informed East Germans set off for Hungary.",
+        "verification_source": "Wikipedia (Fall of the Berlin Wall)"
+      },
+      {
+        "fact_id": "F08",
+        "claim": "Erich Honecker dictated to the Daily Mirror for the Pan-European Picnic: \"Habsburg distributed leaflets far into Poland, on which the East German holidaymakers were invited to a picnic.",
+        "verification_source": "Wikipedia (Fall of the Berlin Wall)"
+      }
+    ]
+  },
+  "US16": {
+    "event_id": "US16",
+    "event_name": "WorldWideWeb",
+    "source": "Wikipedia API",
+    "wiki_url": "https://en.wikipedia.org/wiki/WorldWideWeb",
+    "total_claims": 8,
+    "atomic_claims": [
+      {
+        "fact_id": "F01",
+        "claim": "WorldWideWeb (later renamed Nexus to avoid confusion between the software and the World Wide Web) is the first web browser and web page editor.",
+        "verification_source": "Wikipedia (WorldWideWeb)"
+      },
+      {
+        "fact_id": "F02",
+        "claim": "It was discontinued in 1994.",
+        "verification_source": "Wikipedia (WorldWideWeb)"
+      },
+      {
+        "fact_id": "F03",
+        "claim": "It was the first WYSIWYG HTML editor.",
+        "verification_source": "Wikipedia (WorldWideWeb)"
+      },
+      {
+        "fact_id": "F04",
+        "claim": "The source code was released into the public domain on 30 April 1993.",
+        "verification_source": "Wikipedia (WorldWideWeb)"
+      },
+      {
+        "fact_id": "F05",
+        "claim": "Tim Berners-Lee wrote what would become known as WorldWideWeb on a NeXT Computer during the second half of 1990, while working for CERN, a European nuclear research agency.",
+        "verification_source": "Wikipedia (WorldWideWeb)"
+      },
+      {
+        "fact_id": "F06",
+        "claim": "The first edition was completed \"some time before\" 25 December 1990, according to Berners-Lee, after two months of development.",
+        "verification_source": "Wikipedia (WorldWideWeb)"
+      },
+      {
+        "fact_id": "F07",
+        "claim": "The browser was announced on the newsgroups and became available to the general public in August 1991.",
+        "verification_source": "Wikipedia (WorldWideWeb)"
+      },
+      {
+        "fact_id": "F08",
+        "claim": "By this time, several others, including Bernd Pollermann, Robert Cailliau, Jean-François Groff, and visiting undergraduate student Nicola Pellow – who later wrote the Line Mode Browser – were involved in the project.",
+        "verification_source": "Wikipedia (WorldWideWeb)"
+      }
+    ]
+  },
+  "US17": {
+    "event_id": "US17",
+    "event_name": "Dot-com bubble",
+    "source": "Wikipedia API",
+    "wiki_url": "https://en.wikipedia.org/wiki/Dot-com_bubble",
+    "total_claims": 7,
+    "atomic_claims": [
+      {
+        "fact_id": "F01",
+        "claim": "The dot-com bubble (or dot-com boom) was a stock market bubble that developed during the late 1990s and peaked on March 10, 2000.",
+        "verification_source": "Wikipedia (Dot-com bubble)"
+      },
+      {
+        "fact_id": "F02",
+        "claim": "This period of market growth coincided with the widespread adoption of the World Wide Web and the Internet, resulting in a dispensation of available venture capital and the rapid growth of valuations in new dot-com startups.",
+        "verification_source": "Wikipedia (Dot-com bubble)"
+      },
+      {
+        "fact_id": "F03",
+        "claim": "Between 1995 and its peak in March 2000, investments in the Nasdaq Composite stock market index rose by 600%, only to fall 78% from its peak by October 2002, giving up all its gains during the bubble.",
+        "verification_source": "Wikipedia (Dot-com bubble)"
+      },
+      {
+        "fact_id": "F04",
+        "claim": "It is also known retrospectively as the tech–media–telecom (TMT) bubble, since it boosted established companies in those sectors as well as Internet startups.",
+        "verification_source": "Wikipedia (Dot-com bubble)"
+      },
+      {
+        "fact_id": "F05",
+        "claim": "During the dot-com crash, many online shopping companies like Pets.com, Webvan, and Boo.com, as well as several communication companies, such as WorldCom, NorthPoint Communications, and Global Crossing, failed and shut down; WorldCom was renamed to MCI Inc. in 2003 and was acquired by Verizon in 2006.",
+        "verification_source": "Wikipedia (Dot-com bubble)"
+      },
+      {
+        "fact_id": "F06",
+        "claim": "Others, like Lastminute.com, MP3.com and PeopleSound were bought out.",
+        "verification_source": "Wikipedia (Dot-com bubble)"
+      },
+      {
+        "fact_id": "F07",
+        "claim": "Larger companies like Amazon and Cisco Systems lost large portions of their market capitalization, with Cisco losing 80% of its stock value.",
+        "verification_source": "Wikipedia (Dot-com bubble)"
+      }
+    ]
+  },
+  "US18": {
+    "event_id": "US18",
+    "event_name": "China–United States relations",
+    "source": "Wikipedia API",
+    "wiki_url": "https://en.wikipedia.org/wiki/China%E2%80%93United_States_relations",
+    "total_claims": 8,
+    "atomic_claims": [
+      {
+        "fact_id": "F01",
+        "claim": "The relationship between the People's Republic of China (PRC) and the United States (US) has been complex and at times tense since the establishment of the PRC on 1 October 1949 and the subsequent retreat of the government of the Republic of China to Taiwan.",
+        "verification_source": "Wikipedia (China–United States relations)"
+      },
+      {
+        "fact_id": "F02",
+        "claim": "After the normalization of relations in the 1970s, the US–China relationship has been marked by persistent disputes including China's economic policies, the political status of Taiwan and territorial disputes in the South China Sea.",
+        "verification_source": "Wikipedia (China–United States relations)"
+      },
+      {
+        "fact_id": "F03",
+        "claim": "Despite these tensions, the two nations have significant economic ties and are deeply interconnected, while also engaging in strategic competition on the global stage.",
+        "verification_source": "Wikipedia (China–United States relations)"
+      },
+      {
+        "fact_id": "F04",
+        "claim": "As of 2025, the US and China are the world's largest and second-largest economies by nominal GDP.",
+        "verification_source": "Wikipedia (China–United States relations)"
+      },
+      {
+        "fact_id": "F05",
+        "claim": "Collectively, they account for 44.2% of the global nominal GDP.",
+        "verification_source": "Wikipedia (China–United States relations)"
+      },
+      {
+        "fact_id": "F06",
+        "claim": "The proclamation of the PRC in Beijing by the Chinese Communist Party (CCP) chairman Mao Zedong created a new central government on the mainland in October 1949.",
+        "verification_source": "Wikipedia (China–United States relations)"
+      },
+      {
+        "fact_id": "F07",
+        "claim": "Relations between the US and the new Chinese government quickly soured, culminating in direct conflict during the Korean War.",
+        "verification_source": "Wikipedia (China–United States relations)"
+      },
+      {
+        "fact_id": "F08",
+        "claim": "The US-led United Nations intervention was met with Chinese military involvement, as China sent millions of soldiers to prevent a US-aligned presence on its border.",
+        "verification_source": "Wikipedia (China–United States relations)"
+      }
+    ]
+  },
+  "US19": {
+    "event_id": "US19",
+    "event_name": "September 11 attacks",
+    "source": "Wikipedia API",
+    "wiki_url": "https://en.wikipedia.org/wiki/September_11_attacks",
+    "total_claims": 8,
+    "atomic_claims": [
+      {
+        "fact_id": "F01",
+        "claim": "The September 11 attacks, colloquially known as 9/11, were a coordinated series of suicide attacks perpetrated by the Islamic terrorist organization al-Qaeda against the United States in 2001.",
+        "verification_source": "Wikipedia (September 11 attacks)"
+      },
+      {
+        "fact_id": "F02",
+        "claim": "A total of 19 terrorists planned and subsequently hijacked four airliners, then flew one into each of the Twin Towers at the World Trade Center in New York City.",
+        "verification_source": "Wikipedia (September 11 attacks)"
+      },
+      {
+        "fact_id": "F03",
+        "claim": "The third plane crashed into the Pentagon, the headquarters of the United States Department of Defense, in Arlington County, Virginia.",
+        "verification_source": "Wikipedia (September 11 attacks)"
+      },
+      {
+        "fact_id": "F04",
+        "claim": "The fourth plane crashed in a rural Pennsylvania field during a passenger revolt.",
+        "verification_source": "Wikipedia (September 11 attacks)"
+      },
+      {
+        "fact_id": "F05",
+        "claim": "In response to the attacks, the United States launched the global war on terror, seeking to eliminate hostile groups deemed terrorist organizations and the governments purported to support them.",
+        "verification_source": "Wikipedia (September 11 attacks)"
+      },
+      {
+        "fact_id": "F06",
+        "claim": "This foreign policy agenda was conducted over the next two decades.The ringleader, Mohamed Atta, flew American Airlines Flight 11 into the North Tower of the World Trade Center complex at 8:46 a.m.",
+        "verification_source": "Wikipedia (September 11 attacks)"
+      },
+      {
+        "fact_id": "F07",
+        "claim": "Marwan al-Shehhi flew United Airlines Flight 175 into the South Tower.",
+        "verification_source": "Wikipedia (September 11 attacks)"
+      },
+      {
+        "fact_id": "F08",
+        "claim": "Both collapsed within an hour and forty-two minutes, destroying the remaining five structures in the complex.",
+        "verification_source": "Wikipedia (September 11 attacks)"
+      }
+    ]
+  },
+  "US20": {
+    "event_id": "US20",
+    "event_name": "Hurricane Katrina",
+    "source": "Wikipedia API",
+    "wiki_url": "https://en.wikipedia.org/wiki/Hurricane_Katrina",
+    "total_claims": 8,
+    "atomic_claims": [
+      {
+        "fact_id": "F01",
+        "claim": "Hurricane Katrina was an extremely powerful and catastrophic tropical cyclone that affected the Southeastern United States in late August 2005, particularly in and around the city of New Orleans.",
+        "verification_source": "Wikipedia (Hurricane Katrina)"
+      },
+      {
+        "fact_id": "F02",
+        "claim": "Katrina became the United States' costliest tropical cyclone, with an estimated $125 billion ($206 billion when adjusted for inflation) in damages, making it the costliest.",
+        "verification_source": "Wikipedia (Hurricane Katrina)"
+      },
+      {
+        "fact_id": "F03",
+        "claim": "The hurricane killed 1,392 people, making it the deadliest American hurricane since the 1928 Okeechobee hurricane.",
+        "verification_source": "Wikipedia (Hurricane Katrina)"
+      },
+      {
+        "fact_id": "F04",
+        "claim": "Katrina was the twelfth tropical cyclone, the fifth hurricane, the third major hurricane, and the second Category 5 hurricane of the 2005 Atlantic hurricane season.",
+        "verification_source": "Wikipedia (Hurricane Katrina)"
+      },
+      {
+        "fact_id": "F05",
+        "claim": "It was also the fourth-most intense Atlantic hurricane to make landfall in the contiguous United States, as measured by barometric pressure.",
+        "verification_source": "Wikipedia (Hurricane Katrina)"
+      },
+      {
+        "fact_id": "F06",
+        "claim": "When not adjusted for inflation, it ties with 2017's Hurricane Harvey as the costliest tropical cyclone.",
+        "verification_source": "Wikipedia (Hurricane Katrina)"
+      },
+      {
+        "fact_id": "F07",
+        "claim": "The hurricane originated on August 23 near the Bahamas, from the merger of a tropical wave and the remnants of a tropical depression.",
+        "verification_source": "Wikipedia (Hurricane Katrina)"
+      },
+      {
+        "fact_id": "F08",
+        "claim": "Katrina strengthened into a hurricane before making its first landfall in southeast Florida on August 25.",
+        "verification_source": "Wikipedia (Hurricane Katrina)"
+      }
+    ]
+  },
+  "US21": {
+    "event_id": "US21",
+    "event_name": "Great Recession",
+    "source": "Wikipedia API",
+    "wiki_url": "https://en.wikipedia.org/wiki/Great_Recession",
+    "total_claims": 8,
+    "atomic_claims": [
+      {
+        "fact_id": "F01",
+        "claim": "The Great Recession was a period of market decline in economies around the world (particularly in the western world and associated countries) that occurred from late 2007 to mid-2009, overlapping with the closely related 2008 financial crisis.",
+        "verification_source": "Wikipedia (Great Recession)"
+      },
+      {
+        "fact_id": "F02",
+        "claim": "The scale and timing of the recession varied from country to country (see map).",
+        "verification_source": "Wikipedia (Great Recession)"
+      },
+      {
+        "fact_id": "F03",
+        "claim": "At the time, the International Monetary Fund (IMF) concluded that it was the most severe economic and financial meltdown since the Great Depression of the 1930s.",
+        "verification_source": "Wikipedia (Great Recession)"
+      },
+      {
+        "fact_id": "F04",
+        "claim": "The Great Recession was caused by many weaknesses that slowly developed in the global financial system, along with a series of triggering events that began with the bursting of the United States housing bubble in 2005–2012.",
+        "verification_source": "Wikipedia (Great Recession)"
+      },
+      {
+        "fact_id": "F05",
+        "claim": "When housing prices fell and homeowners began to abandon their mortgages, the value of mortgage-backed securities held by investment banks declined in 2007–2008, causing several banks to collapse or be bailed out in September 2008.",
+        "verification_source": "Wikipedia (Great Recession)"
+      },
+      {
+        "fact_id": "F06",
+        "claim": "This 2007–2008 phase became known as the subprime mortgage crisis.",
+        "verification_source": "Wikipedia (Great Recession)"
+      },
+      {
+        "fact_id": "F07",
+        "claim": "The combination of banks being unable to provide funds to businesses and homeowners paying-down debt (rather than borrowing and spending) resulted in the Great Recession.",
+        "verification_source": "Wikipedia (Great Recession)"
+      },
+      {
+        "fact_id": "F08",
+        "claim": "In the U.S., the recession officially began in December 2007 and lasted until June 2009, thus extending over 19 months.",
+        "verification_source": "Wikipedia (Great Recession)"
+      }
+    ]
+  },
+  "US22": {
+    "event_id": "US22",
+    "event_name": "Black Lives Matter",
+    "source": "Wikipedia API",
+    "wiki_url": "https://en.wikipedia.org/wiki/Black_Lives_Matter",
+    "total_claims": 8,
+    "atomic_claims": [
+      {
+        "fact_id": "F01",
+        "claim": "Black Lives Matter (BLM) is a decentralized political and social movement that aims to highlight racism, discrimination and racial inequality experienced by Black people in the United States, and to promote anti-racism.",
+        "verification_source": "Wikipedia (Black Lives Matter)"
+      },
+      {
+        "fact_id": "F02",
+        "claim": "Its primary concerns are police brutality and racially motivated violence against Black people.",
+        "verification_source": "Wikipedia (Black Lives Matter)"
+      },
+      {
+        "fact_id": "F03",
+        "claim": "The movement began in response to the killings of Trayvon Martin, Michael Brown, Eric Garner, and Rekia Boyd, among others.",
+        "verification_source": "Wikipedia (Black Lives Matter)"
+      },
+      {
+        "fact_id": "F04",
+        "claim": "BLM and its related organizations typically advocate for various policy changes related to Black liberation and criminal justice reform.",
+        "verification_source": "Wikipedia (Black Lives Matter)"
+      },
+      {
+        "fact_id": "F05",
+        "claim": "While there are organizations that label themselves \"Black Lives Matter\", such as the Black Lives Matter Global Network Foundation, the overall movement predates those, and is a decentralized network with no formal hierarchy.",
+        "verification_source": "Wikipedia (Black Lives Matter)"
+      },
+      {
+        "fact_id": "F06",
+        "claim": "As of 2021, there are about 40 chapters in the United States and Canada.",
+        "verification_source": "Wikipedia (Black Lives Matter)"
+      },
+      {
+        "fact_id": "F07",
+        "claim": "The slogan \"Black Lives Matter\" itself has not been trademarked by any group.",
+        "verification_source": "Wikipedia (Black Lives Matter)"
+      },
+      {
+        "fact_id": "F08",
+        "claim": "In 2013, activists and friends Alicia Garza, Patrisse Cullors, and Ayọ Tometi originated the hashtag #BlackLivesMatter on social media following the acquittal of George Zimmerman in the fatal shooting of African-American teen Trayvon Martin.",
+        "verification_source": "Wikipedia (Black Lives Matter)"
+      }
+    ]
+  },
+  "US23": {
+    "event_id": "US23",
+    "event_name": "Legal status of same-sex marriage",
+    "source": "Wikipedia API",
+    "wiki_url": "https://en.wikipedia.org/wiki/Legal_status_of_same-sex_marriage",
+    "total_claims": 6,
+    "atomic_claims": [
+      {
+        "fact_id": "F01",
+        "claim": "The legal status of same-sex marriage has changed in recent years in numerous jurisdictions around the world.",
+        "verification_source": "Wikipedia (Legal status of same-sex marriage)"
+      },
+      {
+        "fact_id": "F02",
+        "claim": "The current trends and consensus of political authorities and religions throughout the world are summarized in this article.",
+        "verification_source": "Wikipedia (Legal status of same-sex marriage)"
+      },
+      {
+        "fact_id": "F03",
+        "claim": "Recognition has been achieved through various mechanisms: legislative actions, high court rulings declaring statutory bans on same-sex marriage to be unconstitutional, and direct democracy where the electorate voted in favor of legalization through referendums or national postal surveys.",
+        "verification_source": "Wikipedia (Legal status of same-sex marriage)"
+      },
+      {
+        "fact_id": "F04",
+        "claim": "The first country to legalize same-sex marriage was the Netherlands, where such marriages have been legal since 1 April 2001.",
+        "verification_source": "Wikipedia (Legal status of same-sex marriage)"
+      },
+      {
+        "fact_id": "F05",
+        "claim": "The most recent country to extend full marriage rights to same-sex couples as of 2026 is Thailand, where the law took effect on 23 January 2025.",
+        "verification_source": "Wikipedia (Legal status of same-sex marriage)"
+      },
+      {
+        "fact_id": "F06",
+        "claim": "On 25 November 2025, the European Court of Justice ruled that all member states of the European Union must recognize a lawful marriage between two European Union citizens of the same sex from another member country.",
+        "verification_source": "Wikipedia (Legal status of same-sex marriage)"
+      }
+    ]
+  },
+  "US24": {
+    "event_id": "US24",
+    "event_name": "MeToo movement",
+    "source": "Wikipedia API",
+    "wiki_url": "https://en.wikipedia.org/wiki/MeToo_movement",
+    "total_claims": 8,
+    "atomic_claims": [
+      {
+        "fact_id": "F01",
+        "claim": "#MeToo is a social movement and awareness campaign against sexual abuse, sexual harassment, and rape culture, in which survivors (led by the voices of women, especially public figures) share their experiences of sexual abuse or sexual harassment.",
+        "verification_source": "Wikipedia (MeToo movement)"
+      },
+      {
+        "fact_id": "F02",
+        "claim": "The phrase \"Me Too\" was initially used in this context on social media around 2006, on Myspace, by sexual assault survivor and activist Tarana Burke.",
+        "verification_source": "Wikipedia (MeToo movement)"
+      },
+      {
+        "fact_id": "F03",
+        "claim": "The hashtag #MeToo was used starting in 2017 as a way to draw attention to the magnitude of the problem. \"Me Too\" is meant to empower those who have been sexually assaulted through empathy, solidarity and strength in numbers, by visibly demonstrating how many have experienced sexual assault and harassment, especially in the workplace.",
+        "verification_source": "Wikipedia (MeToo movement)"
+      },
+      {
+        "fact_id": "F04",
+        "claim": "Following multiple exposures of sexual-abuse allegations against film producer Harvey Weinstein in October 2017, the movement began to spread virally as a hashtag on social media.",
+        "verification_source": "Wikipedia (MeToo movement)"
+      },
+      {
+        "fact_id": "F05",
+        "claim": "On October 15, 2017, American actress Alyssa Milano posted on Twitter encouraging women to use the phrase \"Me Too\" in their social media posts to demonstrate the widespread prevalence of sexual harassment and assault, stating that the idea came from a friend.",
+        "verification_source": "Wikipedia (MeToo movement)"
+      },
+      {
+        "fact_id": "F06",
+        "claim": "A number of high-profile posts and responses from American celebrities Gwyneth Paltrow, Ashley Judd, Jennifer Lawrence, and Uma Thurman, among others, soon followed.",
+        "verification_source": "Wikipedia (MeToo movement)"
+      },
+      {
+        "fact_id": "F07",
+        "claim": "Widespread media coverage and discussion of sexual harassment, particularly in Hollywood, led to high-profile terminations from positions held, as well as criticism and backlash.",
+        "verification_source": "Wikipedia (MeToo movement)"
+      },
+      {
+        "fact_id": "F08",
+        "claim": "After millions of people started using the phrase and hashtag in this manner in English, the expression began to spread to dozens of other languages.",
+        "verification_source": "Wikipedia (MeToo movement)"
+      }
+    ]
+  },
+  "US25": {
+    "event_id": "US25",
+    "event_name": "January 6 United States Capitol attack",
+    "source": "Wikipedia API",
+    "wiki_url": "https://en.wikipedia.org/wiki/January_6_United_States_Capitol_attack",
+    "total_claims": 8,
+    "atomic_claims": [
+      {
+        "fact_id": "F01",
+        "claim": "On January 6, 2021, the United States Capitol in Washington, D.C. was attacked by a mob of supporters of President Donald Trump.",
+        "verification_source": "Wikipedia (January 6 United States Capitol attack)"
+      },
+      {
+        "fact_id": "F02",
+        "claim": "Academic debate exists about whether to characterize the event as a coup, an attempted coup, or neither.",
+        "verification_source": "Wikipedia (January 6 United States Capitol attack)"
+      },
+      {
+        "fact_id": "F03",
+        "claim": "The attack happened two months after Trump's defeat in the 2020 presidential election.",
+        "verification_source": "Wikipedia (January 6 United States Capitol attack)"
+      },
+      {
+        "fact_id": "F04",
+        "claim": "Attackers sought to keep him in power by preventing a joint session of Congress from counting the Electoral College votes to formalize the victory of then president-elect Joe Biden.",
+        "verification_source": "Wikipedia (January 6 United States Capitol attack)"
+      },
+      {
+        "fact_id": "F05",
+        "claim": "The attack was unsuccessful in preventing the certification of the election results.",
+        "verification_source": "Wikipedia (January 6 United States Capitol attack)"
+      },
+      {
+        "fact_id": "F06",
+        "claim": "According to the bipartisan House select committee that investigated the incident, the attack was the culmination of a plan by Trump to overturn the election.",
+        "verification_source": "Wikipedia (January 6 United States Capitol attack)"
+      },
+      {
+        "fact_id": "F07",
+        "claim": "Within 36 hours, five people died: one was shot by the Capitol Police, another died of a drug overdose, and three died of natural causes, including a police officer who died of a stroke a day after being assaulted by rioters and collapsing at the Capitol.",
+        "verification_source": "Wikipedia (January 6 United States Capitol attack)"
+      },
+      {
+        "fact_id": "F08",
+        "claim": "Many people were injured, including 174 police officers.",
+        "verification_source": "Wikipedia (January 6 United States Capitol attack)"
+      }
+    ]
+  },
+  "US26": {
+    "event_id": "US26",
+    "event_name": "Efforts to repeal the Affordable Care Act",
+    "source": "Wikipedia API",
+    "wiki_url": "https://en.wikipedia.org/wiki/Efforts_to_repeal_the_Affordable_Care_Act",
+    "total_claims": 8,
+    "atomic_claims": [
+      {
+        "fact_id": "F01",
+        "claim": "There have been dozens of efforts to repeal the Affordable Care Act (commonly called the ACA or Obamacare), which had been enacted by the 111th United States Congress on March 23, 2010.",
+        "verification_source": "Wikipedia (Efforts to repeal the Affordable Care Act)"
+      },
+      {
+        "fact_id": "F02",
+        "claim": "All efforts to repeal the Affordable Care Act have been led by the Republican Party, whereas the Democratic Party has in unison voted against repeal.",
+        "verification_source": "Wikipedia (Efforts to repeal the Affordable Care Act)"
+      },
+      {
+        "fact_id": "F03",
+        "claim": "A January 9, 2017, Congressional Research Service report entitled \"Legislative Actions to Repeal, Defund, or Delay the Affordable Care Act\" noted that Congress has been deeply divided over the ACA since it was passed in 2010.",
+        "verification_source": "Wikipedia (Efforts to repeal the Affordable Care Act)"
+      },
+      {
+        "fact_id": "F04",
+        "claim": "Lawmakers opposed to specific provisions in the ACA or the entire law have repeatedly debated its implementation and considered bills to repeal, defund, delay, or otherwise amend the law.",
+        "verification_source": "Wikipedia (Efforts to repeal the Affordable Care Act)"
+      },
+      {
+        "fact_id": "F05",
+        "claim": "In October 2013, there was a partial shutdown of government operations that lasted over two weeks because of a disagreement between the Democratic-controlled Senate and the Republican-led House over the inclusion of ACA language in the FY2014 temporary spending bill.",
+        "verification_source": "Wikipedia (Efforts to repeal the Affordable Care Act)"
+      },
+      {
+        "fact_id": "F06",
+        "claim": "In 2011, after Republicans gained control of the House of Representatives, one of the first votes held was on a bill titled \"Repealing the Job-Killing Health Care Law Act\" (H.R. 2), which the House passed 245–189.",
+        "verification_source": "Wikipedia (Efforts to repeal the Affordable Care Act)"
+      },
+      {
+        "fact_id": "F07",
+        "claim": "All Republicans and 3 Democrats voted for repeal.",
+        "verification_source": "Wikipedia (Efforts to repeal the Affordable Care Act)"
+      },
+      {
+        "fact_id": "F08",
+        "claim": "House Democrats proposed an amendment that repeal not take effect until a majority of the Senators and Representatives had opted out of the Federal Employees Health Benefits Program; Republicans voted down the measure.",
+        "verification_source": "Wikipedia (Efforts to repeal the Affordable Care Act)"
+      }
+    ]
+  },
+  "US27": {
+    "event_id": "US27",
+    "event_name": "East Asian foreign policy of the Obama administration",
+    "source": "Wikipedia API",
+    "wiki_url": "https://en.wikipedia.org/wiki/East_Asian_foreign_policy_of_the_Obama_administration",
+    "total_claims": 8,
+    "atomic_claims": [
+      {
+        "fact_id": "F01",
+        "claim": "U.S. president Barack Obama's East Asia Strategy (2009–2017), also known as the Pivot to Asia, represented a significant shift in the foreign policy of the United States since the 2010s.",
+        "verification_source": "Wikipedia (East Asian foreign policy of the Obama administration)"
+      },
+      {
+        "fact_id": "F02",
+        "claim": "It shifted the country's focus away from the Middle Eastern and European sphere and allowed it to invest heavily and build relationships in East Asian and Southeast Asian countries, especially countries which are in close proximity to the People's Republic of China (PRC) either economically, geographically or politically to counter its rise as a rival potential superpower.",
+        "verification_source": "Wikipedia (East Asian foreign policy of the Obama administration)"
+      },
+      {
+        "fact_id": "F03",
+        "claim": "Additional focus was placed on the region with the Obama administration's 2012 \"Pivot to East Asia\" regional strategy, whose key areas of actions are: \"strengthening bilateral security alliances; deepening our working relationships with emerging powers, including with China; engaging with regional multilateral institutions; expanding trade and investment; forging a broad-based military presence; and advancing democracy and human rights.\" A report by the Brookings Institution states that reactions to the strategy were mixed, as \"different Asian states responded to American rebalancing in different ways\".",
+        "verification_source": "Wikipedia (East Asian foreign policy of the Obama administration)"
+      },
+      {
+        "fact_id": "F04",
+        "claim": "Since 2017, the United States has readjusted its policy toward China through the Free and Open Indo-Pacific strategy, originated by the government of Shinzo Abe.",
+        "verification_source": "Wikipedia (East Asian foreign policy of the Obama administration)"
+      },
+      {
+        "fact_id": "F05",
+        "claim": "This replaced the US concept of the \"Pivot to Asia\" or \"Asia-Pacific\" with the \"Indo-Pacific strategy\".",
+        "verification_source": "Wikipedia (East Asian foreign policy of the Obama administration)"
+      },
+      {
+        "fact_id": "F06",
+        "claim": "Previously, under the administrations of Bill Clinton and George W. Bush, naval and air weapons systems were deployed to Guam and Japan, and cooperation began with Singapore by constructing an aircraft carrier facility at Changi Naval Base. \"The Bush administration assigned an additional aircraft carrier to the Pacific theater and the Pentagon announced in 2005 that it would deploy 60 percent of U.S. submarines to Asia.\" Spending for United States Pacific Command (PACOM) remained high during the anti-insurgency campaigns in Iraq and Afghanistan.",
+        "verification_source": "Wikipedia (East Asian foreign policy of the Obama administration)"
+      },
+      {
+        "fact_id": "F07",
+        "claim": "Though other areas of the world remained important to American foreign policy, Obama pursued a \"pivot\" to East Asia, focusing the U.S.'s diplomacy and trade in the region.",
+        "verification_source": "Wikipedia (East Asian foreign policy of the Obama administration)"
+      },
+      {
+        "fact_id": "F08",
+        "claim": "China's continued emergence as a major power was a major issue of Obama's presidency; while the two countries worked together on issues such as climate change, the China-United States relationship also experienced tensions regarding territorial claims in the South China Sea and the East China Sea.",
+        "verification_source": "Wikipedia (East Asian foreign policy of the Obama administration)"
+      }
+    ]
+  },
+  "US28": {
+    "event_id": "US28",
+    "event_name": "Kamala Harris",
+    "source": "Wikipedia API",
+    "wiki_url": "https://en.wikipedia.org/wiki/Kamala_Harris",
+    "total_claims": 8,
+    "atomic_claims": [
+      {
+        "fact_id": "F01",
+        "claim": "Kamala Devi Harris ( KAH-mə-lə DAY-vee; born October 20, 1964) is an American politician and attorney who served as the 49th vice president of the United States from 2021 to 2025 under President Joe Biden.",
+        "verification_source": "Wikipedia (Kamala Harris)"
+      },
+      {
+        "fact_id": "F02",
+        "claim": "Of Indian and Jamaican parentage, she is the first female, first African American, and first Asian American vice president, and the highest-ranking female and Asian public official in U.S. history.",
+        "verification_source": "Wikipedia (Kamala Harris)"
+      },
+      {
+        "fact_id": "F03",
+        "claim": "Harris represented California in the United States Senate from 2017 to 2021 and was the attorney general of California from 2011 to 2017.",
+        "verification_source": "Wikipedia (Kamala Harris)"
+      },
+      {
+        "fact_id": "F04",
+        "claim": "A member of the Democratic Party, she was the party's nominee in the 2024 presidential election.",
+        "verification_source": "Wikipedia (Kamala Harris)"
+      },
+      {
+        "fact_id": "F05",
+        "claim": "Born in Oakland, California, Harris graduated from Howard University and the University of California, Hastings College of the Law.",
+        "verification_source": "Wikipedia (Kamala Harris)"
+      },
+      {
+        "fact_id": "F06",
+        "claim": "She began her law career in the office of the district attorney of Alameda County.",
+        "verification_source": "Wikipedia (Kamala Harris)"
+      },
+      {
+        "fact_id": "F07",
+        "claim": "Harris was recruited to the San Francisco District Attorney's Office and later to the office of the city attorney of San Francisco.",
+        "verification_source": "Wikipedia (Kamala Harris)"
+      },
+      {
+        "fact_id": "F08",
+        "claim": "She was elected district attorney of San Francisco in 2003 and attorney general of California in 2010, and reelected as attorney general in 2014.",
+        "verification_source": "Wikipedia (Kamala Harris)"
+      }
+    ]
+  },
+  "US29": {
+    "event_id": "US29",
+    "event_name": "Dobbs v. Jackson Women's Health Organization",
+    "source": "Wikipedia API",
+    "wiki_url": "https://en.wikipedia.org/wiki/Dobbs_v._Jackson_Women%27s_Health_Organization",
+    "total_claims": 8,
+    "atomic_claims": [
+      {
+        "fact_id": "F01",
+        "claim": "Dobbs v. Jackson Women's Health Organization, 597 U.S. 215 (2022), is a landmark decision of the United States Supreme Court in which the court held that the United States Constitution does not confer a right to abortion.",
+        "verification_source": "Wikipedia (Dobbs v. Jackson Women's Health Organization)"
+      },
+      {
+        "fact_id": "F02",
+        "claim": "The court's decision overruled both Roe v. Wade (1973) and Planned Parenthood v. Casey (1992), recognizing the authority of state governments to regulate any aspect of abortion that federal law does not preempt.",
+        "verification_source": "Wikipedia (Dobbs v. Jackson Women's Health Organization)"
+      },
+      {
+        "fact_id": "F03",
+        "claim": "The case concerned the constitutionality of a 2018 Mississippi state law that banned most abortion operations after the first 15 weeks of pregnancy.",
+        "verification_source": "Wikipedia (Dobbs v. Jackson Women's Health Organization)"
+      },
+      {
+        "fact_id": "F04",
+        "claim": "Jackson Women's Health Organization—Mississippi's only abortion clinic at the time—had sued Thomas E. Dobbs, state health officer with the Mississippi State Department of Health, in March 2018.",
+        "verification_source": "Wikipedia (Dobbs v. Jackson Women's Health Organization)"
+      },
+      {
+        "fact_id": "F05",
+        "claim": "Lower courts had enjoined enforcement of the law.",
+        "verification_source": "Wikipedia (Dobbs v. Jackson Women's Health Organization)"
+      },
+      {
+        "fact_id": "F06",
+        "claim": "The injunctions were based on the ruling in Planned Parenthood v. Casey (1992), which had prevented states from banning abortion before fetal viability, generally within the first 24 weeks, on the basis that a woman's choice for abortion during that time is protected by the Due Process Clause of the Fourteenth Amendment to the U.S. Constitution.",
+        "verification_source": "Wikipedia (Dobbs v. Jackson Women's Health Organization)"
+      },
+      {
+        "fact_id": "F07",
+        "claim": "Oral arguments before the Supreme Court were held in December 2021.",
+        "verification_source": "Wikipedia (Dobbs v. Jackson Women's Health Organization)"
+      },
+      {
+        "fact_id": "F08",
+        "claim": "In May 2022, Politico published a leaked draft majority opinion by Justice Samuel Alito; the leaked draft largely matched the final decision.",
+        "verification_source": "Wikipedia (Dobbs v. Jackson Women's Health Organization)"
+      }
+    ]
+  },
+  "US30": {
+    "event_id": "US30",
+    "event_name": "ChatGPT",
+    "source": "Wikipedia API",
+    "wiki_url": "https://en.wikipedia.org/wiki/ChatGPT",
+    "total_claims": 8,
+    "atomic_claims": [
+      {
+        "fact_id": "F01",
+        "claim": "ChatGPT is a generative artificial intelligence chatbot developed by OpenAI.",
+        "verification_source": "Wikipedia (ChatGPT)"
+      },
+      {
+        "fact_id": "F02",
+        "claim": "Originally released on November 30, 2022, the product uses large language models—specifically generative pre-trained transformers (GPTs)—to generate text, speech, and images in response to user prompts.",
+        "verification_source": "Wikipedia (ChatGPT)"
+      },
+      {
+        "fact_id": "F03",
+        "claim": "ChatGPT accelerated the AI boom, an ongoing period marked by rapid investment and public attention toward the field of artificial intelligence (AI).",
+        "verification_source": "Wikipedia (ChatGPT)"
+      },
+      {
+        "fact_id": "F04",
+        "claim": "OpenAI operates the service on a freemium model.",
+        "verification_source": "Wikipedia (ChatGPT)"
+      },
+      {
+        "fact_id": "F05",
+        "claim": "Users can interact with ChatGPT through text, audio, and image prompts.",
+        "verification_source": "Wikipedia (ChatGPT)"
+      },
+      {
+        "fact_id": "F06",
+        "claim": "ChatGPT was quickly adopted, reaching 100 million monthly active users two months after its release and 900 million weekly active users in February 2026.",
+        "verification_source": "Wikipedia (ChatGPT)"
+      },
+      {
+        "fact_id": "F07",
+        "claim": "Proponents say that it has the potential to transform numerous professional fields, and it has instigated public debate about the nature of creativity and the future of knowledge work.",
+        "verification_source": "Wikipedia (ChatGPT)"
+      },
+      {
+        "fact_id": "F08",
+        "claim": "The chatbot has also been criticized for its limitations and potential for unethical use.",
+        "verification_source": "Wikipedia (ChatGPT)"
+      }
+    ]
+  }
+}

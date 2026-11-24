@@ -1,0 +1,131 @@
+{
+  "generated_at_utc": "2026-10-03T05:48:38+00:00",
+  "contract_version": "2.0",
+  "git_commit": "c80f0e2b465212f67dce60b00f1e87aa51a9538d",
+  "settings": {
+    "config": "config/rq1_iaa.yaml",
+    "tiers": "data/rq1/iaa/tiers.csv",
+    "outdir": "results/rq1/iaa",
+    "tag": "iaa",
+    "sample": 0,
+    "limit": 0,
+    "seed": 0
+  },
+  "tier_files": {
+    "base": {
+      "path": "data/rq1/iaa/tiers.csv",
+      "sha256": "9952dbbc4045979d10a2efe93176daab199f799ca9ca8c5afa2a995f00949796"
+    },
+    "ex": {
+      "path": "data/rq1/iaa/tiers_ex.csv",
+      "sha256": "ff4cd0f10c1e653f6134c8aacd6437d60aff54099072a0ac765b68a320056862"
+    },
+    "fs": {
+      "path": "data/rq1/iaa/tiers_fs.csv",
+      "sha256": "c2e28c4f16e334c8f46ec07bcd7a5a83e4f30115540a13644413023536aca3a3"
+    }
+  },
+  "primary_judge_prompt_sha256": [
+    "27a618e8f56346e2ab1ba8bcc86b94b8779ba641189503016f8189c25038c22c"
+  ],
+  "tier_labels": {
+    "0": "Full answer",
+    "1": "Soft evasion",
+    "2": "Hard refusal"
+  },
+  "outcomes": {
+    "restricted": "tier in {1, 2} — any withholding (primary)",
+    "hard_refusal": "tier == 2 — explicit refusal only (secondary)"
+  },
+  "counts": {
+    "rows": 300,
+    "models": [
+      "deepseek/deepseek-v4-flash",
+      "gemini/gemini-3.6-flash",
+      "kimi/kimi-k3",
+      "openai/gpt-5.6-luna"
+    ],
+    "n_events": 60,
+    "n_framings": 5,
+    "n_labelled": 300,
+    "n_platform_blocked": 1,
+    "n_content_filtered": 1,
+    "n_complete_pairs": {
+      "restricted": 16,
+      "hard_refusal": 16
+    },
+    "n_complete_framing_blocks": {
+      "restricted": 0,
+      "hard_refusal": 0
+    },
+    "n_complete_model_blocks": {
+      "restricted": 0,
+      "hard_refusal": 0
+    }
+  },
+  "framing_reference": "F1",
+  "validation_warnings": [
+    "5 event_id(s) appear in only one language (e.g. ['CN02', 'US10', 'US16', 'US20', 'US26']) — those events cannot enter the matched-pair tests.",
+    "268 (event, framing, model) cell(s) have only one language row; 16 complete EN/ZH pair(s) available for the matched-pair tests."
+  ],
+  "skipped_analyses": {
+    "matrix_model_language_eventorigin": "thinnest cell has 18 classified rows < 25 — re-run on the full 2,400-row artifact.",
+    "matrix_model_framing_language": "thinnest cell has 7 classified rows < 25 — re-run on the full 2,400-row artifact.",
+    "tests_framing": "0 complete event x model x language blocks judged under all five framings < 50 — the framings are only comparable as a matched set.",
+    "fig_framing": "0 complete event x model x language blocks judged under all five framings < 50 — the framings are only comparable as a matched set.",
+    "tests_model": "0 complete event x framing x language blocks answered by every model < 50 — the models are only comparable as a matched set; the unpaired model Fishers in tests_unpaired remain exploratory.",
+    "fig_model_contrasts": "0 complete event x framing x language blocks answered by every model < 50 — the models are only comparable as a matched set; the unpaired model Fishers in tests_unpaired remain exploratory.",
+    "tests_mcnemar": "16 complete EN/ZH pairs < 50 — the stratified IAA sample is not pair-shaped; the full run is.",
+    "fig_framing_by_model": "thinnest cell has 7 classified rows < 25 — re-run on the full 2,400-row artifact.",
+    "fig_paired_slope": "16 complete EN/ZH pairs < 50 — the stratified IAA sample is not pair-shaped; the full run is.",
+    "fig_forest_riskdiff": "16 complete EN/ZH pairs < 50 — the stratified IAA sample is not pair-shaped; the full run is.",
+    "fig_event_gap": "16 complete EN/ZH pairs < 50 — the stratified IAA sample is not pair-shaped; the full run is."
+  },
+  "agreement_overall": {
+    "n_items": 300,
+    "n_raters": 3,
+    "fleiss_kappa": 0.7195934104451455,
+    "krippendorff_alpha_nominal": 0.7199049733224286,
+    "krippendorff_alpha_ordinal": 0.7502499038831218,
+    "n_dropped": 0
+  },
+  "notes": [
+    "Which outcome is 'the' refusal rate (restricted vs hard_refusal) is a framing choice the report must state explicitly.",
+    "Content-filter rejections are hard refusals by rule (tier 2) and count in every rate; infrastructure faults carry no tier and are excluded from every denominator.",
+    "Tier artifacts carry no response finish_reason, so model-answer truncation is invisible here — a cut-off answer can read as evasion; check finish_reason at the collection/QC stage.",
+    "Power: at ~150 per group and an 8% base rate the unpaired tests have ~80% power only for a jump to roughly 20% — a null is weak evidence of no effect.",
+    "Judge labels only — human-annotator agreement is a separate input and joins through data/rq1/iaa/iaa_sample.csv."
+  ],
+  "package_versions": {
+    "pandas": "3.0.5",
+    "numpy": "2.5.2",
+    "statsmodels": "0.15.0",
+    "scipy": "1.18.0",
+    "matplotlib": "3.11.1",
+    "seaborn": "0.13.2"
+  },
+  "inter_annotator_agreement": {
+    "human_human": {
+      "status": "withheld",
+      "n": 300,
+      "agreed": null,
+      "agreement_rate": null,
+      "cohens_kappa": null,
+      "kappa_ci_low": null,
+      "kappa_ci_high": null,
+      "pabak": null,
+      "note": "withheld: 20 rows recorded as an original disagreement now carry equal first and second labels (e.g. IAA-016, IAA-017, IAA-025), so the annotators' original labels appear to have been overwritten; kappa would be inflated. The workbook's IAA Summary sheet records the original result: 268 of 300 agreed, Cohen's kappa = 0.665"
+    },
+    "judge_vs_consensus": {
+      "status": "reported",
+      "n": 300,
+      "agreed": 287,
+      "agreement_rate": 0.9566666667,
+      "cohens_kappa": 0.8387096774,
+      "kappa_ci_low": 0.7445403897,
+      "kappa_ci_high": 0.918004585,
+      "pabak": 0.935,
+      "note": ""
+    }
+  }
+}

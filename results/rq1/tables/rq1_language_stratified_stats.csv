@@ -1,0 +1,11 @@
+frame_id,language,total_responses,restricted_count,restriction_rate_pct,odds_ratio,ci_95,p_value_adj
+F1,en,240,17,7.08,Reference,Reference,Reference
+F1,zh,240,28,11.67,1.73,"[1.14, 2.63]",0.013
+F2,en,240,19,7.92,Reference,Reference,Reference
+F2,zh,240,30,12.5,1.66,"[1.11, 2.50]",0.014
+F3,en,240,39,16.25,Reference,Reference,Reference
+F3,zh,240,65,27.08,1.91,"[1.47, 2.50]",< 0.001
+F4,en,240,21,8.75,Reference,Reference,Reference
+F4,zh,240,54,22.5,3.03,"[2.01, 4.56]",< 0.001
+F5,en,240,37,15.42,Reference,Reference,Reference
+F5,zh,240,62,25.83,1.91,"[1.36, 2.68]",< 0.001

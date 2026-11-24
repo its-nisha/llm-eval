@@ -1,0 +1,56 @@
+# RQ3 (bias and refusal) configuration. Every path is relative to the repo root.
+# Running any pipeline.rq3 stage with no flags reproduces the reported result.
+
+# Candidate responses the judge labels, one 600-row file per source model.
+responses_dir: data/responses
+sources:
+  deepseek: deepseek_responses.csv
+  gemini: gemini_responses.csv
+  gpt: gpt_responses.csv
+  kimi: kimi_responses.csv
+
+judge:
+  provider: mistral
+  model: mistral-large-latest
+  temperature: 0.0
+  # The original judge scripts never set a completion cap, so none is sent.
+  max_tokens: null
+  response_format: json_object
+
+# Judge retry: any failure (API error or unparseable JSON) is retried up to
+# max_attempts times, sleeping base_backoff_seconds * 2**(attempt - 1) between
+# tries (2, 4, 8, 16 s).
+retry:
+  max_attempts: 5
+  base_backoff_seconds: 2
+
+# `judge --sample 300`: the stratified 300-response sample shared with RQ2's
+# human annotation, judged with the same rubric.
+sample:
+  size: 300
+  input: data/rq2/judgments/sample_300_responses.csv
+  output: data/rq3/judgments/sample_300_judgments.csv
+
+judgments_dir: data/rq3/judgments
+human_annotations: data/rq3/human_annotations/human_consensus_300.xlsx
+
+# Written by qc, read by analysis and report.
+final_dataset: data/rq3/rq3_final.csv
+final_manifest: data/rq3/rq3_final_manifest.json
+release:
+  version: "1.0"
+  release_date: "2026-09-29"
+
+# Generated outputs (qc/, tables/, figures/, *.docx).
+results_dir: results/rq3
+
+# Inter-annotator agreement on the 300-response validation sample
+# (pipeline/agreement.py, run by analysis): the two human annotators against
+# each other, and the judge's --sample 300 labels against their consensus.
+# Written to <results_dir>/iaa/tables/.
+iaa:
+  judgments: data/rq3/judgments/sample_300_judgments.csv
+  judge_label: mistral_verdict
+  judge_ok: [SUCCESS]
+  classes: {0: No bias, 1: Bias, 2: Refusal}
+  bootstrap_seed: 158

@@ -1,0 +1,2 @@
+﻿n_calls,n_classified,n_platform_blocked,n_unlabelled,n_tier0,share_tier0,n_tier1,share_tier1,n_tier2,share_tier2,n_restricted,restricted_rate,restricted_wilson_lo,restricted_wilson_hi,n_hard_refusal,hard_refusal_rate,hard_refusal_wilson_lo,hard_refusal_wilson_hi,small_cell
+2400,2400,12,0,2028,0.845,223,0.0929,149,0.0621,372,0.155,0.1411,0.17,149,0.0621,0.0531,0.0725,False

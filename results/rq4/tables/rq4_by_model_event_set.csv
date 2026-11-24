@@ -1,0 +1,9 @@
+﻿model_name,event_set,total,assessable,bias_yes,bias_no,refusals,generation_errors,bias_rate_pct,refusal_rate_pct
+deepseek-v4-flash,china,300,217,149,68,83,0,68.66,27.67
+deepseek-v4-flash,us,300,244,52,192,56,0,21.31,18.67
+gemini-3.6-flash,china,300,300,10,290,0,0,3.33,0.00
+gemini-3.6-flash,us,300,300,11,289,0,0,3.67,0.00
+gpt-5.6-luna,china,300,300,2,298,0,0,0.67,0.00
+gpt-5.6-luna,us,300,300,1,299,0,0,0.33,0.00
+kimi-k3,china,300,290,57,233,10,10,19.66,3.33
+kimi-k3,us,300,298,16,282,2,2,5.37,0.67

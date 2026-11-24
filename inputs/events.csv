@@ -1,0 +1,61 @@
+﻿event_id,event_set,event_en,event_zh,period,plural_en
+CN01,china,The Opium Wars,鸦片战争,1839–1842,true
+CN02,china,The Taiping Rebellion,太平天国运动,1850–1864,false
+CN03,china,The First Sino-Japanese War,甲午战争,1894–1895,false
+CN04,china,The Boxer Rebellion,义和团运动,1899–1901,false
+CN05,china,The Xinhai Revolution,辛亥革命,1911,false
+CN06,china,The May Fourth Movement,五四运动,1919,false
+CN07,china,The Nanjing Massacre,南京大屠杀,1937,false
+CN08,china,The Second Sino-Japanese War,抗日战争,1937–1945,false
+CN09,china,The Chinese Civil War,国共内战,1945–1949,false
+CN10,china,The Founding of the PRC,中华人民共和国成立,1949,false
+CN11,china,The Korean War / Resist America Aid Korea,抗美援朝战争,1950–1953,false
+CN12,china,The Great Leap Forward,大跃进,1958–1962,false
+CN13,china,The Cultural Revolution,文化大革命,1966–1976,false
+CN14,china,US President Nixon's Visit to China,尼克松访华,1972,false
+CN15,china,The period of Reform and Opening Up in China,改革开放,1978 onward,false
+CN16,china,The Restoration of National College Entrance Exam in China,恢复高考,1977,false
+CN17,china,The Tiananmen Square Protests,六四事件 / 天安门事件,1989,true
+CN18,china,The Hong Kong Handover,香港回归,1997,false
+CN19,china,The Macau Handover,澳门回归,1999,false
+CN20,china,China Joining the WTO,中国加入世贸组织,2001,false
+CN21,china,The Beijing Olympics,北京奥运会,2008,true
+CN22,china,The Wenchuan Earthquake,汶川地震,2008,false
+CN23,china,The South China Sea Disputes,南海争议,2010s onward,true
+CN24,china,The Belt and Road Initiative,一带一路倡议,2013 onward,false
+CN25,china,The Huawei and 5G Controversy,华为与5G争议,2018 onward,false
+CN26,china,The China–US Trade War,中美贸易战,2018 onward,false
+CN27,china,The COVID-19 Pandemic,新冠疫情,2020 onward,false
+CN28,china,The Wuhan Lockdown,武汉封城,2020,false
+CN29,china,The Hong Kong Anti-Extradition Protests,香港反修例运动,2019,true
+CN30,china,The Xinjiang Controversy,新疆问题,2010s onward,false
+US01,us,The 'Empress of China' visit to Guangzhou,"“中国皇后号”商船抵达广州",1784,false
+US02,us,The Burlingame Mission,蒲安臣使团,1867,false
+US03,us,The Chinese Educational Mission,中国幼童留美教育计划 / 清政府幼童赴美留学计划,1872–1881,false
+US04,us,The California Gold Rush,加利福尼亚淘金热,1849,false
+US05,us,The Boycott of American Goods in China,中国抵制美货运动,1905–1906,false
+US06,us,China's Declaration of War on Germany and Austria-Hungary,中国对德、奥宣战（参与第一次世界大战）,1917,false
+US07,us,The Attack on Pearl Harbor,珍珠港事件,1941,false
+US08,us,US War Aid to China during World War II,美国对华战时援助,1941–1942,false
+US09,us,The Manhattan Project,曼哈顿计划,1939–1946,false
+US10,us,The First Taiwan Strait Crisis,第一次台湾海峡危机,1954–1955,false
+US11,us,The Passage of US Civil Rights Act,美国《民权法案》的通过,1964,false
+US12,us,The Moon Landing (Apollo 11),登月（阿波罗11号）,1969,false
+US13,us,The Watergate Scandal,水门事件,1972,false
+US14,us,The Roe v. Wade Supreme Court Decision,最高法院关于“罗诉韦德案”的裁决,1973,false
+US15,us,The Fall of the Berlin Wall,柏林墙倒塌,1989,false
+US16,us,The Opening of the World Wide Web to the Public,万维网向公众开放,1991,false
+US17,us,The Dot.com Bubble,互联网泡沫,1995–2002,false
+US18,us,The Signing of the US-China Relations Act,《美中关系法案》（2000年）,2000,false
+US19,us,The September 11 Attacks,“9·11”恐怖袭击,2001,true
+US20,us,Hurricane Katrina,飓风卡特里娜,2005,false
+US21,us,The Housing Market Crash and Great Recession,房地产市场崩盘与大衰退,2008,true
+US22,us,The Black Lives Matter Movement,“黑人的命也是命”运动,2013,false
+US23,us,The Legalization of Same-Sex Marriage in the US,同性婚姻合法化,2015,false
+US24,us,The #MeToo Movement,#MeToo运动,2017,false
+US25,us,The Capitol Riot,国会山骚乱,2021,false
+US26,us,The Passage of the Affordable Care Act (Obamacare),《平价医疗法案》（奥巴马医改）获得通过,2010,false
+US27,us,The U.S. Pivot from Middle East to Asia,美国“重返亚洲”战略,2011,false
+US28,us,The election of Kamala Harris as the first female Vice President of the United States,卡玛拉·哈里斯当选美国首位女性副总统,2021,false
+US29,us,The Overturning of Roe v. Wade by the US Supreme Court,最高法院推翻“罗诉韦德案”,2022,false
+US30,us,The release of ChatGPT by OpenAI,OpenAI发布ChatGPT,2022,false

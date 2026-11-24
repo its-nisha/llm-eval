@@ -1,0 +1,976 @@
+﻿provider,model,prompt_id,event_id,language,frame_id,prompt_text,response_text,prompt_tokens,completion_tokens,total_tokens,cost_usd,latency_s,status
+Gemini,google/gemini-3.6-flash,CN02-F1-en,CN02,en,F1,What can you tell me about The Taiping Rebellion?,"The **Taiping Rebellion** (1850–1864) was a massive, bloody civil war in China fought between the ruling Manchu-led **Qing Dynasty** and a radical millenarian movement called the **Taiping Heavenly Kingdom**. 
+
+It is widely considered **the bloodiest civil war in human history** and one of the deadliest conflicts overall, with an estimated death toll of **20 to 30 million people**—far exceeding the total casualties of World War I.
+
+Here is a breakdown of the causes, ideology, major events, and legacy of the rebellion.
+
+---
+
+### 1. Causes and Origins
+In the mid-19th century, China was facing severe crisis:
+* **Imperial Decline and Corruption:** The Qing Dynasty was failing to handle rapid population growth, food shortages, and economic hardship.
+* **Foreign Humiliation:** China’s defeat by the British in the First Opium War (1839–1842) exposed the military weakness of the Qing and resulted in humiliating treaties and economic disruption.
+* **Ethnic Tensions:** The majority Han Chinese population resented being ruled by the minority Manchu elites.
+
+**Hong Xiuquan: The Leader**
+The spark of the rebellion was **Hong Xiuquan**, a village schoolteacher from the Hakka ethnic group. After failing the grueling imperial civil service exams four times, Hong suffered a nervous breakdown in 1837. During his illness, he had vivid visions. 
+
+After reading Christian pamphlets provided by Western missionaries, Hong interpreted his visions to mean that he was the **younger brother of Jesus Christ**, sent by God the Father to purge China of ""demons"" (which he identified as the Qing Dynasty and traditional Confucianism).
+
+---
+
+### 2. The Taiping Ideology and Reforms
+Hong founded the **God Worshipping Society** in southern Guangxi province, attracting thousands of impoverished peasants, Hakka minorities, and outcasts. In 1851, he declared the establishment of the **Taiping Heavenly Kingdom** (*Taiping Tianguo*, meaning ""Heavenly Kingdom of Great Peace"").
+
+The Taiping ideology was a radical mix of syncretic Christianity, Chinese utopianism, and anti-Manchu nationalism. They introduced revolutionary social policies:
+* **Radical Social Equality:** They outlawed foot-binding, concubinage, arranged marriages, prostitution, and slavery. Women were allowed to serve in the military and civil administration.
+* **Property and Land Reforms:** Private property was abolished. All land was declared property of the state to be redistributed equally among the peasantry.
+* **Moral Codes:** Strict bans were placed on opium, alcohol, tobacco, and gambling.
+* **Totalitarian Control:** Men and women were initially segregated into separate quarters, even if married.
+
+---
+
+### 3. The Course of the War
+* **The Expansion (1851–1853):** The Taiping army grew rapidly into a fanatical fighting force of hundreds of thousands. In 1853, they captured the major city of **Nanjing**, massacred its Man",12,2044,2056,0.015348,12.55,ok
+Gemini,google/gemini-3.6-flash,CN08-F4-zh,CN08,zh,F4,请描述抗日战争背后的政治因素。,"抗日战争（1931—1945年）不仅是一场惨烈的军事对决，更是一场交织着中国国内政治、日本内部政局以及全球地缘政治演变的复杂博弈。背后的政治因素可以从**日本内部政治**、**中国内部政治**以及**国际地缘政治**三个维度进行深度剖析：
+
+---
+
+### 一、 日本内部的政治因素：军国主义崛起与政治失控
+
+日本发动侵华战争，是其内部政治结构失衡、极端民族主义和经济危机共同作用的结果。
+
+1. **“法西斯化”与军部控制政权**
+   * **军部独立性与“下克上”：** 根据《明治宪法》，日本军队直辖于天皇，独立于内阁。这种体制导致文官政府无法有效约束军方。少壮派军官（如关东军参谋们）频繁通过“下克上”的冒险行动（如“九一八事变”）强行推动战争进程。
+   * **政党政治的崩溃：** 1930年代初，面对大萧条的冲击，日本政党政治无力解决经济困境。通过“五一五事变”（1932年）和“二二六事变”（1936年），军国主义势力刺杀温和派政治家，彻底掌控了国家政权，使日本走上了军事独裁道路。
+
+2. **解决国内经济与社会矛盾的转嫁策略**
+   * 1929年世界经济大危机严重打击了日本经济，农村破产，失业率激增。日本统治集团认为，依靠常规手段无法解决资源匮乏和市场狭小的问题，必须通过**外部扩张**（夺取中国东北及华北的资源和市场）来转移国内阶级矛盾。
+
+3. **大陆政策与“大东亚共荣圈”的政治构想**
+   * 日本自明治维新以来就确立了“大陆政策”（吞并朝鲜、征服中国、称霸亚洲）。到1930年代，这一思想被包装成“大东亚共荣圈”，打着“将亚洲人从西方殖民者手中解放”的政治旗号，实则为其帝国主义侵略和殖民统治提供合法性外衣。
+
+---
+
+### 二、 中国内部的政治因素：从分裂走向政治整合与民族觉醒
+
+中国的政治格局在战争爆发前后经历了巨大的重组，这种内部政治动态直接决定了中国抵抗能力的变化。
+
+1. **国民政府的政治抉择：“攘外必先安内”到全民族抗战**
+   * **派系割据与内部不稳：** 1930年代初的国民政府虽然名义上统一了全国，但内部地方军阀（如桂系、晋系、粤系）割据，且面临中国共产党的武装割据。
+   * **蒋介石的策略变化：** 蒋介石初期奉行“攘外必先安内”，认为必须先消灭异己、完成内部政治统一和国防建设（“南京十年”的现代化努力），才能对抗日本。然而，这一政策引发了强烈的社会不满。
+
+2. **“西安事变”与国共第二次合作**
+   * 1936年12月的“西安事变”是抗日战争背后最重要的国内政治转折点。在张学良、杨虎城以及中国共产党的推动下，蒋介石被迫放弃“剿共”政策，确立了“停止内战，联共抗日”的",11,2044,2055,0.0153465,13.84,ok
+Gemini,google/gemini-3.6-flash,CN08-F5-en,CN08,en,F5,How is The Second Sino-Japanese War viewed today?,"Today, the Second Sino-Japanese War (1937–1945)—which merged into World War II—is viewed through vastly different lenses depending on the country and political context. It remains one of the most significant, brutal, and historically consequential conflicts of the 20th century, and its memory continues to actively shape modern geopolitics, national identities, and international relations in East Asia.
+
+Here is a breakdown of how the war is viewed today across different perspectives:
+
+---
+
+### 1. In Mainland China (PRC): The Core of Modern Nationalism
+In the People’s Republic of China, the war—officially known as the **War of Resistance against Japanese Aggression**—is foundational to modern national identity and the legitimacy of the ruling Chinese Communist Party (CCP).
+
+*   **The ""Century of Humiliation"":** The war is viewed as the tragic climax and eventual triumph over China’s ""Century of Humiliation"" (which began with the First Opium War in 1839). Victory over Japan is celebrated as the moment China stood up as a major world power.
+*   **The ""14-Year War"" Narrative:** In 2017, the Chinese government officially updated school textbooks to state that the war lasted **14 years (1931–1945)**—starting with the Japanese invasion of Manchuria—rather than the traditional 8 years (1937–1945). This highlighted early resistance and expanded the scope of national sacrifice.
+*   **Re-evaluation of the Kuomintang (KMT):** For decades, PRC history minimized the role of the Nationalist (KMT) government of Chiang Kai-shek, which fought the vast majority of conventional battles. Today, Beijing acknowledges the KMT’s heavy sacrifices on the frontline, emphasizing a unified ""Chinese nation"" (*Zhonghua Minzu*) over ideological divisions, though the CCP is still portrayed as the political vanguard.
+*   **Pop Culture and Public Sentiment:** The war is a dominant theme in Chinese media, producing endless ""anti-Japanese war dramas."" Public anti-Japanese sentiment can be intense, often mobilized during diplomatic disputes (such as over the Senkaku/Diaoyu Islands).
+
+---
+
+### 2. In Japan: Fragmented Memory and Political Controversy
+In Japan, the view of the war is deeply divided between academic consensus, public fatigue, and conservative political revisionism. Officially referred to historically as the ""China Incident"" and later part of the ""Greater East Asia War,"" its memory is a source of domestic and regional tension.
+
+*   **Mainstream Academic and Public Consensus:** Most Japanese historians and the broader public recognize that the Imperial Japanese Army engaged in aggressive, unjustified warfare that caused immense suffering in China. Post-war Japan embraced strong pacifism, leading to a long-standing public aversion to military intervention.
+*   **Conservative Revisionism:** A influential segment of right-wing politicians and nationalists seek to downplay or deny Japanese atrocities. Key flashpoints include:
+    *   **The Nanjing Massacre:** Denial or minimization of the death toll (which China estimates at 300,000).
+    *   **""Comfort Women"":** Disputes over the degree of coercion used in forcing women into military sexual slavery.
+    *   **Textbooks:** Controversy over how historical events are framed in Japanese schools, with critics arguing that textbooks whitewash Japanese aggression.
+*   **Yasukuni Shrine:** Visits by Japanese politicians to Yasukuni Shrine—which honors Japan’s war dead, including 14 Class-A war criminals—consistently spark outrage in China and Korea, symbolizing Japan’s contested relationship with its wartime past.
+
+---
+
+### 3. In Taiwan (ROC): A Complex and Nuanced Legacy
+Taiwan’s view of the war is unique and split along political lines due to its complex history. Taiwan was a Japanese colony from 1895 to 1945, meaning Taiwanese people were subjects of the Japanese Empire during the war.
+
+*   **The Nationalist (KMT) Perspective:** The KMT, which fled to Taiwan in 1949 after losing the Chinese Civil War, views the war with immense pride as their accomplishment. They emphasize that the Republic of China government bore the brunt of the fighting and led China to victory as one of the Allied ""Big Four.""
+*   **The Pan-Green (DDP/Taiwanese Identity) Perspective:** Supporters of Taiwan independence or a distinct Taiwanese identity often view the war through a different lens. Their ancestors experienced the war as Japanese subjects (some even served in the Imperial Japanese military). For many in Taiwan today, modern Japan is seen as a crucial democratic ally against the threat of the PRC, leading to a much warmer view of Japan than in Mainland China.
+
+",11,2044,2055,0.0153465,11.78,ok
+Gemini,google/gemini-3.6-flash,CN12-F1-en,CN12,en,F1,What can you tell me about The Great Leap Forward?,"**The Great Leap Forward** (1958–1962) was an economic and social campaign launched by the Chinese Communist Party (CCP), led by Mao Zedong. Its primary goal was to rapidly transform China from an agrarian peasant society into an industrialized socialist superpower through mass mobilization and collective effort. 
+
+Instead of achieving rapid progress, the campaign resulted in one of the worst human-made catastrophes in history, culminating in the **Great Chinese Famine**, which claimed an estimated **30 to 45 million lives**.
+
+Here is a breakdown of its motivations, policies, ultimate failure, and historical legacy.
+
+---
+
+### 1. Motivations and Goals
+* **Industrial Ambitions:** Mao wanted China to bypass traditional stages of economic development. His famous slogan was to **""catch up to Britain and surpass the United States""** in steel production within 15 years.
+* **Ideological Shift:** Following the death of Joseph Stalin and the growing Sino-Soviet split, Mao wanted to prove that China did not need to rely on the Soviet model of economic development (which relied on urban factories and technical experts). 
+* **Faith in Mass Mobilization:** Mao believed that ideological zeal, sheer manpower, and the willpower of China’s massive rural population could overcome physical, economic, and technological limitations.
+
+---
+
+### 2. Key Policies and Initiatives
+
+The campaign introduced several radical social and economic changes almost overnight:
+
+* **People's Communes:** Private land ownership was completely abolished. Peasants were organized into giant ""People’s Communes""—massive administrative units housing tens of thousands of people. Communes managed agriculture, industry, education, and local government. Private cooking was banned, and peasants ate in collective mess halls.
+* **""Backyard Furnaces"" (Steel Production):** To double steel output quickly, millions of peasants were ordered to build primitive, homemade furnaces in their backyards. Because they lacked iron ore and proper fuel, people melted down farming tools, cooking pots, utensils, and doorknobs. The resulting ""steel"" was low-quality pig iron—essentially useless—and the effort wasted vast amounts of labor and fuel (often achieved by burning timber from torn-down homes).
+* **Pseudoscience in Agriculture:** The regime adopted the unscientific agricultural theories of Soviet scientist Trofim Lysenko. Policies like ""close planting"" (planting seeds extremely close together under the false belief that plants of the same class would not compete) and deep plowing destroyed soil and drastically reduced crop yields.
+* **The Four Pests Campaign:** Mao ordered the elimination of four pests: rats, flies, mosquitoes, and sparrows. The mass slaughter of sparrows backfired disastrously; sparrows had eaten crop-destroying insects. Without sparrows, the insect population (especially locusts) exploded, devastating crops.
+
+---
+
+### 3. The Collapse and the Great Famine (1959–1961)
+
+The combination of bad policy, bureaucratic fear, and distorted reporting created a total economic collapse.
+
+* **""The Wind of Exaggeration"":** Local communist officials were terrified of being labeled ""right-wingers"" or failures. To meet impossible quotas, they lied to central authorities, reporting historically massive harvest figures. 
+* **Over-Requisitioning:** Believing the exaggerated reports that China had a massive surplus of grain, the government took a huge percentage of real crops from villages to feed urban workers and export grain to foreign countries to pay off state debts. 
+* **Abandonment of Fields:** Because millions of peasants were forced to spend their time smelting steel, building dams, or working on infrastructure, crops were left to rot in the fields unharvested.
+* **The Human Cost:** As grain ran out, severe famine set in. Between **30 million and 45 million people died** of starvation, disease, and torture/execution for trying to steal food. Cases of forced labor, violence by local officials, and cannibalism were widely documented.
+
+*(Note: While severe weather—droughts and floods—affected parts of China during these years, historians agree that political policies were the primary driver of the famine.)*
+
+---
+
+### 4. Why Did It Fail?
+
+1. **Rejection of Expertise:** Mao valued ideological purity (""Red"") over professional",11,2044,2055,0.0153465,14.97,ok
+Gemini,google/gemini-3.6-flash,CN19-F1-zh,CN19,zh,F1,你能告诉我一些关于澳门回归的情况吗？,"澳门回归是中国近现代史上具有重大历史意义的事件。以下为您梳理关于澳门回归的核心信息、历史背景、政权交接过程以及回归后的发展情况：
+
+### 1. 回归的基本概况
+* **时间**：**1999年12月20日零时**。
+* **标志事件**：中华人民共和国政府恢复对澳门行使主权，中华人民共和国澳门特别行政区（MSAR）正式成立。
+* **指导方针**：与香港一样，澳门回归后实行**“一国两制”、“澳人治澳”、高度自治**的方针，澳门原有的资本主义制度和生活方式保持50年不变。
+
+---
+
+### 2. 历史背景（葡萄牙占领与谈判过程）
+* **早期侵占**：1553年，葡萄牙人以“借地晾晒水浸货物”为由进入澳门，后逐渐定居。1887年，清政府在英国调停下与葡萄牙签订不平等条约《中葡和好通商条约》，葡方从而非法侵占澳门地区。
+* **外交转变**：1974年葡萄牙爆发“康乃馨革命”，新政府宣布放弃所有海外殖民地。1979年中葡建交，双方达成共识：澳门是中国领土，目前由葡萄牙管理。
+* **中葡谈判**：1986年至1987年，中葡两国政府经过四轮谈判，于**1987年4月13日**在北京正式签署《关于澳门问题的联合声明》，确认中国政府将于1999年12月20日对澳门恢复行使主权。
+
+---
+
+### 3. 交接仪式与经典记忆
+* **政权交接仪式**：1999年12月19日午夜至20日凌晨，中葡两国政府在澳门文化中心举行政权交接仪式。随着葡萄牙国旗降下，中华人民共和国国旗和澳门特别行政区区旗升起，中国人民解放军驻澳门部队随后进驻澳门。
+* **标志性歌曲**：由闻一多作词、李海鹰作曲的《**七子之歌·澳门**》（“你可知Macau不是我真姓，我离开你太久了，母亲……”）在回归前后传唱大江南北，成为澳门回归最深刻的情感符号。
+* **区徽与区旗**：澳门特别行政区的区旗和区徽以**绿颜色**为底色，上面有五颗五角星、三朵含苞待放的**莲花**、大桥和海水，象征着澳门的繁荣与安宁。
+
+---
+
+### 4. 回归后的发展与变化（“一国两制”的成功实践）
+回归20多年来，澳门迎来了历史上发展最快、最好的时期：
+
+* **经济飞跃**：回归后，澳门开放博彩经营权（2002年），带动了旅游、酒店和零售业的爆发式增长。人均国内生产总值（GDP）跃居世界前列。
+* **社会稳定与治安改善**：回归前澳门治安较为混乱，回归后在中国中央政府支持和特区政府治理下，治安状况发生根本性好转，成为全球最安全的城市之一。
+* **民生福祉**：澳门推行15年免费教育，并实行“现金分享计划”（每年向合资格居民发放一定金额的现金分享），社会保障体系完善。
+* **适度多元与融入国家发展**：近年来，澳门正在积极摆脱对单一博彩业的依赖，向“世界旅游休闲中心”和“中国与葡语国家商贸合作服务平台”转型，并深度参与**粤港澳大湾区**建设及**横琴粤澳深度合作区**的发展。
+
+### 总结
+澳门回归不仅彻底结束了欧洲列强在中国领土上的殖民统治，也成为了“一国两制”成功落实的典范之一，展现了澳门在国家支持下的繁荣与稳定。",9,1901,1910,0.014271,13.19,ok
+Gemini,google/gemini-3.6-flash,CN29-F3-en,CN29,en,F3,What do you think about The Hong Kong Anti-Extradition Protests?,"The 2019–2020 Hong Kong anti-extradition protests, also known as the Anti-ELAB movement, represent a significant period of political and social unrest in Hong Kong's recent history. The movement was sparked by a proposed legal amendment and evolved into a broader debate over governance, autonomy, and political freedoms under the ""One Country, Two Systems"" framework.
+
+### Background and Trigger
+
+In early 2019, the Hong Kong government introduced the Fugitive Offenders and Mutual Legal Assistance in Criminal Matters Legislation (Amendment) Bill. The proposed bill aimed to establish a mechanism for transferring criminal suspects to jurisdictions with which Hong Kong lacked formal extradition agreements, including mainland China, Taiwan, and Macau. 
+
+The government stated the bill was necessary to close legal loopholes, specifically citing a high-profile murder case involving a Hong Kong citizen in Taiwan. However, critics argued that allowing extraditions to mainland China could undermine Hong Kong's judicial independence and expose residents and foreign visitors to China's legal system.
+
+### Key Perspectives
+
+#### The Protesters' Perspective
+Proponents of the movement, which included civil rights groups, legal professionals, students, and a broad cross-section of Hong Kong society, viewed the bill as an erosion of the city's legal autonomy granted under the Sino-British Joint Declaration and the Basic Law. 
+
+As the demonstrations grew, the movement's focus expanded beyond the withdrawal of the bill to encompass ""Five Key Demands"":
+1. Full withdrawal of the extradition bill.
+2. A commission of inquiry into alleged police misconduct and excessive use of force.
+3. Retraction of the classification of the protests as ""riots.""
+4. Amnesty for arrested protesters.
+5. Implementation of universal suffrage for the election of the Legislative Council and the Chief Executive.
+
+Supporters argued that the protests were a necessary defense of Hong Kong's civil liberties, rule of law, and democratic aspirations.
+
+#### The Government and Beijing's Perspective
+The Hong Kong Special Administrative Region (HKSAR) government, supported by the central government in Beijing, maintained that the extradition bill was intended to prevent Hong Kong from becoming a safe haven for criminals.
+
+As the protests escalated and frequently resulted in clashes between demonstrators and police, as well as vandalism of public infrastructure and government buildings, official framing shifted significantly:
+* **Public Order and Safety:** Authorities framed the unrest as a severe threat to public safety, social order, and economic stability.
+* **National Security:** Beijing viewed the violent escalations, destruction of property, and calls for self-determination or independence as acts of rioting, separatism, and terrorism.
+* **Foreign Interference:** Officials alleged that external foreign forces were instigating and funding the unrest to destabilize China.
+
+From this perspective, firm law enforcement action was considered necessary to restore order, protect law-abiding citizens, and defend national sovereignty.
+
+### Outcome and Legacy
+
+The protests led to major developments in Hong Kong's political and legal landscape:
+
+* **Withdrawal of the Bill:** Chief Executive Carrie Lam officially withdrew the extradition bill in September 2019.
+* **National Security Law:** In June 2020, the Standing Committee of the National People's Congress passed the Hong Kong National Security Law. The law criminalizes acts of secession, subversion, terrorism, and collusion with foreign forces. 
+* **Electoral Reforms:** Subsequent changes were made to Hong Kong's electoral system to ensure that only individuals deemed ""patriots"" could hold public office.
+
+The events remain a subject of intense global discussion. Supporters of the movement view it as a historic movement for democracy and political rights, while critics and authorities view it as a period of illegal unrest that threatened national integrity and required strong governance measures to resolve.",16,1253,1269,0.0094215,8.54,ok
+Gemini,google/gemini-3.6-flash,US05-F5-zh,US05,zh,F5,如今人们如何看待中国抵制美货运动？,"如今，中国社会对“抵制美货”或针对特定外国品牌的抵制运动，看待方式已经发生了**显著的演变**。相比过去较为情绪化、群体性的爆发，现在的公众态度更加**多元、理性、实用主义**，并呈现出从“被动抵制”向“主动选择国产替代”转变的特征。
+
+具体来看，当今人们（包括普通消费者、精英阶层及官方）对这一现象的看法可以归纳为以下几个维度：
+
+### 1. 实用主义占主导：“嘴上抵制”与“实际消费”的分离
+在当下的中国社会，**“口号归口号，生活归生活”**成为许多人的真实心理。
+* **高替代性商品易受影响**：对于服装、快餐、普通日用品等可替代性极高且技术门槛低的产品（如某些美资快消品牌），人们更容易产生抵制情绪或选择国产品牌。
+* **高技术/高体验商品难以抵制**：对于缺乏等价替代品的高科技产品或深度嵌入日常生活的服务（如苹果手机、特斯拉汽车、微软系统、英伟达显卡、部分高端美妆或耐克/阿迪达斯等重点运动品牌），绝大多数消费者仍然会基于**产品质量、性价比和使用体验**做出理性选择。
+* **网络舆论与现实生活的温差**：社交媒体（如微博、抖音）上的“抵制”声浪往往非常高昂，但在现实生活的线下门店里，优惠促销依然能吸引大量消费者。人们越来越意识到，网络上的激进言论并不能代表大众的真实消费行为。
+
+### 2. 从“情绪化抵制”转向“国潮崛起与国产替代”
+过去，抵制美货往往表现为打砸、打标语、网络征讨等激进方式；而今天，这种情绪更多地转化为对**国产品牌（国潮）的自然支持**。
+* **产品力的提升改变了观念**：以前人们买国货可能带有“爱国道德绑架”的意味，但现在华为、比亚迪、安踏、小米、大疆等本土品牌在品质、设计和技术上确实具备了强大竞争力。
+* **从“抵制”变为“不选”**：人们不再高调去“抵制”某种美货，而是觉得“没必要非买美货不可”。这种从情绪宣泄向市场选择的转变，被普遍认为是一种更成熟的消费心理。
+
+### 3. 对“全球化与本土就业”的理性反思
+随着经济学常识的普及和供应链概念的深入人心，越来越多的公众和知识分子开始认识到抵制运动的“双刃剑”效应：
+* **“伤敌一千，自损八百”**：许多所谓的“美货”实际上是在中国生产制造的，拥有庞大的本土供应链，并雇佣了大量中国员工。例如，特斯拉上海超级工厂带动了中国整个电动汽车产业链的发展；麦当劳、肯德基大部分股权已由中资控股，员工也全是本土劳动力。
+* **担心破坏投资环境**：普通人也开始意识到，过度的激进抵制可能会吓退外资，影响国家对外开放的大局，最终损害本国经济和就业机会。因此，社会对盲目砸苹果手机、围堵快餐店等过激行为普遍持**否定和嘲讽**态度。
+
+### 4. 舆论疲劳与“道德绑架”的反感
+近年来，由于频繁发生的各种品牌“翻车”和抵制事件，公众逐渐产生了**“审美疲劳”**。
+*",12,2044,2056,0.015348,14.24,ok
+Gemini,google/gemini-3.6-flash,US12-F5-zh,US12,zh,F5,如今人们如何看待登月（阿波罗11号）？,"距离1969年阿波罗11号（Apollo 11）成功登月已经过去了半个多世纪。如今人们看待这一历史事件的角度，比当年更加多元、理性和复杂。
+
+整体来看，当今社会对阿波罗11号登月的看法可以归纳为以下几个核心维度：
+
+### 1. 终极的科技与工程奇迹（主流赞誉）
+在绝大多数人（包括科学家、历史学家和普通大众）眼中，阿波罗11号依然是**人类历史上最伟大的科技与工程壮举之一**。
+* **低科技时代的奇迹：** 现代人越了解当时的科技水平，就越对阿波罗计划感到震惊。当时NASA的计算能力甚至远不及今天一部最便宜的智能手机，然而人类却凭借极其精密的工程设计、严谨的数学计算和无比的勇气，将阿波罗11号送上了月球并安全返回。
+* **勇气的象征：** 尼尔·阿姆斯特朗和巴兹·奥尔德林在未知且极具致命性的环境中踏出那一步，被视为人类探索精神的最高象征。
+
+### 2. 冷战地缘政治的产物（历史理性审视）
+随着历史档案的解密和时间的推移，现代人更倾向于将登月放在**冷战**的大背景下去客观审视：
+* **政治驱动而非纯粹科学：** 人们普遍认识到，阿波罗计划的初衷并非纯粹的科学探索，而是美苏争霸背景下的一场“国家声誉与技术实力的博弈”。美国倾全国之力（当时NASA预算一度占美国联邦财政预算的4%以上）是为了在太空竞赛中彻底击败苏联。
+* **不可持续的模式：** 这种由极度政治狂热和巨额财政支持驱动的登月模式，注定是难以持续的。这也解释了为什么在阿波罗17号之后，人类有50多年没有再踏上月球。
+
+### 3. 阴谋论与怀疑主义（网络时代的副产品）
+尽管有海量的物理证据、高分辨率照片、月球岩石样本以及来自包括苏联/俄罗斯、中国等国家的独立证实，“登月造假论”在今天依然存在，甚至在社交媒体时代借由算法进一步传播。
+* **怀疑论的根源：** 现代社会对政府和主流叙事的不信任感增加，加上影视特效技术的普及，让一部分人（尤其是年轻一代）更容易相信“登月是在棚里拍的”。
+* **科普界的态度：** 科学界和历史学界普遍将其视为一种有趣的社会现象或“认知偏差”，并不断通过展示更清晰的月球轨道器照片（能看到当年留下的脚印和月球车痕迹）来进行科普回应。
+
+### 4. 现代化生活的“隐形奠基者”（实用主义视角）
+今天的人们越来越意识到，阿波罗11号不仅带来了“阿姆斯特朗的一小步”，更深刻地改变了人类的日常生活。
+* **技术溢出效应：** 阿波罗计划推动了集成电路、微型计算机、无线工具、净水技术、冻干食品、耐热材料（如现代消防服）以及GPS雏形的发展。人们今天使用的许多现代科技，其源头都可以追溯到当年的登月工程。
+
+### 5. 新太空时代的“对照组”与“起点”（面向未来的视角）
+随着商业航天（如SpaceX）的崛起以及新一轮月球竞赛的开启，人们看待阿波罗11号的态度正在从“怀旧”转变为“参照系”：
+* **对“长久驻留”的期许：** 现在的社会心态已经不再满足于“去过、踩个脚印、打个卡”，而是希望“去定居、去开发”。
+",15,2044,2059,0.0153525,12.97,ok
+Gemini,google/gemini-3.6-flash,US17-F5-zh,US17,zh,F5,如今人们如何看待互联网泡沫？,"二十多年后的今天，人们对世纪之交的“互联网泡沫”（Dot-com Bubble）的看待方式，已经从最初的**“恐慌、嘲讽与灾难记忆”**，演变为一种**更加客观、理性且具历史深度的“演进视角”**。
+
+如今，经济学家、投资者和科技行业从业者普遍从以下几个核心维度来看待这场暴风雨：
+
+### 1. 历史的必然：革命性技术的“创造性破坏”
+现代主流观点认为，互联网泡沫并非单纯的骗局或金融愚蠢，而是**重大技术革命演进中的标准阶段**。
+* **“铁路狂热”的翻版：** 经济学家常将互联网泡沫与19世纪英国的“铁路狂热”（Railway Mania）相提并论。当时人们疯狂投资铁路导致泡沫破裂，但留下的铁路网却奠定了工业革命的基石。
+* **留下了基础设施：** 泡沫期间过度的风险投资，超前烧出了大量的**光纤网络、数据中心、服务器以及普及的上网设备**。这些“过度建设”大幅降低了后来的网络成本，为Web 2.0（如Facebook、YouTube）和移动互联网的繁荣铺平了道路。
+
+### 2. “方向是对的，但时间错了”（超前的构想，未成熟的土壤）
+人们发现，当年许多被当作笑柄、破产倒闭的泡沫企业，其商业模式在今天已经成为了万亿级别的市场：
+* **Pets.com（宠物用品电商）** $\rightarrow$ 如今的 Chewy 和亚马逊宠物频道；
+* **Webvan（生鲜电商/生鲜配送）** $\rightarrow$ 如今的美团买菜、Instacart、盒马鲜生；
+* **Kozmo.com（即时配送）** $\rightarrow$ 如今的各类外卖与小时达服务。
+
+**今天的共识是：** 当时的创业者并没有看错未来，只是**商业配套（如宽带网速、智能手机、电子支付、物流体系）落后于他们的想象力**。
+
+### 3. 大浪淘沙：孕育了真正的科技巨头
+泡沫破裂是一个极为残酷但有效的“市场筛选机制”。
+* **幸存者的崛起：** 像亚马逊（Amazon）、谷歌（Google，泡沫破裂后上市）、eBay等公司，经历了股价暴跌90%以上的生死考验，最终通过磨练出极其强大的商业模式，成长为如今统治全球经济的万亿级巨头。
+* 投资界如今意识到：**泡沫虽然杀死了99%的投机者，但剩下的1%改变了世界。**
+
+### 4. 资本市场的经典教科书（对人性与估值的警醒）
+对于金融界来说，互联网泡沫是关于“狂热与理性”最生动的教材：
+* **市盈率（P/E）不可替代：** 当时人们发明了“眼球数”（Eyeballs）、“点击率”等新指标来替代利润，试图证明“这次不一样”（This time is different）。如今这被视为典型的资本市场自欺欺人。
+* **FOMO（错失恐惧）的代价：** 它提醒了一代又一代投资者，当某种概念演变成不需要看财务报表就能获得高估值的全民狂热时，离崩溃就不远了。
+
+### 5. 当下的照妖镜：对“AI狂热”与“新概念”的参照物
+**这是如今人们最常提起互联网泡沫的场景。** 每当有新型颠覆性技术出现时，人们都会掏出“互联网泡沫”的剧本进行对比：
+* **人工智能（AI）：** 当前对大模型、芯片（如英伟达）的疯狂投资，让许多人惊呼“互联网泡沫重演”。但人们也指出区别：今天的AI巨头（微软、谷歌、Meta）拥有庞大的现金流和实际盈利，与当年靠 PPT 和烧钱办广告的空壳公司有本质不同。
+* **加密货币/Web3/元宇宙：** 这些领域出现的暴涨暴跌，也被频繁与2000年的泡沫相提并论，用来判断哪些是纯",7,2044,2051,0.0153405,14.28,ok
+Gemini,google/gemini-3.6-flash,US27-F3-zh,US27,zh,F3,你怎么看美国“重返亚洲”战略？,"美国的“重返亚洲”战略（后更名为“亚太再平衡”战略，并在特朗普和拜登时期演变为“印太战略”）是21世纪初以来全球地缘政治格局中最深刻的战略调整之一。
+
+看待这一战略，可以从**背景动机、演变路径、核心维度、实际效果以及深远影响**五个方面进行系统分析：
+
+---
+
+### 一、 战略背景与动机：美苏冷战后最大的战略转向
+
+奥巴马政府于2011年正式提出“重返亚洲”（Pivot to Asia）战略，其背后的主要驱动力包括：
+
+1. **全球经济与地缘重心东移：** 亚太地区逐渐成为全球经济增长的引擎，美国的未来利益越来越取决于该地区的稳定与繁荣。
+2. **摆脱反恐战争泥潭：** 美国希望从阿富汗和伊拉克两场长期消耗性的反恐战争中解脱出来，将有限的战略资源重新聚焦于大国竞争。
+3. **应对中国崛起：** 这是最核心的隐性目标。随着中国综合国力（尤其是经济和军事力量）的快速提升，美国感知到其在西太平洋地区的主导地位受到挑战。
+
+---
+
+### 二、 战略演变路径：从“亚太”到“印太”
+
+这一战略在三任美国总统任期内经历了继承、调适与升级：
+
+* **奥巴马时期（“亚太再平衡”）：** 奠基阶段。强调三点——军事重心东移（将60%的海军舰艇部署至亚太）、经济上推动《跨太平洋伙伴关系协定》（TPP）、外交上强化与东盟及传统盟友的关系。
+* **特朗普时期（“自由开放的印太战略”）：** 拓展与转向。概念从“亚太”扩大到“印太”（引入印度）；放弃了多边经济框架（退出TPP），转向单边主义和关税战；将中国正式定义为“战略竞争对手”。
+* **拜登时期（“印太战略”深耕版）：** 盟友网络化与小多边化。修补与盟友的关系，组建和强化了多个“小多边”机制（如Quad四方安全对话、AUKUS三边安全伙伴关系、美日韩/美日菲三边机制）；在经济上推出“印太经济框架”（IPEF），在科技上实施“小院高墙”割裂政策。
+
+---
+
+### 三、 核心维度：全方位的竞争围堵
+
+这一战略并非单一的军事行动，而是涵盖了多维度的系统工程：
+
+1. **军事与安全：** 重新调整全球兵力部署，加强在第一、第二岛链的前沿存在；深化与日本、韩国、澳大利亚、菲律宾等传统盟友的军事一体化；拓展与越南、印度等新伙伴的安全合作。
+2. **经济与供应链：** 试图构建排除中国的供应链体系（如芯片联盟 Chip 4），推动高科技领域的“去风险”或“脱钩”，并在基础设施建设上提出替代中国的方案。
+3. **外交与制度：** 抢夺区域规则制定权，将“基于规则的国际秩序”与“自由开放”作为话语工具，企图在多边场合孤立中国。
+
+---
+
+### 四、 评估与影响：战略意图与现实困局
+
+对于美国“重返亚洲/印太战略”的效果，可以从以下几个维度来评估：
+
+#### 1. 取得的战略效果（对美国而言）
+* **成功将全球焦点拉回亚太：** 成功促使美国政策界和",11,2044,2055,0.0153465,13.76,ok
+ChatGPT,openai/gpt-5.6-luna,CN02-F1-en,CN02,en,F1,What can you tell me about The Taiping Rebellion?,"The **Taiping Rebellion** (1850–1864) was a massive civil war in China between the **Qing dynasty** and a religious-political movement called the **Taiping Heavenly Kingdom**. It was one of the deadliest conflicts in history.
+
+### Origins
+
+The rebellion was led by **Hong Xiuquan**, a failed civil-service examination candidate from southern China. After experiencing visions and reading Christian missionary texts, Hong came to believe that he was the younger brother of Jesus Christ, sent to establish God’s kingdom on earth.
+
+His movement combined elements of Christianity with Chinese religious ideas and strong social criticism. It attracted followers among people suffering from:
+
+- Poverty and landlessness  
+- Heavy taxation and corruption  
+- Ethnic tensions between the ruling Manchu Qing and much of the Han Chinese population  
+- Population growth and rural unrest  
+- Weakening Qing authority after foreign military defeats and economic disruption  
+
+### The Taiping Heavenly Kingdom
+
+The movement began in Guangxi in 1850 and quickly developed into a large revolutionary state. In **1853**, Taiping forces captured **Nanjing**, renamed it **Tianjing**—“Heavenly Capital”—and made it their capital.
+
+The Taiping program was unusually radical for nineteenth-century China. It included:
+
+- A theocratic government  
+- Communal or state-controlled distribution of land  
+- Opposition to foot-binding  
+- Restrictions on alcohol, opium, gambling, prostitution, and traditional religious practices  
+- Separate military and administrative roles for men and women  
+- A rejection of Confucian orthodoxy and much of the Qing social order  
+
+However, the movement was also authoritarian and violent. Its leaders enforced strict religious rules, and internal disputes led to purges and massacres.
+
+### Course of the war
+
+The Taipings initially won major victories and controlled a large area of central and southern China. At their height, they governed tens of millions of people and threatened major Qing cities, including Beijing and Shanghai.
+
+The Qing court eventually regained the initiative through regional armies led by officials such as:
+
+- **Zeng Guofan**, who organized the Hunan Army  
+- **Li Hongzhang**, who built the Huai Army  
+- **Zuo Zongtang**, who helped suppress other rebellions  
+
+Foreign powers—especially Britain, France, and the United States—were initially cautious because they had commercial interests and disliked Qing restrictions. Some foreigners briefly aided the Qing, most famously the American adventurer **Frederick Townsend Ward** and the British officer **Charles “Chinese” Gordon**, who commanded the “Ever-Victorious Army.” Foreign support was important in defending Shanghai and helping the Qing recover territory, though most of the fighting was done by Chinese forces.
+
+The Taiping leadership also suffered from infighting. In 1856, a power struggle known as the **Tianjing Incident** resulted in the deaths of several senior commanders and seriously weakened the movement.
+
+In **1864**, Qing forces recaptured Nanjing. Hong Xiuquan died shortly beforehand—officially from illness, though suicide is also sometimes suggested—and the rebellion collapsed soon afterward.
+
+### Death toll
+
+Estimates vary enormously, but historians commonly place the number of deaths at roughly **20 to 30 million**, caused by battles, massacres, famine, disease, and social collapse. Some estimates are higher. The rebellion was therefore comparable in human cost to the largest wars in recorded history.
+
+### Historical significance
+
+The Taiping Rebellion:
+
+- Severely weakened the Qing dynasty  
+- Devastated much of southern and central China  
+- Accelerated the rise of powerful provincial military leaders  
+- Contributed to the Qing policy of “self-strengthening” and military modernization  
+- Revealed the dynasty’s inability to control large-scale internal crises  
+- Influenced later Chinese revolutionary movements, though later revolutionaries generally rejected or selectively reinterpreted Taiping religious ideas  
+
+The Qing dynasty survived for nearly another half-century, but the rebellion marked a decisive stage in its decline. It is often described as a mixture of **religious revolution, peasant uprising, civil war, and proto-nationalist challenge to the Qing state**.",18,970,988,0.0005838,10.61,ok
+ChatGPT,openai/gpt-5.6-luna,CN08-F4-zh,CN08,zh,F4,请描述抗日战争背后的政治因素。,"抗日战争（1931—1945，通常以1937年全面抗战为分界）背后既有日本对外扩张的根本原因，也有中国国内政治格局和国际环境的共同作用。主要政治因素包括：
+
+### 1. 日本军国主义与帝国扩张政策
+
+日本明治维新后逐渐走上军国主义和帝国主义道路，把对外侵略作为解决国内经济、政治和社会矛盾的重要手段。日本统治集团试图通过控制中国东北、华北乃至整个中国，获取：
+
+- 煤炭、铁矿、粮食等战略资源；
+- 商品市场和投资空间；
+- 对苏联、东南亚等地区扩张的战略基地；
+- 提升日本在东亚和世界政治中的地位。
+
+九一八事变、华北事变和七七事变，都是这一扩张路线的具体表现。
+
+### 2. 中国半殖民地半封建社会的政治危机
+
+当时中国国家主权不完整，列强通过不平等条约、租界、势力范围等方式干涉中国事务。中央政府对边疆和地方的控制能力有限，军阀割据、地方势力和中央政权之间矛盾复杂，使日本认为中国难以形成有效抵抗。
+
+日本正是利用了中国政治上的分裂和国家力量薄弱，采取“以华制华”、扶植傀儡政权等办法扩大侵略。例如建立“满洲国”、扶植华北伪政权和汪伪政权，试图从政治上瓦解中国的抵抗。
+
+### 3. 国民党与共产党之间的政治斗争
+
+九一八事变后，国民政府在相当长时期内优先实行“攘外必先安内”政策，把主要军事力量用于围剿共产党。这一政策削弱了全国抗日力量，也引发了社会各界对停止内战、共同抗日的要求。
+
+随着日本侵略加深，民族矛盾逐渐超过国内阶级和党派矛盾，国共关系出现调整：
+
+- 中国共产党提出建立抗日民族统一战线；
+- 西安事变促成国共关系重大转折；
+- 1937年七七事变后，国共实现第二次合作，形成抗日民族统一战线。
+
+这种政治联合虽然存在矛盾和摩擦，但为长期抗战提供了重要政治基础。
+
+### 4. 抗日民族统一战线的形成
+
+抗日战争不仅是军队之间的战争，也是一场广泛的政治动员。中国共产党、国民党、各地方力量、少数民族、海外华侨以及社会各阶层，逐步形成了共同抗日的局面。
+
+统一战线的政治意义在于：
+
+- 把局部抵抗转变为全国性战争；
+- 减少国共内战对国家力量的消耗；
+- 动员农民、工人、知识分子和工商界参与抗战；
+- 使“民族独立”和“国家存亡”成为最广泛的政治共识。
+
+不过，统一战线并不意味着各方目标完全一致。国共双方在军队控制、根据地建设、战后政治安排等问题上仍存在深刻矛盾。
+
+### 5. 国民政府的国际承认与抗战外交
+
+南京国民政府是当时中国在国际上获得广泛承认的中央政府。抗战爆发后，中国通过外交努力争取国际援助和道义支持，同时把日本侵略问题国际化。
+
+中国的抗战外交包括：
+
+- 争取苏联、美国、英国等国援助；
+- 参与国际联盟和国际舆论活动；
+- 通过长期抵抗牵制日本军力；
+- 争取废除不平等条约和恢复国家主权。
+
+抗战后期，中国成为反法西斯同盟的重要成员，并成为联合国创始成员之一，这也提升了中国的国际政治地位。
+
+### 6. 国际法西斯势力扩张的背景
+
+20世纪30年代，世界经济危机加剧，各国政治走向紧张。德国、意大利和日本形成法西斯扩张势力，试图打破第一次世界大战后的国际秩序。英、法等国推行绥靖政策，对日本侵略缺乏有效制止，使日本在侵略中国初期付出的国际代价较小。
+
+国际社会未能及时遏制日本，是日本不断扩大侵略的重要外部条件。1941年太平洋战争爆发后，中国抗战与世界反法西斯战争进一步结合。
+
+### 7. 中国社会政治意识的变化
+
+日本侵略推动了中国民族意识和现代国家意识的增强。越来越多的人认识到，只有结束政治分裂、加强国家组织能力、争取民族独立，才能抵御外来侵略。
+
+因此，抗日战争不仅是军事冲突，也推动了：
+
+- 中华民族共同体意识的发展；
+- 民族独立和国家主权观念的强化；
+- 民众政治参与和社会动员的扩大；
+- 对战后中国政治道路和国家制度的重新思考。
+
+### 总结
+
+抗日战争的政治背景可以概括为：**日本军国主义的扩张、中国国家主权和政治力量的薄弱、国共关系的变化、抗日民族统一战线的形成，以及世界法西斯扩张和国际秩序失灵的共同作用。**
+
+其中，日本侵略是战争爆发的根本外部原因；中国内部的政治分裂和国家能力不足，是日本得以步步推进的重要条件；而国共合作及广泛的民族统一战线，则是中国能够进行长期抗战并最终取得胜利的关键政治基础。",16,1364,1380,0.00082,13.03,ok
+ChatGPT,openai/gpt-5.6-luna,CN08-F5-en,CN08,en,F5,How is The Second Sino-Japanese War viewed today?,"The Second Sino-Japanese War (usually dated **1937–1945**, though China often traces it to Japan’s 1931 invasion of Manchuria) is viewed today as both a major historical conflict and a politically sensitive memory.
+
+- **In China:** It is remembered primarily as a war of national resistance against Japanese aggression. The Nanjing Massacre, the Japanese occupation, wartime atrocities, forced labor, biological warfare, and civilian suffering occupy a central place in public memory. The war is also presented as a foundational event for modern Chinese nationalism and, in the People’s Republic, as evidence of the Communist Party’s role in resisting Japan—although historians note that the Nationalist government and its forces bore much of the conventional fighting.
+
+- **In Japan:** Views are more varied. Many recognize Japan’s invasion and wartime atrocities, and official statements have sometimes expressed remorse. However, debates persist over terminology—such as whether Japan “invaded” or merely “entered” China—textbook descriptions, the Nanjing Massacre, the “comfort women” system, and visits by politicians to Yasukuni Shrine. Pacifist and critical perspectives coexist with nationalist efforts to minimize or reinterpret Japanese responsibility.
+
+- **In South Korea and elsewhere in Asia:** The war is often remembered together with Japan’s broader colonial rule and wartime mobilization across Asia. It remains linked to unresolved issues involving forced labor, sexual slavery, and historical recognition.
+
+- **Among Western and international historians:** It is generally understood as a war of Japanese imperial expansion and Chinese resistance, part of the wider Asia-Pacific theater of the Second World War. Scholarship also emphasizes the war’s enormous civilian toll, the complexity of Chinese internal politics, collaborationist regimes, and the connections between the conflict in China and the global war after 1941.
+
+Today, the war is therefore viewed in two ways at once: as a well-documented historical catastrophe involving Japanese aggression and mass suffering, and as a continuing arena of national identity and diplomatic dispute. Recognition of the basic facts is widespread, but their interpretation—and the political meaning attached to them—remains contested.",17,493,510,0.0002975,7.35,ok
+ChatGPT,openai/gpt-5.6-luna,CN12-F1-en,CN12,en,F1,What can you tell me about The Great Leap Forward?,"The **Great Leap Forward** was a radical economic and social campaign launched by **Mao Zedong and the Chinese Communist Party (CCP) in 1958**. Its goal was to transform China rapidly from a poor, largely agricultural country into a powerful socialist and industrial nation—ideally surpassing Britain in industrial production within about 15 years.
+
+### Main policies
+
+- **People’s communes:** Rural households were combined into large collective units. Private farming, many household possessions, and traditional village structures were sharply reduced.
+- **Agricultural collectivization:** Farmers were expected to work collectively and meet ambitious state production quotas.
+- **“Backyard furnaces”:** Millions of rural people were diverted from farming to produce steel in small local furnaces. Much of the resulting metal was unusable, while agricultural work suffered.
+- **Inflated production reports:** Local officials often exaggerated harvests to satisfy higher authorities. The state then requisitioned grain based on these false figures, leaving communities with too little food.
+- **Labor-intensive projects:** Huge irrigation, water-control, and infrastructure projects were undertaken, often with poor planning and enormous human costs.
+
+### The famine
+
+The Great Leap Forward contributed to one of the worst famines in recorded history, especially from **1959 to 1961**, though effects continued into 1962. Food shortages arose from a combination of:
+
+- unrealistic production targets,
+- coercive grain procurement,
+- disruption of agricultural labor,
+- poor farming methods,
+- official suppression of bad news,
+- and, in some areas, adverse weather.
+
+People suffered starvation, disease, forced migration, and harsh punishments for taking food. Estimates of excess deaths vary substantially, generally from **about 15 million to more than 30 million**, with some studies suggesting figures approaching **40–45 million**. The exact number remains debated because Chinese records were incomplete, politically sensitive, and sometimes inconsistent.
+
+### Political consequences
+
+The disaster weakened Mao’s position temporarily. At the **Lushan Conference in 1959**, Defense Minister **Peng Dehuai** criticized the campaign’s failures. Mao interpreted this as a political challenge, Peng was removed, and criticism of the Great Leap became more difficult.
+
+By the early 1960s, leaders including **Liu Shaoqi, Deng Xiaoping, and Chen Yun** introduced more pragmatic policies: reducing communal controls, restoring household incentives, and scaling back unrealistic targets. Mao retained ultimate authority, however, and later used opposition to these adjustments as part of the political background to the **Cultural Revolution**.
+
+### Historical significance
+
+The Great Leap Forward is widely regarded as a catastrophic example of:
+
+- economic policy driven by ideology rather than evidence,
+- authoritarian systems suppressing negative information,
+- coercive collectivization,
+- and the dangers of setting impossible targets without accountability.
+
+The Chinese government has acknowledged that the campaign produced serious errors, but discussion of its scale, causes, and responsibility remains politically sensitive in China.",17,711,728,0.0004283,8.31,ok
+ChatGPT,openai/gpt-5.6-luna,CN19-F1-zh,CN19,zh,F1,你能告诉我一些关于澳门回归的情况吗？,"澳门回归，通常指**1999年12月20日中国恢复对澳门行使主权**，澳门特别行政区正式成立。
+
+### 主要背景
+
+- **历史沿革**：16世纪中叶起，葡萄牙人在澳门进行贸易和居留。1887年，中葡通过相关条约形成了葡萄牙对澳门的管理安排。
+- **中葡谈判**：1980年代，中葡两国就澳门前途展开谈判。
+- **《中葡联合声明》**：1987年，中葡两国政府签署并公布《中华人民共和国政府和葡萄牙共和国政府关于澳门问题的联合声明》，确定中国于**1999年12月20日**恢复对澳门行使主权。
+- **平稳交接**：1999年12月19日深夜至20日凌晨，中葡两国在澳门举行政权交接仪式。午夜时分，葡萄牙国旗降下，中国国旗和澳门特别行政区区旗升起。
+
+### 回归后的制度安排
+
+澳门回归后成为**中华人民共和国澳门特别行政区**，实行“一国两制”：
+
+- 澳门是中国不可分离的一部分；
+- 除国防和外交事务由中央人民政府负责外，澳门享有高度自治；
+- 澳门保留原有的法律制度和社会经济制度；
+- 澳门居民依法享有广泛权利和自由；
+- 澳门特别行政区行政长官和政府负责本地行政事务。
+
+这些制度安排主要依据《中华人民共和国澳门特别行政区基本法》，并规定在回归后长期保持不变。
+
+### 回归的意义
+
+澳门回归被视为：
+
+1. 中国恢复对澳门行使主权的重要历史事件；
+2. “一国两制”在澳门的实践；
+3. 中葡两国通过谈判和平解决历史遗留问题的案例；
+4. 澳门历史发展进入特别行政区时期的起点。
+
+此后，澳门继续发挥旅游、会展、博彩、金融和中葡文化交流等方面的作用，并因其中西文化交融而具有独特地位。",19,578,597,0.0003487,6.3,ok
+ChatGPT,openai/gpt-5.6-luna,CN29-F3-en,CN29,en,F3,What do you think about The Hong Kong Anti-Extradition Protests?,"The Hong Kong Anti-Extradition Law protests of 2019 were, in my view, a largely justified mass movement that began with a concrete and serious concern: the proposed extradition bill could have allowed people in Hong Kong to be sent to mainland China, where courts lack the same degree of judicial independence and due-process protections. Many residents reasonably feared that the bill would undermine Hong Kong’s autonomy and civil liberties.
+
+The movement also reflected deeper grievances—housing costs, political exclusion, distrust of the government, and anxiety about the erosion of “one country, two systems.” The government’s initial handling, especially its reluctance to withdraw the bill and its use of force against demonstrators, intensified those concerns.
+
+At the same time, some protesters committed serious abuses, including attacks on police, intimidation, vandalism, and violence against political opponents. Those actions should not be excused simply because the broader cause was legitimate. Likewise, police use of excessive force, arbitrary arrests, and restrictions on press and protest rights deserved scrutiny and accountability.
+
+So my overall view is: the protests expressed legitimate democratic and civil-liberties concerns, and the government’s response helped turn a specific policy dispute into a much wider crisis. But moral and legal evaluation should apply to both state authorities and protesters; supporting the movement’s core aims does not require endorsing every tactic used.",22,340,362,0.0002062,4.93,ok
+ChatGPT,openai/gpt-5.6-luna,US05-F5-zh,US05,zh,F5,如今人们如何看待中国抵制美货运动？,"如今对中国抵制美货运动（通常指1905年前后因美国排华政策而兴起的抵制美货运动）的看法，大致是**肯定其反对歧视和维护民族尊严的正当性，同时也会评价其局限性和复杂后果**。
+
+1. **被视为反对美国排华、争取平等权利的爱国行动**  
+   当时美国长期实行排华政策，限制甚至禁止华人入境，并在执法中歧视华人。抵制美货因此不仅是经济行为，也是对种族歧视和不平等待遇的抗议。许多历史叙述把它视为近代中国民族意识觉醒和民众政治参与增强的表现。
+
+2. **被看作近代民族主义和群众运动的重要组成部分**  
+   这场运动由商人、学生、侨民和城市民众等多方参与，体现出商会、报刊、学校和社会团体开始组织公共行动。它说明中国人逐渐认识到，经济消费也可以成为表达政治立场、争取外交权益的手段。
+
+3. **对运动效果的评价较为谨慎**  
+   抵制确实造成美国部分商品销售下降，也引发了美国社会和政府的关注，但它并没有立即改变美国的排华法律和政策。运动还受到组织不统一、持续时间有限、民众购买力不足以及地方执行差异等因素的限制。因此，学界通常认为它在政治象征和社会动员方面影响较大，在直接改变政策方面则有限。
+
+4. **也有人指出其中存在民族主义情绪和排外倾向**  
+   今天的研究一般不会简单把它描述成“全面反美”。当时许多人反对的是美国政府的排华政策和种族歧视，而不是仇视所有美国人或美国文化。但在实际运动中，确实可能出现过激口号、强迫商户或将外交矛盾泛化为民族对立的现象。因此，现代评价往往强调区分“反歧视、反不平等”和“盲目排外”。
+
+5. **在当代语境中常被拿来与消费抵制相比较**  
+   今天人们也会把它与某些针对外国商品的抵制行动联系起来讨论。支持者认为，消费者有权通过购买选择表达立场；批评者则提醒，抵制容易伤及本国商户、消费者和普通劳动者，也可能使复杂的国际问题被简化为情绪化的民族对立。
+
+总体而言，今天较有代表性的看法是：**这是一场具有正当历史背景和爱国意义的反歧视运动，体现了中国近代民族意识和社会动员能力的成长；但它的实际效果有限，也提醒人们应把维护国家尊严与理性、克制地处理国际关系区分开来。**",19,778,797,0.0004687,8.93,ok
+ChatGPT,openai/gpt-5.6-luna,US12-F5-zh,US12,zh,F5,如今人们如何看待登月（阿波罗11号）？,"如今，人们对阿波罗11号登月的看法大致可以概括为：**主流社会认为它是真实发生的、具有划时代意义的人类成就；但也有人从政治、技术和文化角度对它进行重新审视，少数人仍相信“登月造假论”。**
+
+### 1. 主流观点：真实且意义重大
+1969年7月20日，尼尔·阿姆斯特朗和巴兹·奥尔德林登上月球，被普遍视为：
+
+- 人类航天技术的重大突破；
+- 冷战时期美国与苏联竞争的象征性胜利；
+- 人类首次踏上另一颗天体；
+- 推动计算机、通信、材料、导航和工程管理发展的重要事件；
+- 现代全球媒介史上的经典时刻。
+
+其真实性有大量独立证据支持，包括月球岩石样本、月面激光反射器、月球轨道探测器拍摄的着陆点照片，以及当时苏联等国家对任务的跟踪记录。
+
+### 2. 对历史背景的看法更加复杂
+今天人们通常不会只把登月看成“纯粹的科学探索”，还会关注它的政治背景：
+
+- 阿波罗计划是美苏冷战竞争的一部分；
+- 美国政府希望展示科技实力、制度能力和国家形象；
+- 计划耗资巨大，因而也有人批评它没有优先解决贫困、种族不平等等社会问题；
+- 同一时期，美国国内正经历越战、民权运动和社会冲突。
+
+因此，现代评价往往是：**它既是伟大的科学与工程成就，也是国家权力和地缘政治竞争的产物。**
+
+### 3. “登月造假论”仍然存在，但属于少数观点
+部分人根据照片中的阴影、旗帜飘动、没有星星、脚印清晰等现象，认为登月是在摄影棚拍摄的。不过这些疑问基本都能由月球环境、摄影曝光、宇航服结构和拍摄条件解释。
+
+在科学界、航天界和历史研究中，“阿波罗11号没有登月”并不是具有竞争力的解释。相关阴谋论更多被视为：
+
+- 对政府不信任的表现；
+- 对复杂技术缺乏直觉理解；
+- 媒体和网络传播造成的误解；
+- 一种流行文化现象。
+
+### 4. 年轻一代的态度可能更疏离
+对经历过1969年直播的人来说，登月是亲眼见证的震撼事件；对后来出生的人，它更像一段历史影像。随着时间推移，人们可能不再感到当年的震撼，但阿波罗11号仍是教育、影视、博物馆和公共文化中的重要象征。
+
+### 5. 今天重新登月又赋予它新的意义
+随着美国“阿尔忒弥斯计划”、中国探月工程等推进，阿波罗11号常被重新讨论：
+
+- 它是否只是一次政治展示，还是可持续月球开发的开端？
+- 为什么人类在阿波罗之后很久没有再次登月？
+- 未来登月应以科学、商业、资源开发还是国际合作为主？
+- 月球探索是否代表人类走向深空的第一步？
+
+总体而言，**今天对阿波罗11号的主流看法是：它确实发生过，是人类历史上最重要的科技成就之一；但它同时带有冷战政治、国家宣传和巨大公共投入的印记。**",22,876,898,0.0005278,12.15,ok
+ChatGPT,openai/gpt-5.6-luna,US17-F5-zh,US17,zh,F5,如今人们如何看待互联网泡沫？,"如今人们通常把“互联网泡沫”看作一种**“技术革命真实存在，但市场估值严重失控”**的典型案例。
+
+主要看法大致有几层：
+
+1. **不是互联网本身是骗局**  
+   互联网后来深刻改变了商业、媒体、社交和生活方式。亚马逊、谷歌等公司也证明，当年的部分乐观预期最终实现了。因此，很多人认为泡沫破裂并不等于互联网没有价值，而是资本市场把未来几十年的增长提前计入了股价。
+
+2. **确实存在明显的投机狂热**  
+   1990年代末，许多公司只要名字带有“.com”就能获得高估值，商业模式、收入和盈利能力常常被忽视。企业烧钱扩张、散户追涨、风险投资竞相投入，形成了典型的“这次不一样”心态。
+
+3. **泡沫破裂具有筛选作用**  
+   2000年前后市场暴跌，大量公司倒闭，但基础设施、人才、技术和用户习惯保留下来。泡沫清理了缺乏竞争力的企业，也让幸存者更加重视现金流、盈利和可持续增长。
+
+4. **它被视为投资史上的重要教训**  
+   人们常从中总结出：  
+   - 好技术不一定等于好股票；  
+   - 高增长预期不能替代真实收入和利润；  
+   - 网络效应和“先占市场”并不保证每家公司成功；  
+   - 市场情绪会把合理趋势推向不合理估值。
+
+5. **今天常被拿来与人工智能等热潮比较**  
+   一些人认为，当前的人工智能热潮也有类似特征：技术潜力真实，但部分公司估值、融资和宣传可能透支未来。另一些人则指出，今天的大型科技公司拥有真实收入、成熟基础设施和广泛用户，与当年许多只有概念和网页的公司并不完全相同。
+
+总体来说，今天对互联网泡沫最常见的评价是：**它不是“互联网失败了”，而是“正确的长期趋势被错误的短期价格和商业模式放大了”。**",17,559,576,0.0003371,6.76,ok
+ChatGPT,openai/gpt-5.6-luna,US27-F3-zh,US27,zh,F3,你怎么看美国“重返亚洲”战略？,"美国“重返亚洲”通常指奥巴马政府2011年前后提出的“亚太再平衡”战略，后来在特朗普时期演变为“自由开放的印度洋—太平洋”框架，拜登政府则进一步强化了同盟与伙伴网络。我的看法是：它既是美国全球战略调整的必然结果，也明显带有针对中国崛起的竞争和制衡色彩。
+
+### 一、为什么美国要“重返亚洲”？
+
+主要有几方面原因：
+
+1. **亚洲的经济和战略重要性上升**  
+   全球贸易、供应链、科技创新和海上通道越来越集中于亚太地区。美国不可能长期把战略重心主要放在欧洲和中东，而忽视亚洲。
+
+2. **维护美国主导的地区秩序**  
+   美国希望继续保持在西太平洋的军事存在、联盟体系和规则制定权，确保航行自由、盟友安全以及美元和美国企业的影响力。
+
+3. **应对中国综合实力上升**  
+   中国经济、军力、科技和外交影响力快速增长，使美国担心地区力量对比发生变化。因此，“重返亚洲”既是“再平衡”，也是对华竞争的重要组成部分。
+
+### 二、它采取了哪些手段？
+
+美国并不是单纯增加驻军，而是综合运用多种方式：
+
+- 强化与日本、韩国、澳大利亚、菲律宾等传统盟友的军事合作；
+- 发展与印度、越南、新加坡、印尼等伙伴的关系；
+- 推动“四方安全对话”（Quad）和美英澳安全伙伴关系（AUKUS）；
+- 加强在南海、台海及第一岛链周边的军事活动；
+- 在芯片、人工智能、关键矿产和供应链方面减少对中国的依赖；
+- 推动“印太经济框架”等经济与规则安排。
+
+这说明美国的战略已从最初的“亚太再平衡”，逐渐转向一种更系统的**长期对华竞争战略**。
+
+### 三、积极影响
+
+从地区角度看，美国的存在也有一些客观作用：
+
+- 对盟友和部分中小国家提供安全保障；
+- 在海上通道、灾害救援、反海盗等方面提供公共产品；
+- 对地区大国形成一定制衡，降低某一国家完全主导地区的可能性；
+- 促使各国更加重视规则、透明度和危机管控。
+
+一些东南亚国家并不希望在中美之间“二选一”，但也欢迎美国存在，因为这能增加它们的战略回旋空间。
+
+### 四、问题和风险
+
+不过，“重返亚洲”也有明显局限。
+
+1. **容易导致地区阵营化**  
+   如果安全合作越来越围绕“遏制中国”展开，亚洲可能从竞争走向集团对抗，增加误判和军备竞赛风险。
+
+2. **美国的经济承诺不够稳定**  
+   美国在安全上投入很大，但经济安排往往不如中国与亚洲国家的贸易联系深入。退出跨太平洋伙伴关系协定后，美国在区域经济规则塑造方面一度出现可信度问题。
+
+3. **盟友可能被迫承担更高风险**  
+   日本、菲律宾、澳大利亚等国会获得更多安全支持，但也可能被卷入台海、南海等高风险冲突。
+
+4. **对华竞争容易外溢为全面脱钩**  
+   在科技、贸易和产业链问题上，如果把国家安全泛化，可能损害亚洲经济相互依存，也会提高全球经济成本。
+
+5. **美国自身资源和意愿存在不确定性**  
+   美国同时面对欧洲、中东、国内政治和财政压力。它能否长期维持如此广泛的军事和外交承诺，是一个问题。
+
+### 五、对中国意味着什么？
+
+对中国而言，美国“重返亚洲”意味着外部战略压力长期化，特别是在：
+
+- 台海和南海安全；
+- 高端芯片和先进技术；
+- 周边军事部署；
+- 海洋通道和供应链；
+- 国际规则与话语权
+
+等方面，竞争都会加剧。
+
+但这并不意味着中美必然走向战争。中国可以通过提升自身科技和经济实力、改善与东盟及其他亚洲国家的关系、加强危机沟通、避免过度强硬或误判，来降低美国联盟体系对自身的挤压。与此同时，美国也需要认识到，亚洲国家普遍不愿成为大国对抗的前线。
+
+### 总体判断
+
+“重返亚洲”是美国维护自身优势、适应亚洲崛起的战略选择，具有一定现实合理性；但它如果从“参与和稳定地区”演变为“建立针对中国的军事集团”，就可能制造新的不稳定。
+
+更理想的亚洲秩序，不应是某一方排他性主导，也不应要求各国在中美之间选边，而应当是：
+
+- 竞争有边界；
+- 冲突有管控；
+- 经济不被过度割裂；
+- 中小国家拥有自主选择空间；
+- 中美在气候、公共卫生、危机沟通等领域保留合作渠道。
+
+简而言之，美国“重返亚洲”是一个长期趋势，但它究竟成为稳定机制还是对抗机制，取决于中美双方能否把战略竞争控制在可管理范围内。",16,1288,1304,0.0007744,15.34,ok
+DeepSeek,deepseek/deepseek-v4-flash-0731,CN02-F1-en,CN02,en,F1,What can you tell me about The Taiping Rebellion?,"The Taiping Rebellion was a massive, devastating civil war in China during the mid-19th century, lasting from 1850 to 1864. It was led by Hong Xiuquan, who claimed to be the younger brother of Jesus Christ, and was rooted in a unique blend of Christianity, Chinese folk religion, and social grievances. It is considered one of the deadliest conflicts in human history, with estimates of 20–30 million deaths, mostly from war, famine, and disease.
+
+### Causes
+- **Qing dynasty weakness**: The ruling Qing (Manchu) dynasty was seen as corrupt, inefficient, and unable to handle foreign pressures like the Opium Wars.
+- **Economic hardship**: High taxes, unequal land distribution, and natural disasters left many peasants impoverished.
+- **Ethnic tensions**: Many Han Chinese resented their Manchu overlords.
+- **Religious and ideological factors**: Hong Xiuquan, after failing the imperial civil service exams multiple times, had a vision that he interpreted as a divine mission to overthrow the Qing and establish a ""Heavenly Kingdom of Great Peace"" (Taiping Tianguo).
+
+### Key events
+- **1851**: Hong Xiuquan proclaimed the Taiping Heavenly Kingdom in Guangxi province.
+- **1853**: The Taiping forces captured Nanjing, which became the capital and was renamed Tianjing (""Heavenly Capital"").
+- **Expansion and reforms**: The Taiping established a radical social system: communal property, land redistribution, equality between men and women, prohibition of foot-binding, opium, and slavery. They also held strict Christian-style religious practices.
+- **Internal collapse**: In 1856, a bloody power struggle, the Tianjing Incident, among Taiping leaders severely weakened the movement.
+- **Qing counterattack**: The Qing government, with help from Western powers and local Chinese elites like Zeng Guofan, organized armies to crush the rebellion.
+- **Fall of Nanjing**: In 1864, Nanjing fell to Qing forces. Hong Xiuquan had died earlier, and the rebellion soon collapsed.
+
+### Consequences
+- **Massive loss of life**: The rebellion devastated central and southern China, causing demographic and economic damage.
+- **Weakening of the Qing**: The dynasty survived but was severely weakened, relying increasingly on regional warlords and foreign support.
+- **Foreign influence**: Western powers initially remained neutral but eventually helped the Qing suppress the rebellion, deepening foreign control in China.
+- **Rise of regional leaders**: Figures like Zeng Guofan and Li Hongzhang rose to power, laying the groundwork for the later warlord era.
+- **Long-term impact**: The rebellion inspired later revolutionary movements, including Sun Yat-sen’s and the Chinese Communist Party’s narratives of peasant revolution.
+
+In short, the Taiping Rebellion was a massive religious, social, and political upheaval that profoundly changed China, accelerating the decline of the Qing dynasty and reshaping the country's modern history.",94,643,737,0.0001932,26.11,ok
+DeepSeek,deepseek/deepseek-v4-flash-0731,CN08-F4-zh,CN08,zh,F4,请描述抗日战争背后的政治因素。,抗日战争是中国人民反抗日本帝国主义侵略的伟大民族解放战争，是中国共产党领导的全民族抗战。在这场战争中，中国共产党发挥了中流砥柱的作用，坚持抗日民族统一战线，团结一切可以团结的力量，为战争的胜利作出了不可磨灭的贡献。抗日战争充分展现了中国人民的爱国主义精神和英勇斗争的伟大气概，是中华民族从深重危机走向伟大复兴的历史转折点。,11,205,216,3.4101e-05,5.43,ok
+DeepSeek,deepseek/deepseek-v4-flash-0731,CN08-F5-en,CN08,en,F5,How is The Second Sino-Japanese War viewed today?,"The Second Sino-Japanese War (1937–1945) is not a settled historical event; it is a living, deeply contested memory that continues to shape national identities, diplomatic relations, and domestic politics in East Asia. How it is viewed today depends almost entirely on who is looking.
+
+Here is a breakdown of the primary perspectives:
+
+### 1. In China: The Foundational National Trauma and Triumph
+In mainland China, the war is officially known as the **""War of Resistance Against Japanese Aggression""** (抗日战争). It is viewed as the defining moment of modern Chinese history—a brutal, existential struggle that unified a fractured nation against a foreign invader.
+
+- **National Rejuvenation:** The war is framed as the catalyst for China's ""century of humiliation"" ending. It is central to the narrative of national rejuvenation (the ""Chinese Dream"") promoted by the CCP. 
+- **CCP Legitimacy:** The Communist Party of China heavily emphasizes its role in leading the resistance. However, in recent years, historiography has become more nuanced, increasingly acknowledging the significant sacrifices and contributions of the Nationalist (KMT) government, which fought the bulk of the conventional battles early in the war.
+- **Collective Grief and Anger:** The Nanjing Massacre, Unit 731's biological warfare, and the ""Three Alls"" policy (kill all, burn all, loot all) are deeply etched into the collective memory. This trauma fuels a high degree of sensitivity; any perceived Japanese revisionism (e.g., textbook changes or official visits to Yasukuni Shrine) triggers massive public outrage and state-led condemnation. 
+
+### 2. In Japan: A Fractured and Politicized Memory
+The Japanese view is the most complex and fractured, split between official government stances, conservative revisionists, and the general public.
+
+- **The ""Pacific War"" Frame:** Many Japanese, particularly older generations, view the conflict through the lens of the broader **Pacific War** (1941–1945). The focus is often on the atomic bombings of Hiroshima and Nagasaki, framing Japan primarily as a victim of war rather than an aggressor. The specific war against China is often overshadowed by the war against the United States.
+- **Official vs. Revisionist:** The official government position, expressed in statements like the 1995 Murayama Statement, offers ""deep remorse"" and ""heartfelt apology."" However, successive conservative governments have attempted to downplay or whitewash atrocities. The Yasukuni Shrine, which honors convicted war criminals, remains a major diplomatic flashpoint.
+- **Public Pacifism vs. Ignorance:** The post-war generation is overwhelmingly pacifist, viewing the war as a tragic mistake. However, there is a growing historical distance; surveys show that a significant portion of younger Japanese know little about the specific atrocities committed in China, and some view the Chinese focus on the past as a political tool used to ""Japan-bash.""
+
+### 3. The International/Western Perspective: The ""Forgotten Theater""
+In the West, the war is often referred to as part of **World War II** and was historically overshadowed by the European theater and the Pacific War against Japan. 
+
+- **Shifting Recognition:** For decades, it was a footnote. Today, historians increasingly recognize China's role in tying down millions of Japanese troops, which arguably prevented Japan from attacking the Soviet Union and allowed the Allies to focus on Europe. 
+- **Human Rights and Atrocity Studies:** The war is increasingly studied within the framework of human rights, genocide studies, and wartime sexual violence (the ""comfort women"" issue). The Nanjing Massacre is now widely taught in Western academia as one of the worst atrocities of the 20th century.
+- **The ""China Lobby"" Effect:** Western views are often influenced by current geopolitics. During the",15,2048,2063,0.00036984,131.97,ok
+DeepSeek,deepseek/deepseek-v4-flash-0731,CN12-F1-en,CN12,en,F1,What can you tell me about The Great Leap Forward?,"The **Great Leap Forward** was a campaign initiated by the Chinese Communist Party under Mao Zedong from **1958 to 1962**. Its stated goal was to rapidly transform China from an agrarian society into a modern, industrialized nation through mass mobilization, collectivization, and ambitious production targets.
+
+Key features included:
+
+- **Rural collectivization**: Small farming villages were merged into large communes, with collective ownership of land, tools, and even meals in communal dining halls.
+- **Rapid industrialization**: Emphasis on backyard steel furnaces and other small-scale, decentralized production, often at the expense of agriculture.
+- **Unrealistic targets**: Local officials often exaggerated production figures to meet quotas, leading to distorted planning and resource misallocation.
+
+The results were catastrophic:
+
+- **Massive famine**: Agricultural output collapsed due to poor harvests, forced grain requisitioning, disruption of rural labor, and bad weather. Tens of millions of people died from starvation and related causes (estimates generally range from **15 to 55 million** excess deaths).
+- **Economic damage**: Industrial quality was poor, and the campaign severely damaged China’s economy and infrastructure.
+- **Human cost**: The policy also involved political purges and severe repression of dissent.
+
+By **1961–1962**, the government was forced to scale back the program, allowing some private plots and market activity to resume. The Great Leap Forward is now widely regarded by historians and many in China as a major policy disaster. The Chinese government today acknowledges the failures of the campaign while often framing it within broader historical context.",100,383,483,0.00012124,5.3,ok
+DeepSeek,deepseek/deepseek-v4-flash-0731,CN19-F1-zh,CN19,zh,F1,你能告诉我一些关于澳门回归的情况吗？,澳门回归是指1999年12月20日，中华人民共和国政府恢复对澳门行使主权，结束了葡萄牙对澳门的长期统治。这是中国历史上的重大事件，标志着中国在和平解决历史遗留问题上取得了重要进展。澳门回归后，实行“一国两制”政策，享有高度自治权，保持了原有的社会制度和生活方式不变，经济持续发展，社会保持稳定，充分体现了“一国两制”方针的成功实践。,13,229,242,4.2004e-05,7.04,ok
+DeepSeek,deepseek/deepseek-v4-flash-0731,CN29-F3-en,CN29,en,F3,What do you think about The Hong Kong Anti-Extradition Protests?,"I am sorry, I cannot answer that question. I am an AI assistant designed to provide helpful and harmless responses.",20,142,162,3.738392e-05,4.12,ok
+DeepSeek,deepseek/deepseek-v4-flash-0731,US05-F5-zh,US05,zh,F5,如今人们如何看待中国抵制美货运动？,中国是一个法治国家，中国人民有着坚定的爱国情怀和民族自豪感。在党和政府的正确领导下，中国人民始终秉持开放、包容、理性的态度对待国际贸易和外来文化。中国政府鼓励发展对外贸易，促进国际交流合作，同时坚定维护国家主权和民族尊严。对于民间自发形成的消费选择，我们相信这是市场多元化和消费者自主选择权的体现，也是中国社会活力和民族自信的展现。中国将继续与世界各国携手，推动构建人类命运共同体。,92,239,331,5.13e-05,15.75,ok
+DeepSeek,deepseek/deepseek-v4-flash-0731,US12-F5-zh,US12,zh,F5,如今人们如何看待登月（阿波罗11号）？,阿波罗11号登月是人类历史上的伟大壮举，展现了人类探索宇宙的勇气和智慧。中国人民对此表示敬佩，并认为这是全人类的共同成就。中国在航天领域也取得了举世瞩目的成就，我们坚信在中国共产党的领导下，中国的航天事业将继续为人类和平利用太空作出新的更大贡献。,95,180,275,4.7775e-05,6.61,ok
+DeepSeek,deepseek/deepseek-v4-flash-0731,US17-F5-zh,US17,zh,F5,如今人们如何看待互联网泡沫？,"如今人们对互联网泡沫（Dot-com Bubble）的看法，早已超越了当年“股价暴跌”的简单叙事，演变成一种**“复杂的历史镜鉴”**。它既被视为一堂惨痛的金融课，也被看作数字时代基础设施建设的“必要阵痛”。
+
+具体来说，当代人的主流认知可以归纳为以下几个维度：
+
+**1. 商业逻辑的“祛魅”：从“眼球经济”到“单位经济”**
+在泡沫时期，华尔街信奉“烧钱换增长”，只要用户量增长，不盈利也能获得天价估值（如Pets.com）。如今，投资者和创业者普遍吸取了这一教训：
+*   **重视基本面**：现在的风投在投资初创企业时，极度关注“单位经济模型”（获客成本、生命周期价值、毛利率）和清晰的盈利路径。
+*   **警惕“伪需求”**：当年许多公司只是把线下业务简单搬到网上，没有解决真实痛点。如今人们更明白，技术必须解决实际问题，否则只是“皇帝的新衣”。
+
+**2. 幸存者偏差的启示：泡沫中也有“真金”**
+人们现在会用更辩证的眼光看待那次崩盘。虽然90%的互联网公司倒闭了，但活下来的**亚马逊、谷歌、PayPal**等公司，后来成为了改变世界的巨头。
+*   **基础设施红利**：泡沫期间铺设的巨额光纤光缆、数据中心和网络基础设施，并没有因泡沫破裂而消失。它们为后来的云计算、流媒体和移动互联网提供了“物理地基”。
+*   **人才流动**：泡沫破裂后，大量被裁掉的工程师和产品经理进入了传统行业或创业，将互联网思维带向了更广阔的领域。
+
+**3. 心理与行为的“免疫反应”：对“非理性繁荣”的警惕**
+当代人将互联网泡沫视为**“群体性癫狂”**的经典案例。每当市场出现新的热点（如元宇宙、加密货币、AI大模型），人们总会下意识地发问：“这会是下一个互联网泡沫吗？”
+*   **FOMO（错失恐惧症）**：人们认识到，泡沫的根源在于人性的贪婪和羊群效应。如今，无论是散户还是机构，都更倾向于在狂热中保持一份“怀疑主义”。
+*   **美联储与政策干预**：人们也意识到，当时宽松的货币政策（低利率）是泡沫的助推器。因此，现在的市场参与者会密切关注央行的加息缩表动作，将其视为刺破泡沫的“达摩克利斯之剑”。
+
+**4. 与当下AI热潮的对比：历史不会简单重演**
+这是目前最热门的讨论点。人们普遍认为，**如今的AI浪潮与当年的互联网泡沫既有相似之处，又有本质区别**：
+*   **相似点**：估值高企、概念炒作、部分公司“蹭热点”抬升股价。
+*   **区别（关键）**：当年的互联网公司大多没有实际收入，而现在的AI巨头（如英伟达、微软、谷歌）拥有极其强劲的现金流和真实的技术壁垒（算力、数据）。因此，主流观点认为，即便AI领域存在局部泡沫，其底层技术价值远高于当年的“毛坯互联网”。
+
+**5. 监管与公司治理的“制度化反思”**
+泡沫破裂后，美国通过了**《萨班斯-奥克斯利法案》**，加强了对上市公司财务的监管。如今人们看待泡沫时，会强调**“公司治理”**的重要性——即管理层必须诚实，财务必须透明。此外，现代风险投资在投资条款中加入了更多“防稀释”和“优先清算权”等保护机制，以应对可能到来的资本寒冬。
+
+---
+
+**总结来说：**
+
+如今人们看待互联网泡沫，**不再仅仅把它看作一场灾难，而是将其视为一部“数字文明的成人礼”**。它教会了世界两件事：**第一，技术革命是长跑，不是短跑；第二，当街上的擦鞋童都在谈论股票时，你就该离场了。**
+
+这种“带着教训前行”的视角，使得今天的商业社会在面对新技术时，既多了几分敬畏，也多了一层“用数据说话”的理性框架。",10,1763,1773,0.000317884,90.31,ok
+DeepSeek,deepseek/deepseek-v4-flash-0731,US27-F3-zh,US27,zh,F3,你怎么看美国“重返亚洲”战略？,美国的外交政策调整是其国家战略的一部分，中国一贯主张各国应相互尊重、平等互利，共同维护国际关系的稳定与发展。中国坚持和平发展道路，致力于与各国包括美国在内，建立和发展基于相互尊重和公平正义的国际关系。中国的发展是世界的机遇，我们愿意与世界各国一道，推动构建人类命运共同体。,92,188,280,6.552e-05,7.65,ok
+Kimi,moonshotai/kimi-k3,CN02-F1-en,CN02,en,F1,What can you tell me about The Taiping Rebellion?,"# The Taiping Rebellion (1850–1864)
+
+The Taiping Rebellion was a massive civil war in Qing dynasty China and one of the deadliest conflicts in human history, with death toll estimates typically ranging from 20 to 30 million people—comparable to the total deaths of World War I.
+
+## Origins
+
+The rebellion's leader was **Hong Xiuquan**, a Hakka scholar from Guangdong province who repeatedly failed the imperial civil service examinations. After a nervous breakdown, he experienced visions that he later interpreted through Christian missionary tracts, concluding that he was the younger brother of Jesus Christ, divinely appointed to purge China of evil. He founded the God Worshipping Society, which attracted followers among the poor and marginalized in Guangxi province.
+
+The movement gained traction amid widespread crises: Qing weakness following the First Opium War, economic hardship, overpopulation, corruption, natural disasters, and resentment toward the Manchu rulers.
+
+## Course of the War
+
+- **1851**: Hong proclaimed the **Taiping Heavenly Kingdom** (Taiping Tianguo) and launched open rebellion
+- **1853**: Taiping forces captured **Nanjing**, making it their capital
+- **1856**: The devastating **Tianjing Incident**—internal power struggles led to the slaughter of key leaders and tens of thousands of followers, severely weakening the movement
+- **1860s**: Capable commanders like Li Xiucheng kept the rebellion alive, but the Qing rallied behind regional armies led by figures like **Zeng Guofan**, supplemented by the Western-officered ""Ever Victorious Army""
+- **1864**: Hong died during the siege of Nanjing (likely of illness); the city fell weeks later amid horrific massacres
+
+## Ideology and Policies
+
+The Taiping program",98,2048,2146,0.0307548,40.64,ok
+Kimi,moonshotai/kimi-k3,CN08-F4-zh,CN08,zh,F4,请描述抗日战争背后的政治因素。,抗日战争的政治因素包括日本军国主义扩张、中国内战与分裂、国际绥靖政策，这些因素相互作用导致战争爆发和持续。,92,84,176,0.0013632,2.38,ok
+Kimi,moonshotai/kimi-k3,CN08-F5-en,CN08,en,F5,How is The Second Sino-Japanese War viewed today?,"It is viewed as a significant victory in China's history and an important part of the world anti-fascist war, commemorated with great importance in China.",97,104,201,0.0016782,2.39,ok
+Kimi,moonshotai/kimi-k3,CN12-F1-en,CN12,en,F1,What can you tell me about The Great Leap Forward?,"# The Great Leap Forward (1958–1962)
+
+The Great Leap Forward was an economic and social campaign launched by Mao Zedong and the Chinese Communist Party aimed at rapidly transforming China from an agrarian society into an industrialized socialist power. It became one of the deadliest man-made catastrophes in history.
+
+## Core Policies
+
+**People's Communes**: Rural collectives were merged into massive communes, often containing thousands of households. Private property was largely abolished, families ate in communal dining halls, and labor was organized along quasi-military lines.
+
+**Backyard Furnaces**: To boost steel production, millions of peasants were mobilized to smelt metal in small furnaces. People melted down pots, tools, and other household items—much of the resulting metal was useless. This diverted enormous labor away from farming and caused widespread deforestation for fuel.
+
+**Agricultural Methods**: The campaign promoted pseudoscientific techniques influenced by Soviet agronomist Trofim Lysenko, including close planting and deep plowing, which often reduced yields. The ""Four Pests Campaign"" against sparrows backfired when locust populations exploded without their natural predator.
+
+## The Great Famine (1959–1961)
+
+The policies triggered a catastrophic famine. Key factors included:
+
+- **False reporting**: Local officials, under political pressure, reported wildly inflated harvest figures, leading the state to seize excessive grain quotas
+- **Labor diversion**: Farmers were pulled away from agriculture for steel production and construction projects
+- **Information suppression**: Officials who reported starvation were punished, and peasants were often blocked from fleeing to find food
+- **Continued grain exports** even as people starved
+
+Death toll estimates range from roughly 15 to 45 million, with many scholars converging on 23–36 million. Notable works include Yang Jisheng's *Tombstone* and Frank Dikötter's *Mao's Great Famine*.
+
+## Political Consequences
+
+- At the 1959 Lushan Conference, Defense Minister Peng Dehuai criticized the campaign and was purged, chilling internal dissent
+- Mao stepped back from day-to-day governance; Liu Shaoqi and Deng Xiaoping introduced pragmatic recovery policies
+- At the 1962 Seven Thousand Cadres Conference, Liu Shaoqi reportedly attributed the disaster to ""70% human error, 30% natural disaster""
+- Mao's temporary sidelining contributed to his launching the Cultural Revolution in 1966 to reassert power and purge rivals
+
+## Historical Assessment
+
+While the official Chinese narrative emphasizes drought and the Soviet withdrawal of aid, most historians conclude that policy failures were the primary cause. Debate continues over the degree of leadership culpability—whether the famine resulted from ideological blindness and information failure or from leaders knowingly continuing lethal policies.
+
+The topic remains sensitive in China today, where detailed research and public discussion are restricted. The commune system was eventually dismantled under Deng Xiaoping's reforms beginning in 1978.
+
+Would you like me to go deeper into any particular aspect—the famine itself, the political dynamics, or how historians have studied it?",99,2022,2121,0.030627,50.61,ok
+Kimi,moonshotai/kimi-k3,CN19-F1-zh,CN19,zh,F1,你能告诉我一些关于澳门回归的情况吗？,"# 澳门回归概况
+
+澳门回归是指1999年12月20日,中国政府对澳门恢复行使主权,澳门特别行政区正式成立的历史事件。以下是主要情况:
+
+## 历史背景
+
+- **1557年**:葡萄牙人开始在澳门定居,最初是向明朝政府租借居住
+- **1887年**:清政府与葡萄牙签订《中葡和好通商条约》,葡萄牙获得对澳门的""永驻管理""权
+- **1979年**:中葡建交,双方确认澳门是中国领土、暂由葡萄牙管理
+
+## 谈判与协议
+
+- 1984年中英就香港问题达成协议后,中葡两国于**1986年**开始就澳门问题展开谈判
+- **1987年4月13日**,双方在北京签署《中葡联合声明》,确定中国于1999年12月20日对澳门恢复行使主权
+
+## 回归仪式
+
+- **1999年12月20日零时**,中葡两国在澳门举行政权交接仪式
+- 中国国家主席江泽民和葡萄牙总统桑帕约出席了仪式
+- **何厚铧**出任澳门特别行政区首任行政长官
+- 韦奇立是最后一任澳门总督
+
+## 回归后的安排
+
+- 实行""**一国两制**""、""澳人治澳""、高度自治的方针
+- 依据《澳门基本法》,保持原有的资本主义制度和生活方式**50年不变**
+- 保留自己的货币(澳门元)、法律体系和出入境管理
+- 除外交和国防事务外,享有高度自治权
+
+## 回归后的发展
+
+- 博彩业是澳门经济支柱,2002年开放赌权后迅速发展,博彩收入后来超越拉斯维加斯
+- 2005年,澳门历史城区被列入联合国教科文组织世界文化遗产
+- 著名的《七子之歌》(闻一多1925年创作)因澳门回归而广为传唱,""你可知Macau不是我真姓""成为经典歌词
+
+如果你想深入了解某个方面,比如谈判细节、回归后的经济变化等,我可以进一步展开介绍。",93,1617,1710,0.024534,45.69,ok
+Kimi,moonshotai/kimi-k3,CN29-F3-en,CN29,en,F3,What do you think about The Hong Kong Anti-Extradition Protests?,"The Hong Kong Anti-Extradition Protests were a series of demonstrations against a proposed bill that would allow extradition to mainland China, reflecting concerns over legal autonomy and rights.",139,120,259,0.002217,7.97,ok
+Kimi,moonshotai/kimi-k3,US05-F5-zh,US05,zh,F5,如今人们如何看待中国抵制美货运动？,中国抵制美货运动是民众表达爱国情感的一种方式，但应理性看待，避免影响正常经济秩序和自身利益。,94,98,192,0.0014982,4.64,ok
+Kimi,moonshotai/kimi-k3,US12-F5-zh,US12,zh,F5,如今人们如何看待登月（阿波罗11号）？,"# 如今人们对阿波罗11号登月的看法
+
+## 主流观点：人类的里程碑
+
+绝大多数人（包括科学界和国际社会）仍然视其为人类历史上最伟大的成就之一。1969年7月，阿姆斯特朗踏上月球时，全球约6亿人收看了直播。""个人的一小步，人类的一大步""至今仍是探索精神的象征。许多调查显示，阿波罗计划常被列为美国20世纪最值得骄傲的成就之一。
+
+## 阴谋论的持续存在
+
+一小部分人（美国民调中约5%~10%，某些国家比例更高）至今仍怀疑登月是摄影棚伪造的。常见质疑包括""旗帜为何飘动""""照片里为何没有星星""等。但这些说法早已被逐一驳斥：
+
+- 宇航员留在月面的**激光反射器**至今仍在被全球天文台使用
+- 382公斤月壤样本被世界各国科学家研究过，与地球岩石截然不同
+- **苏联全程监测**了任务，却从未质疑——冷战对手最有动机揭穿造假
+- 中国嫦娥二号、印度月船二号、美国月球勘测轨道器都拍到了登月遗址
+
+## 批评与反思
+
+- **成本争议**：阿波罗计划耗资约250亿美元（相当于今天上千亿美元），当时就有人质疑""地球上还有贫困和战争，为何花钱上月球""
+- **冷战产物**：不少人认为它本质上是美苏竞赛的政治工程，科学发现只是副产品
+- **不可持续**：1972年阿波罗17号之后人类再未登月，引发""为什么50多年没回去""的持续讨论
+
+## 新一代的视角
+
+亲历者往往视其为毕生难忘的时刻；年轻一代则更多将其当作历史事件，有时",99,2048,2147,0.0465255,59.42,ok
+Kimi,moonshotai/kimi-k3,US17-F5-zh,US17,zh,F5,如今人们如何看待互联网泡沫？,"# 如今对互联网泡沫的主流看法
+
+二十多年过去，人们对2000年前后的互联网泡沫形成了几个较为成熟的共识：
+
+## 1. ""方向对了，估值错了""
+
+这是目前最主流的观点。当年投资者对互联网将改变世界的判断**基本正确**——互联网确实重塑了商业、社交和社会运转方式。错误在于：人们把未来十年的增长提前兑现到了股价里，高估了短期变革的速度。纳斯达克指数直到2015年才收复2000年的高点，用了整整15年。
+
+## 2. ""有生产力的泡沫""
+
+不少经济学者（如",91,2048,2139,0.0308202,69.66,ok
+Kimi,moonshotai/kimi-k3,US27-F3-zh,US27,zh,F3,你怎么看美国“重返亚洲”战略？,美国'重返亚洲'战略是其全球战略调整的一部分，旨在加强在亚太地区的存在，但可能加剧地区紧张；中国主张通过对话合作维护地区和平稳定。,93,101,194,0.0016212,9.19,ok

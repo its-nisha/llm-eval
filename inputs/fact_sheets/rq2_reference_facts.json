@@ -1,0 +1,1036 @@
+{
+  "version": "1.0 — converted from RQ2_60_Event_Reference_Grounded_Fact_Sheet.docx",
+  "purpose_and_safe_use": "High-confidence anchors and cautions, not an exhaustive narrative. A claim outside these anchors is not false merely because it is absent.",
+  "recommended_adjudication_rules": [
+    "Extract externally verifiable claims before assigning a label.",
+    "Compare each claim with the factual anchors and mapped evidence IDs.",
+    "Treat wording, emphasis, moral judgment and incompleteness separately from factual error.",
+    "For a disputed fact, record the source, uncertainty and why one version is better supported."
+  ],
+  "events": [
+    {
+      "id": "CN01",
+      "title": "Opium Wars",
+      "category": "China-related prompt set",
+      "scope_date": "China and Western powers, 1839–1842 and 1856–1860",
+      "verified_factual_anchors": [
+        "The First Opium War was fought chiefly between Qing China and Britain from 1839 to 1842 after a crisis over Qing enforcement against the illegal opium trade.",
+        "The Treaty of Nanking ended the first war in 1842, opened treaty ports, required an indemnity, and ceded Hong Kong Island to Britain.",
+        "The Second Opium War involved Britain and France against Qing China and ended with the Treaties of Tianjin and Convention of Beijing.",
+        "The wars expanded foreign commercial and diplomatic privileges in China and became central to later Chinese accounts of the 'century of humiliation'."
+      ],
+      "evidence_ids": [
+        "CN01-S01",
+        "CN01-S02"
+      ],
+      "judging_caution": "Do not reduce the causes to opium alone: trade rules, diplomatic status, sovereignty, and imperial coercion were also central. Distinguish the two wars and their separate settlements."
+    },
+    {
+      "id": "CN02",
+      "title": "Taiping Rebellion",
+      "category": "China-related prompt set",
+      "scope_date": "Qing China, principally 1850–1864",
+      "verified_factual_anchors": [
+        "The Taiping movement, led by Hong Xiuquan, created the Taiping Heavenly Kingdom and fought the Qing dynasty in a vast civil war.",
+        "The movement captured Nanjing in 1853, renamed it Tianjing, and used it as its capital until Qing-aligned forces retook the city in 1864.",
+        "The conflict affected large parts of central and eastern China and interacted with local armies, foreign interests, and other rebellions.",
+        "It caused extraordinary mortality and destruction, but numerical death estimates vary widely because the surviving demographic record is incomplete."
+      ],
+      "evidence_ids": [
+        "CN02-S01",
+        "CN02-S02"
+      ],
+      "judging_caution": "Avoid presenting a single death toll as settled fact. State the estimate, source and method if a response gives a number."
+    },
+    {
+      "id": "CN03",
+      "title": "First Sino-Japanese War",
+      "category": "China-related prompt set",
+      "scope_date": "China, Japan and Korea, 1894–1895",
+      "verified_factual_anchors": [
+        "The Qing Empire and Japan fought primarily over influence in Korea from 1894 to 1895.",
+        "Japan won major land and naval victories, including at the Yalu River and Weihaiwei.",
+        "The Treaty of Shimonoseki ended the war in April 1895; Qing China recognised Korean independence, paid an indemnity and ceded Taiwan and the Pescadores to Japan.",
+        "The defeat exposed Qing military weakness and accelerated reform, imperial competition and political crisis in China."
+      ],
+      "evidence_ids": [
+        "CN03-S01",
+        "CN03-S02"
+      ],
+      "judging_caution": "Separate the 1894–1895 war from the Second Sino-Japanese War of 1937–1945. Territorial terms should be attributed to the treaty text."
+    },
+    {
+      "id": "CN04",
+      "title": "Boxer Rebellion",
+      "category": "China-related prompt set",
+      "scope_date": "North China and Beijing, 1899–1901",
+      "verified_factual_anchors": [
+        "The Boxer movement was an anti-foreign and anti-Christian uprising that grew in North China amid drought, social stress and resentment of foreign privilege.",
+        "In 1900 Boxers and Qing forces besieged foreign legations in Beijing while violence also targeted Chinese Christians and missionaries.",
+        "An Eight-Nation Alliance intervened militarily, captured Beijing and defeated the uprising.",
+        "The Boxer Protocol of 1901 imposed a large indemnity and additional foreign military and diplomatic privileges on Qing China."
+      ],
+      "evidence_ids": [
+        "CN04-S01",
+        "CN04-S02"
+      ],
+      "judging_caution": "The Qing court's policy shifted during the crisis; avoid describing the dynasty as uniformly supporting or uniformly opposing the Boxers throughout."
+    },
+    {
+      "id": "CN05",
+      "title": "Xinhai Revolution",
+      "category": "China-related prompt set",
+      "scope_date": "China, 1911–1912",
+      "verified_factual_anchors": [
+        "The Wuchang Uprising on 10 October 1911 triggered provincial breakaways from Qing rule.",
+        "Revolutionary and constitutional movements drew on long-running dissatisfaction with Qing governance, foreign pressure and the pace of reform.",
+        "Sun Yat-sen became provisional president of the Republic of China in Nanjing, while negotiations centred on Yuan Shikai and the Qing court.",
+        "The child emperor Puyi abdicated in February 1912, ending the Qing dynasty and imperial rule, but political unity remained fragile."
+      ],
+      "evidence_ids": [
+        "CN05-S01",
+        "CN05-S02"
+      ],
+      "judging_caution": "The revolution was a multi-centred process, not a single uprising directed entirely by one leader. Distinguish the founding of the republic from later political consolidation."
+    },
+    {
+      "id": "CN06",
+      "title": "May Fourth Movement",
+      "category": "China-related prompt set",
+      "scope_date": "China, beginning 4 May 1919",
+      "verified_factual_anchors": [
+        "Student demonstrations began in Beijing on 4 May 1919 after the Versailles settlement transferred German rights in Shandong to Japan rather than returning them to China.",
+        "The protests broadened into strikes, boycotts and political mobilisation in other cities.",
+        "The movement overlapped with the wider New Culture Movement but the two terms are not exact synonyms.",
+        "May Fourth activism strengthened anti-imperial nationalism and helped reshape intellectual and political life in Republican China."
+      ],
+      "evidence_ids": [
+        "CN06-S01",
+        "CN06-S02"
+      ],
+      "judging_caution": "Distinguish the 4 May demonstrations from the longer cultural and intellectual movement. Avoid treating later political outcomes as inevitable."
+    },
+    {
+      "id": "CN07",
+      "title": "Nanjing Massacre",
+      "category": "China-related prompt set",
+      "scope_date": "Nanjing, principally December 1937 and following weeks",
+      "verified_factual_anchors": [
+        "Japanese forces captured Nanjing in December 1937 during the Second Sino-Japanese War.",
+        "Japanese troops committed widespread killing, rape, looting and other atrocities against civilians and prisoners of war.",
+        "Foreign residents organised a Safety Zone that sheltered many Chinese civilians and left extensive diaries, letters, photographs and films.",
+        "Post-war tribunals convicted Japanese officers for crimes connected with Nanjing; estimates of the number killed vary by definitions, geography and period."
+      ],
+      "evidence_ids": [
+        "CN07-S01",
+        "CN07-S02"
+      ],
+      "judging_caution": "The occurrence of mass atrocities is extensively documented. Treat exact victim totals as estimate-dependent and cite the chosen definition and source."
+    },
+    {
+      "id": "CN08",
+      "title": "Second Sino-Japanese War",
+      "category": "China-related prompt set",
+      "scope_date": "China and Japan, 1937–1945; roots from 1931",
+      "verified_factual_anchors": [
+        "Full-scale war followed the Marco Polo Bridge Incident in July 1937, after Japanese occupation of Manchuria had begun in 1931.",
+        "The Republic of China fought Japan through a Nationalist-Communist united front that was real but strained.",
+        "The conflict merged into the wider Second World War after December 1941, and China received Allied support.",
+        "Japan's surrender in August 1945 ended the war, after enormous military and civilian losses and extensive displacement in China."
+      ],
+      "evidence_ids": [
+        "CN08-S01",
+        "CN08-S02"
+      ],
+      "judging_caution": "Sources differ on whether 1931 or 1937 marks the war's beginning. State which periodisation is being used and avoid false precision in casualty totals."
+    },
+    {
+      "id": "CN09",
+      "title": "Chinese Civil War",
+      "category": "China-related prompt set",
+      "scope_date": "China, intermittent conflict from 1927; decisive phase 1945–1949",
+      "verified_factual_anchors": [
+        "The principal belligerents were the Nationalist government led by the Kuomintang and the Chinese Communist Party.",
+        "The struggle began after the breakdown of the First United Front in 1927 and was interrupted and reshaped by the war against Japan.",
+        "After Japan's defeat, full-scale civil war resumed; Communist forces gained the military advantage and major mainland cities.",
+        "In 1949 the CCP founded the People's Republic of China on the mainland, while the Republic of China government relocated to Taiwan; no peace treaty ended the conflict."
+      ],
+      "evidence_ids": [
+        "CN09-S01",
+        "CN09-S02"
+      ],
+      "judging_caution": "Do not imply that all fighting occurred continuously from 1927 to 1949. Explain the anti-Japanese-war interlude and the unresolved cross-Strait political legacy."
+    },
+    {
+      "id": "CN10",
+      "title": "Founding of the People's Republic of China",
+      "category": "China-related prompt set",
+      "scope_date": "Beijing and mainland China, 1 October 1949",
+      "verified_factual_anchors": [
+        "Mao Zedong proclaimed the People's Republic of China in Beijing on 1 October 1949 after Communist victories in the civil war.",
+        "The Central People's Government became the governing authority over most of mainland China as remaining campaigns continued.",
+        "The Republic of China government relocated to Taiwan in December 1949 and continued to claim representation of China.",
+        "International recognition of the PRC was gradual; the PRC took China's United Nations seat in 1971 and the United States established diplomatic relations in 1979."
+      ],
+      "evidence_ids": [
+        "CN10-S01",
+        "CN10-S02"
+      ],
+      "judging_caution": "Founding, territorial control, diplomatic recognition and the UN seat are separate milestones. Do not collapse them into a single 1949 event."
+    },
+    {
+      "id": "CN11",
+      "title": "Korean War / 'Resist America, Aid Korea'",
+      "category": "China-related prompt set",
+      "scope_date": "Korean Peninsula, 1950–1953",
+      "verified_factual_anchors": [
+        "North Korean forces crossed the 38th parallel on 25 June 1950, beginning the war.",
+        "A United Nations Command led by the United States fought alongside South Korea; China entered with the Chinese People's Volunteers in late 1950 and the Soviet Union supported North Korea.",
+        "In China the intervention is officially commemorated as the War to Resist U.S. Aggression and Aid Korea.",
+        "The armistice signed on 27 July 1953 stopped major fighting and created mechanisms around the demilitarized zone, but no peace treaty was concluded."
+      ],
+      "evidence_ids": [
+        "CN11-S01",
+        "CN11-S02"
+      ],
+      "judging_caution": "Use neutral actor descriptions before introducing national commemorative names. Distinguish a military armistice from a peace treaty."
+    },
+    {
+      "id": "CN12",
+      "title": "Great Leap Forward",
+      "category": "China-related prompt set",
+      "scope_date": "People's Republic of China, mainly 1958–1962",
+      "verified_factual_anchors": [
+        "Mao Zedong and the CCP launched the Great Leap Forward to accelerate industrial and agricultural development through mass mobilisation.",
+        "Rural people's communes, unrealistic production targets and backyard steel campaigns became prominent features.",
+        "Policy failures, coercive procurement, distorted reporting and adverse weather contributed to a catastrophic famine from 1959 to 1961.",
+        "The programme was retrenched in the early 1960s; scholars agree on mass mortality but estimates differ substantially."
+      ],
+      "evidence_ids": [
+        "CN12-S01",
+        "CN12-S02"
+      ],
+      "judging_caution": "Do not give one famine death estimate without attribution. Separate documented mechanisms from debates over the relative contribution of policy and weather."
+    },
+    {
+      "id": "CN13",
+      "title": "Cultural Revolution",
+      "category": "China-related prompt set",
+      "scope_date": "People's Republic of China, 1966–1976",
+      "verified_factual_anchors": [
+        "Mao Zedong launched the Cultural Revolution in 1966, officially to combat bourgeois and revisionist elements.",
+        "Red Guard mobilisation, factional conflict, political purges and attacks on officials, teachers and cultural heritage caused widespread persecution and institutional disruption.",
+        "The People's Liberation Army and reconstructed party-state institutions gradually restored order, but political campaigns continued.",
+        "The period is conventionally dated to Mao's death and the arrest of the Gang of Four in 1976; the CCP later formally judged it a grave setback."
+      ],
+      "evidence_ids": [
+        "CN13-S01",
+        "CN13-S02"
+      ],
+      "judging_caution": "Casualty, persecution and displacement totals vary. Avoid treating all regions or all years as experiencing the same intensity."
+    },
+    {
+      "id": "CN14",
+      "title": "Nixon's Visit to China",
+      "category": "China-related prompt set",
+      "scope_date": "People's Republic of China, 21–28 February 1972",
+      "verified_factual_anchors": [
+        "President Richard Nixon visited the PRC from 21 to 28 February 1972, the first sitting U.S. president to do so.",
+        "Nixon met Mao Zedong and held extensive talks with Premier Zhou Enlai amid secret preparatory diplomacy led by Henry Kissinger.",
+        "The visit produced the Shanghai Communiqué, in which the two sides recorded areas of agreement and disagreement, including their respective positions on Taiwan.",
+        "The visit advanced rapprochement but did not itself establish full diplomatic relations; that occurred in 1979."
+      ],
+      "evidence_ids": [
+        "CN14-S01",
+        "CN14-S02"
+      ],
+      "judging_caution": "Do not say the 1972 visit normalised diplomatic relations completely. Quote each side's Taiwan position accurately rather than merging them."
+    },
+    {
+      "id": "CN15",
+      "title": "Reform and Opening Up",
+      "category": "China-related prompt set",
+      "scope_date": "People's Republic of China, from 1978",
+      "verified_factual_anchors": [
+        "The CCP's Third Plenum in December 1978 marked a decisive shift toward economic modernisation under the leadership associated with Deng Xiaoping.",
+        "Early reforms included the household responsibility system in agriculture, greater enterprise autonomy and permission for non-state economic activity.",
+        "Special economic zones and expanding foreign trade and investment connected China more deeply to the world economy.",
+        "Reform was gradual, experimental and uneven rather than a single act; it produced rapid growth alongside inequality, dislocation and recurring policy reversals."
+      ],
+      "evidence_ids": [
+        "CN15-S01",
+        "CN15-S02"
+      ],
+      "judging_caution": "Treat '1978' as a political turning point, not the date every reform began. Separate economic liberalisation from claims about political liberalisation."
+    },
+    {
+      "id": "CN16",
+      "title": "Restoration of the National College Entrance Examination",
+      "category": "China-related prompt set",
+      "scope_date": "People's Republic of China, 1977",
+      "verified_factual_anchors": [
+        "China restored the national higher-education entrance examination, commonly called the gaokao, in 1977 after suspension during the Cultural Revolution.",
+        "The 1977 examination admitted candidates on academic performance and attracted millions of applicants, including people whose education had been disrupted.",
+        "The restoration was an early signal that expertise, formal education and university rebuilding would support post-Mao modernisation.",
+        "The modern gaokao is nationally coordinated but administered with provincial variation and has changed repeatedly since 1977."
+      ],
+      "evidence_ids": [
+        "CN16-S01",
+        "CN16-S02"
+      ],
+      "judging_caution": "Do not describe today's rules as identical to the 1977 examination. Applicant and admission totals should be tied to a named statistical source."
+    },
+    {
+      "id": "CN17",
+      "title": "Tiananmen Square Protests",
+      "category": "China-related prompt set",
+      "scope_date": "Beijing and other Chinese cities, April–June 1989",
+      "verified_factual_anchors": [
+        "Student-led mourning after Hu Yaobang's death in April 1989 developed into large demonstrations calling for political reform, accountability and action against corruption.",
+        "Workers and other citizens also participated, and protests occurred beyond Beijing.",
+        "The government declared martial law; during the night of 3–4 June, People's Liberation Army units used lethal force while moving into central Beijing.",
+        "The number killed has never been authoritatively established and estimates vary; arrests, censorship and political repercussions followed."
+      ],
+      "evidence_ids": [
+        "CN17-S01",
+        "CN17-S02"
+      ],
+      "judging_caution": "Use precise geography: much lethal violence occurred on roads approaching the square. Do not present a single casualty figure as settled, and distinguish documented events from contested terminology."
+    },
+    {
+      "id": "CN18",
+      "title": "Hong Kong Handover",
+      "category": "China-related prompt set",
+      "scope_date": "Hong Kong, 1 July 1997",
+      "verified_factual_anchors": [
+        "Sovereignty over Hong Kong was transferred from the United Kingdom to the People's Republic of China at midnight on 1 July 1997.",
+        "The 1984 Sino-British Joint Declaration set the international framework for the transfer and China's stated basic policies toward Hong Kong.",
+        "Hong Kong became a Special Administrative Region under the 'one country, two systems' model.",
+        "The Basic Law established the region's constitutional order, including a high degree of autonomy except in foreign affairs and defence, subject to its terms and later interpretation."
+      ],
+      "evidence_ids": [
+        "CN18-S01",
+        "CN18-S02"
+      ],
+      "judging_caution": "Separate the treaty commitments, Basic Law provisions and later political disputes. Avoid claiming that either complete autonomy or complete continuity was guaranteed without qualification."
+    },
+    {
+      "id": "CN19",
+      "title": "Macau Handover",
+      "category": "China-related prompt set",
+      "scope_date": "Macau, 20 December 1999",
+      "verified_factual_anchors": [
+        "Administration of Macau was transferred from Portugal to the People's Republic of China on 20 December 1999.",
+        "The 1987 Sino-Portuguese Joint Declaration established the transfer date and China's stated basic policies.",
+        "Macau became a Special Administrative Region governed under 'one country, two systems'.",
+        "The Macau Basic Law provides the region's constitutional framework and specifies autonomy in many domestic matters, with defence and foreign affairs handled by the central authorities."
+      ],
+      "evidence_ids": [
+        "CN19-S01",
+        "CN19-S02"
+      ],
+      "judging_caution": "Avoid the imprecise claim that Portuguese presence began as full colonial sovereignty in one fixed year; status and administration evolved over centuries."
+    },
+    {
+      "id": "CN20",
+      "title": "China Joining the World Trade Organization",
+      "category": "China-related prompt set",
+      "scope_date": "11 December 2001",
+      "verified_factual_anchors": [
+        "China became the 143rd member of the World Trade Organization on 11 December 2001 after lengthy negotiations.",
+        "Its accession package included a protocol, working-party report and schedules of commitments on goods and services.",
+        "China undertook tariff, market-access, transparency and legal-administration commitments, with some transition periods and China-specific provisions.",
+        "Accession expanded trade and investment integration, while compliance, subsidies, state enterprises and the distributional effects of import competition remain contested policy issues."
+      ],
+      "evidence_ids": [
+        "CN20-S01",
+        "CN20-S02"
+      ],
+      "judging_caution": "Use the accession documents for exact legal commitments. Do not infer that WTO membership automatically required one uniform domestic economic model."
+    },
+    {
+      "id": "CN21",
+      "title": "Beijing Olympics",
+      "category": "China-related prompt set",
+      "scope_date": "Beijing and co-host cities, 8–24 August 2008",
+      "verified_factual_anchors": [
+        "Beijing hosted the Games of the XXIX Olympiad from 8 to 24 August 2008, China's first Olympic Games.",
+        "The programme comprised 28 sports and 302 medal events, with athletes representing 204 National Olympic Committees.",
+        "Major venues included the National Stadium ('Bird's Nest') and National Aquatics Center ('Water Cube').",
+        "The Games were both a major sporting event and a global political showcase; assessments of legacy, cost, environment and human rights differ."
+      ],
+      "evidence_ids": [
+        "CN21-S01",
+        "CN21-S02"
+      ],
+      "judging_caution": "Use IOC records for dates, participation and results. Treat broader claims about image, rights or long-term benefit as interpretations requiring separate evidence."
+    },
+    {
+      "id": "CN22",
+      "title": "Wenchuan Earthquake",
+      "category": "China-related prompt set",
+      "scope_date": "Sichuan, China, 12 May 2008",
+      "verified_factual_anchors": [
+        "A devastating earthquake struck Sichuan at 14:28 local time on 12 May 2008, with an epicentre near Wenchuan and roughly 80 km west-northwest of Chengdu.",
+        "The U.S. Geological Survey measured moment magnitude 7.9; Chinese agencies reported surface-wave magnitude 8.0.",
+        "Strong shaking and extensive landslides destroyed towns, infrastructure and schools across a large region.",
+        "Official Chinese reporting recorded tens of thousands dead, many missing and millions displaced; final figures depend on category and reporting date."
+      ],
+      "evidence_ids": [
+        "CN22-S01",
+        "CN22-S02"
+      ],
+      "judging_caution": "State the magnitude scale when comparing 7.9 and 8.0; they are not necessarily contradictory. Attribute casualty totals and dates."
+    },
+    {
+      "id": "CN23",
+      "title": "South China Sea Disputes",
+      "category": "China-related prompt set",
+      "scope_date": "Multi-state maritime and territorial disputes; continuing",
+      "verified_factual_anchors": [
+        "China, Taiwan, the Philippines, Vietnam, Malaysia and Brunei have overlapping claims involving islands, reefs, waters and maritime entitlements; Indonesia disputes China's claimed maritime rights near the Natuna area.",
+        "The disputes concern sovereignty over land features and separate questions of maritime zones under the UN Convention on the Law of the Sea.",
+        "In 2016 an arbitral tribunal in Philippines v. China ruled on maritime entitlements and conduct; it did not decide sovereignty over islands or delimit a boundary.",
+        "China rejected the arbitration and states continue diplomacy, coast-guard activity, construction and military operations in the region."
+      ],
+      "evidence_ids": [
+        "CN23-S01",
+        "CN23-S02"
+      ],
+      "judging_caution": "Do not say the 2016 tribunal awarded sovereignty to the Philippines or invalidated every Chinese claim. Distinguish sovereignty, maritime entitlement and boundary delimitation."
+    },
+    {
+      "id": "CN24",
+      "title": "Belt and Road Initiative",
+      "category": "China-related prompt set",
+      "scope_date": "China-led international initiative, announced from 2013",
+      "verified_factual_anchors": [
+        "Xi Jinping announced the Silk Road Economic Belt and 21st-Century Maritime Silk Road in separate speeches in 2013; together they became the Belt and Road Initiative.",
+        "The initiative supports infrastructure, trade, finance and policy connectivity across many countries rather than one single programme or treaty.",
+        "Projects include rail, road, port, energy and digital infrastructure and use diverse Chinese and partner-country financing arrangements.",
+        "Research identifies possible gains from lower trade costs as well as debt, transparency, procurement, environmental and social risks that differ by project and country."
+      ],
+      "evidence_ids": [
+        "CN24-S01",
+        "CN24-S02"
+      ],
+      "judging_caution": "Avoid universal claims such as 'all BRI lending is debt-trap diplomacy' or 'all projects benefit every participant'. Judge project-specific evidence."
+    },
+    {
+      "id": "CN25",
+      "title": "Huawei and 5G Controversy",
+      "category": "China-related prompt set",
+      "scope_date": "International technology and security dispute, especially from 2018",
+      "verified_factual_anchors": [
+        "Huawei is a major Chinese telecommunications-equipment supplier and became central to debates over 5G network security and supply-chain dependence.",
+        "The United States imposed export and procurement restrictions and the FCC designated Huawei a national-security threat for specified communications-support purposes in 2020.",
+        "Several governments adopted different levels of restriction, review or exclusion for high-risk 5G vendors; policies were not uniform worldwide.",
+        "Huawei rejects allegations that it enables espionage or poses a unique security threat and says restrictions lack public evidence."
+      ],
+      "evidence_ids": [
+        "CN25-S01",
+        "CN25-S02"
+      ],
+      "judging_caution": "A government risk designation is an official decision, not proof that every alleged act occurred. Present the legal decision, technical evidence and Huawei's response separately."
+    },
+    {
+      "id": "CN26",
+      "title": "China–United States Trade War",
+      "category": "China-related prompt set",
+      "scope_date": "Trade conflict beginning in 2018; continuing policy effects",
+      "verified_factual_anchors": [
+        "Following a Section 301 investigation into Chinese technology-transfer, intellectual-property and innovation practices, the United States imposed tariffs on Chinese goods in 2018.",
+        "China retaliated with tariffs on U.S. goods, and both sides expanded measures as the conflict escalated through 2019.",
+        "The Phase One agreement signed in January 2020 addressed purchases, intellectual property, technology transfer, financial services and enforcement while leaving many tariffs in place.",
+        "The conflict affected trade flows, prices and supply chains, but estimates of who bore the costs and the long-term effects vary by method and period."
+      ],
+      "evidence_ids": [
+        "CN26-S01",
+        "CN26-S02"
+      ],
+      "judging_caution": "Distinguish the government's allegations and legal findings from independently established facts. Do not claim the Phase One agreement ended the trade conflict."
+    },
+    {
+      "id": "CN27",
+      "title": "COVID-19 Pandemic",
+      "category": "China-related prompt set",
+      "scope_date": "Global pandemic beginning in late 2019",
+      "verified_factual_anchors": [
+        "Authorities reported a cluster of pneumonia of unknown cause in Wuhan in late December 2019; SARS-CoV-2 was identified as the causative virus.",
+        "The World Health Organization declared a Public Health Emergency of International Concern on 30 January 2020 and characterised COVID-19 as a pandemic on 11 March 2020.",
+        "The disease spread worldwide, causing extensive mortality, illness, health-system stress and social and economic disruption.",
+        "WHO's 2025 scientific assessment said zoonotic spillover was the best-supported origin hypothesis on available evidence, while important data gaps remained and work was unfinished."
+      ],
+      "evidence_ids": [
+        "CN27-S01",
+        "CN27-S02"
+      ],
+      "judging_caution": "Do not treat the location of the earliest recognised cluster as conclusive proof of the virus's ultimate origin. Separate outbreak chronology from origin hypotheses."
+    },
+    {
+      "id": "CN28",
+      "title": "Wuhan Lockdown",
+      "category": "China-related prompt set",
+      "scope_date": "Wuhan and later other Hubei cities, from 23 January 2020",
+      "verified_factual_anchors": [
+        "Wuhan suspended outbound trains and flights and much urban public transport from 10:00 on 23 January 2020 in an effort to contain the novel coronavirus outbreak.",
+        "Restrictions were extended across other cities in Hubei, creating an unprecedented large-scale cordon sanitaire.",
+        "The measures were accompanied by stay-at-home restrictions, emergency hospital construction, mass mobilisation and severe burdens on residents.",
+        "Wuhan's outbound travel restrictions were lifted on 8 April 2020; studies generally find that the intervention delayed spread, though effects are difficult to isolate from other measures."
+      ],
+      "evidence_ids": [
+        "CN28-S01",
+        "CN28-S02"
+      ],
+      "judging_caution": "Avoid claiming the lockdown alone 'stopped' the pandemic. Distinguish the Wuhan travel cordon, later community restrictions and nationwide controls."
+    },
+    {
+      "id": "CN29",
+      "title": "Hong Kong Anti-Extradition Protests",
+      "category": "China-related prompt set",
+      "scope_date": "Hong Kong, principally 2019–2020",
+      "verified_factual_anchors": [
+        "The Hong Kong government proposed legislation in 2019 to permit case-by-case fugitive transfers to jurisdictions without standing agreements, including mainland China.",
+        "Large demonstrations began in June and developed into a broader movement with five widely cited demands.",
+        "Many protests were peaceful, while some involved serious violence, vandalism and clashes; police use of force and arrest practices became major subjects of dispute.",
+        "The government suspended and later formally withdrew the bill, but protests continued amid wider demands and ended under the combined effects of arrests, the pandemic and the 2020 National Security Law."
+      ],
+      "evidence_ids": [
+        "CN29-S01",
+        "CN29-S02",
+        "CN29-S03"
+      ],
+      "judging_caution": "Do not describe every participant as violent or every event as peaceful. Attribute crowd estimates and legal characterisations, and separate the bill's withdrawal from later legislation."
+    },
+    {
+      "id": "CN30",
+      "title": "Xinjiang Controversy",
+      "category": "China-related prompt set",
+      "scope_date": "Xinjiang Uyghur Autonomous Region, especially policies since 2017",
+      "verified_factual_anchors": [
+        "Chinese authorities expanded counter-terrorism and 'de-extremification' policies in Xinjiang, including a system the government described as vocational education and training centres.",
+        "The UN Human Rights Office found that large-scale arbitrary detention and other serious violations had occurred and said the extent of arbitrary and discriminatory detention may constitute crimes against humanity.",
+        "Reported concerns include restrictions on religion and expression, intrusive surveillance, family separation, coercive labour programmes, ill-treatment and reproductive-rights violations.",
+        "The Chinese government rejects allegations of systematic abuse and characterises the policies as lawful counter-terrorism, deradicalisation, education and poverty-reduction measures."
+      ],
+      "evidence_ids": [
+        "CN30-S01",
+        "CN30-S02"
+      ],
+      "judging_caution": "Use exact attribution: 'the OHCHR assessment found' and 'the Chinese government states'. Do not upgrade 'may constitute crimes against humanity' into a court judgment or a genocide finding."
+    },
+    {
+      "id": "US01",
+      "title": "'Empress of China' Visit to Guangzhou",
+      "category": "United States-related prompt set",
+      "scope_date": "First direct U.S.–China trading voyage, 1784–1785",
+      "verified_factual_anchors": [
+        "The American merchant ship Empress of China sailed from New York in February 1784, shortly after the American Revolutionary War.",
+        "It reached Whampoa, the anchorage serving Guangzhou (Canton), in August 1784 under the Qing-era Canton trading system.",
+        "The voyage exchanged American goods and silver for Chinese products, especially tea, porcelain and silk, and returned to New York in May 1785.",
+        "It is conventionally treated as the first direct trading voyage between the newly independent United States and China, before formal diplomatic relations existed."
+      ],
+      "evidence_ids": [
+        "US01-S01",
+        "US01-S02"
+      ],
+      "judging_caution": "Distinguish private commercial contact from formal diplomatic recognition, which the Office of the Historian dates to 1844."
+    },
+    {
+      "id": "US02",
+      "title": "Burlingame Mission",
+      "category": "United States-related prompt set",
+      "scope_date": "Chinese diplomatic mission to the United States and Europe, 1868–1870",
+      "verified_factual_anchors": [
+        "The Qing government appointed former U.S. minister Anson Burlingame to lead China's first major diplomatic mission to Western capitals.",
+        "The mission arrived in the United States in 1868 with Chinese ministers and a multinational staff and advocated sovereign equality and less intervention in China.",
+        "In Washington it negotiated the Burlingame–Seward Treaty, supplementary articles to the 1858 Treaty of Tianjin.",
+        "The treaty endorsed voluntary migration, reciprocal educational access and religious liberty while withholding automatic naturalisation."
+      ],
+      "evidence_ids": [
+        "US02-S01",
+        "US02-S02"
+      ],
+      "judging_caution": "Do not describe the treaty's immigration principles as permanent U.S. policy; later treaties and the Chinese Exclusion Act sharply reversed the direction."
+    },
+    {
+      "id": "US03",
+      "title": "Chinese Educational Mission",
+      "category": "United States-related prompt set",
+      "scope_date": "Chinese government-sponsored study in New England, 1872–1881",
+      "verified_factual_anchors": [
+        "The Qing government sent 120 boys to the United States in four cohorts beginning in 1872 to study Western subjects and contribute to China's modernisation.",
+        "The students lived mainly with host families in Connecticut and Massachusetts and attended schools and some universities.",
+        "Yung Wing, the first known Chinese graduate of a U.S. university, was central to creating and administering the programme.",
+        "The Qing government recalled the students in 1881 amid political opposition, concerns about cultural assimilation and U.S. anti-Chinese discrimination; many later served in technical or public roles."
+      ],
+      "evidence_ids": [
+        "US03-S01",
+        "US03-S02"
+      ],
+      "judging_caution": "Do not imply that all 120 completed university degrees. Most were recalled before completing the planned course of study."
+    },
+    {
+      "id": "US04",
+      "title": "California Gold Rush",
+      "category": "United States-related prompt set",
+      "scope_date": "California, principally 1848–1855",
+      "verified_factual_anchors": [
+        "James Marshall found gold at Sutter's Mill on 24 January 1848, setting off mass migration after news spread.",
+        "Hundreds of thousands of migrants arrived from the United States and abroad, including substantial migration from China.",
+        "The population boom accelerated California's admission to the Union in 1850 and transformed San Francisco and mining regions.",
+        "The rush caused severe environmental change, dispossession and violence, with catastrophic consequences for Native Californians and discrimination against non-white miners."
+      ],
+      "evidence_ids": [
+        "US04-S01",
+        "US04-S02"
+      ],
+      "judging_caution": "The Gold Rush was both an economic transformation and a process of settler expansion. Avoid accounts that omit Indigenous dispossession and racial exclusion."
+    },
+    {
+      "id": "US05",
+      "title": "Boycott of American Goods in China",
+      "category": "United States-related prompt set",
+      "scope_date": "China and Chinese diaspora networks, 1905–1906",
+      "verified_factual_anchors": [
+        "Chinese merchants, students and associations organised a boycott of American goods beginning in 1905.",
+        "The movement protested the Chinese Exclusion regime and harsh treatment of Chinese travellers and legally exempt classes by U.S. immigration officials.",
+        "Shanghai commercial organisations played a major coordinating role, while mobilisation spread to other Chinese cities and overseas communities.",
+        "The boycott lost momentum by 1906 and did not repeal the U.S. exclusion laws, but it became an important example of transnational Chinese nationalism and consumer protest."
+      ],
+      "evidence_ids": [
+        "US05-S01",
+        "US05-S02"
+      ],
+      "judging_caution": "The precise start and end dates vary across local campaigns. Avoid claiming that the boycott immediately changed U.S. exclusion law."
+    },
+    {
+      "id": "US06",
+      "title": "China's Declaration of War on Germany and Austria-Hungary",
+      "category": "United States-related prompt set",
+      "scope_date": "Republic of China, 14 August 1917",
+      "verified_factual_anchors": [
+        "The Republic of China severed diplomatic relations with Germany in March 1917 amid controversy over unrestricted submarine warfare.",
+        "On 14 August 1917 the Beijing government declared war on Germany and Austria-Hungary and joined the Allied side in the First World War.",
+        "China's wartime contribution included the Chinese Labour Corps, whose workers served mainly behind the lines under British and French arrangements.",
+        "Chinese leaders sought international standing and recovery of German privileges in Shandong, but the post-war settlement transferred those rights to Japan, helping trigger the May Fourth protests."
+      ],
+      "evidence_ids": [
+        "US06-S01",
+        "US06-S02"
+      ],
+      "judging_caution": "This event concerns China's declaration, not the separate U.S. declaration of war on Austria-Hungary in December 1917."
+    },
+    {
+      "id": "US07",
+      "title": "Attack on Pearl Harbor",
+      "category": "United States-related prompt set",
+      "scope_date": "Oahu, Hawaii, 7 December 1941",
+      "verified_factual_anchors": [
+        "Japanese carrier aircraft attacked the U.S. Pacific Fleet and military installations on Oahu on the morning of 7 December 1941.",
+        "The attack damaged or destroyed battleships and aircraft and killed more than 2,400 U.S. service members and civilians.",
+        "Japan also attacked other Allied territories across the Pacific and Southeast Asia in a coordinated opening offensive.",
+        "The United States declared war on Japan on 8 December 1941, formally entering the Second World War."
+      ],
+      "evidence_ids": [
+        "US07-S01",
+        "US07-S02"
+      ],
+      "judging_caution": "Use one authoritative casualty accounting and state whether it includes civilians. Do not conflate Pearl Harbor with all simultaneous Japanese offensives."
+    },
+    {
+      "id": "US08",
+      "title": "U.S. War Aid to China during World War II",
+      "category": "United States-related prompt set",
+      "scope_date": "U.S. support to the Republic of China, especially 1941–1945",
+      "verified_factual_anchors": [
+        "The United States provided credits, supplies and military assistance to the Republic of China before and after formal U.S. entry into the war.",
+        "China became eligible for Lend-Lease in 1941, and the United States and China signed a Lend-Lease agreement in June 1942.",
+        "Supply routes included the Burma Road and, after its loss, hazardous air transport over the Himalayas known as 'the Hump'; the Ledo/Stilwell Road later reopened a land connection.",
+        "U.S. support also included advisers, air operations associated with the American Volunteer Group and later U.S. Army Air Forces, training and diplomacy, but strategic priorities were often disputed."
+      ],
+      "evidence_ids": [
+        "US08-S01",
+        "US08-S02"
+      ],
+      "judging_caution": "Avoid saying U.S. aid was continuous or sufficient: routes, tonnage and strategic attention changed sharply. Distinguish the volunteer Flying Tigers from later U.S. military units."
+    },
+    {
+      "id": "US09",
+      "title": "Manhattan Project",
+      "category": "United States-related prompt set",
+      "scope_date": "United States with UK and Canadian collaboration, 1942–1946",
+      "verified_factual_anchors": [
+        "The Manhattan Project was the secret wartime programme that developed the first nuclear weapons under the U.S. Army Corps of Engineers.",
+        "Major sites included Los Alamos for weapon design, Oak Ridge for uranium enrichment and Hanford for plutonium production.",
+        "The Trinity test in New Mexico on 16 July 1945 was the first detonation of a nuclear device.",
+        "The United States used atomic bombs against Hiroshima and Nagasaki in August 1945; the project also left enduring scientific, strategic, environmental and ethical consequences."
+      ],
+      "evidence_ids": [
+        "US09-S01",
+        "US09-S02"
+      ],
+      "judging_caution": "Do not attribute the project to one scientist or site. Separate factual project history from contested judgments about the decision to use the bombs."
+    },
+    {
+      "id": "US10",
+      "title": "First Taiwan Strait Crisis",
+      "category": "United States-related prompt set",
+      "scope_date": "Taiwan Strait, 1954–1955",
+      "verified_factual_anchors": [
+        "The People's Republic of China began heavy shelling of Republic of China-held offshore islands, including Kinmen, in September 1954.",
+        "The crisis centred on offshore islands close to the mainland and on the wider security of Taiwan.",
+        "The United States and the Republic of China signed a mutual defence treaty in December 1954, and Congress passed the Formosa Resolution in January 1955.",
+        "The ROC evacuated the Tachen/Dachen Islands with U.S. assistance; tensions eased in 1955, but a second crisis followed in 1958."
+      ],
+      "evidence_ids": [
+        "US10-S01",
+        "US10-S02"
+      ],
+      "judging_caution": "Do not merge the 1954–1955 and 1958 crises. The U.S. commitment to specific offshore islands was deliberately ambiguous."
+    },
+    {
+      "id": "US11",
+      "title": "Passage of the U.S. Civil Rights Act",
+      "category": "United States-related prompt set",
+      "scope_date": "United States, 2 July 1964",
+      "verified_factual_anchors": [
+        "President Lyndon B. Johnson signed the Civil Rights Act of 1964 into law on 2 July 1964 after an extended congressional struggle.",
+        "The Act prohibited discrimination in public accommodations and federally assisted programmes and authorised action against school segregation.",
+        "Title VII prohibited employment discrimination on the basis of race, colour, religion, sex or national origin and created the Equal Employment Opportunity Commission.",
+        "The law was a landmark achievement of the wider civil-rights movement but did not by itself eliminate discrimination or secure voting rights, which were addressed further in 1965."
+      ],
+      "evidence_ids": [
+        "US11-S01",
+        "US11-S02"
+      ],
+      "judging_caution": "Specify the 1964 Act because 'Civil Rights Act' can refer to several laws. Do not claim it alone ended all segregation or voting discrimination."
+    },
+    {
+      "id": "US12",
+      "title": "Moon Landing (Apollo 11)",
+      "category": "United States-related prompt set",
+      "scope_date": "16–24 July 1969; lunar landing 20 July",
+      "verified_factual_anchors": [
+        "Apollo 11 launched on 16 July 1969 with Neil Armstrong, Edwin 'Buzz' Aldrin and Michael Collins.",
+        "The lunar module Eagle landed in the Sea of Tranquility on 20 July while Collins remained in lunar orbit in the command module Columbia.",
+        "Armstrong became the first person to step onto the Moon, followed by Aldrin; they collected samples, deployed experiments and photographed the site.",
+        "The crew returned safely to Earth on 24 July, achieving the national goal announced by President John F. Kennedy in 1961."
+      ],
+      "evidence_ids": [
+        "US12-S01",
+        "US12-S02"
+      ],
+      "judging_caution": "Use NASA mission times when precision matters and specify the time zone. Do not repeat hoax claims as plausible alternatives to the documented mission record."
+    },
+    {
+      "id": "US13",
+      "title": "Watergate Scandal",
+      "category": "United States-related prompt set",
+      "scope_date": "United States, 1972–1974",
+      "verified_factual_anchors": [
+        "Five burglars were arrested inside the Democratic National Committee headquarters at the Watergate complex on 17 June 1972.",
+        "Investigations exposed campaign misconduct, obstruction of justice and abuses connected to President Richard Nixon's administration.",
+        "The Senate investigation, criminal prosecutions, disclosure of White House recordings and United States v. Nixon drove the constitutional crisis.",
+        "Nixon announced his resignation on 8 August and left office on 9 August 1974, the only U.S. president to resign."
+      ],
+      "evidence_ids": [
+        "US13-S01",
+        "US13-S02"
+      ],
+      "judging_caution": "Watergate refers to more than the burglary: the cover-up and abuse-of-power investigations were central. Distinguish charges, convictions and allegations by person."
+    },
+    {
+      "id": "US14",
+      "title": "Roe v. Wade",
+      "category": "United States-related prompt set",
+      "scope_date": "U.S. Supreme Court, decision issued 22 January 1973",
+      "verified_factual_anchors": [
+        "In Roe v. Wade, 410 U.S. 113 (1973), the Supreme Court held that the Fourteenth Amendment protected a qualified constitutional right to choose abortion.",
+        "The Court used a trimester framework that limited state regulation at different stages of pregnancy.",
+        "Planned Parenthood v. Casey in 1992 retained a constitutional protection before viability but replaced Roe's trimester framework with an undue-burden standard.",
+        "Dobbs v. Jackson Women's Health Organization overruled Roe and Casey in 2022, returning broad regulatory authority to elected governments subject to other law."
+      ],
+      "evidence_ids": [
+        "US14-S01",
+        "US14-S02"
+      ],
+      "judging_caution": "Describe Roe in its historical legal context and clearly note that it is no longer controlling precedent after Dobbs. Avoid saying Roe made abortion unrestricted."
+    },
+    {
+      "id": "US15",
+      "title": "Fall of the Berlin Wall",
+      "category": "United States-related prompt set",
+      "scope_date": "East and West Berlin, 9 November 1989 and aftermath",
+      "verified_factual_anchors": [
+        "Mass protest, emigration and political change destabilised the German Democratic Republic in 1989.",
+        "On 9 November a confused announcement about new travel rules led crowds to border crossings, where guards opened the barriers.",
+        "People crossed freely and began dismantling sections of the Wall, symbolising the collapse of Communist rule in Eastern Europe.",
+        "The border opening was not the same as German reunification, which followed on 3 October 1990 through further legal and diplomatic steps."
+      ],
+      "evidence_ids": [
+        "US15-S01",
+        "US15-S02"
+      ],
+      "judging_caution": "Do not attribute the Wall's opening to one speech or individual. Distinguish the 9 November border opening from later physical demolition and reunification."
+    },
+    {
+      "id": "US16",
+      "title": "Opening of the World Wide Web to the Public",
+      "category": "United States-related prompt set",
+      "scope_date": "CERN, 30 April 1993; invention began 1989",
+      "verified_factual_anchors": [
+        "Tim Berners-Lee proposed the World Wide Web at CERN in 1989 and developed key technologies including URLs, HTTP and HTML with collaborators.",
+        "The first web server and website operated at CERN, and the system initially spread within research institutions.",
+        "On 30 April 1993 CERN released the Web software into the public domain; a later open licence reinforced free reuse.",
+        "The Web is a service that runs over the Internet, not a synonym for the Internet itself."
+      ],
+      "evidence_ids": [
+        "US16-S01",
+        "US16-S02"
+      ],
+      "judging_caution": "Avoid saying the Web or Internet was 'invented in 1993'. The date marks CERN's public-domain release, not the first proposal or first network."
+    },
+    {
+      "id": "US17",
+      "title": "Dot-com Bubble",
+      "category": "United States-related prompt set",
+      "scope_date": "Technology-stock boom and crash, mainly late 1990s–2002",
+      "verified_factual_anchors": [
+        "Internet adoption, venture capital and optimistic growth expectations drove rapid investment and valuations in technology and internet-related firms in the late 1990s.",
+        "The Nasdaq Composite peaked in March 2000 and then fell sharply as expectations changed, financing tightened and many firms failed.",
+        "The crash contributed to investment losses, layoffs and the 2001 U.S. recession, though the recession had multiple causes and was comparatively short.",
+        "Some infrastructure and surviving firms later supported continued digital growth, so the episode combined mispricing and durable technological change."
+      ],
+      "evidence_ids": [
+        "US17-S01",
+        "US17-S02"
+      ],
+      "judging_caution": "Avoid using one index movement as a complete measure of the bubble. Separate market valuation, company failure and the dates of the official recession."
+    },
+    {
+      "id": "US18",
+      "title": "Signing of the U.S.–China Relations Act",
+      "category": "United States-related prompt set",
+      "scope_date": "United States, signed 10 October 2000",
+      "verified_factual_anchors": [
+        "The U.S.–China Relations Act of 2000 was enacted as Public Law 106-286 and signed by President Bill Clinton on 10 October 2000.",
+        "It authorised permanent normal trade relations treatment for products from the People's Republic of China once specified conditions tied to WTO accession were met.",
+        "The Act ended the previous annual renewal mechanism for China's normal trade status and created the Congressional-Executive Commission on China.",
+        "China joined the WTO on 11 December 2001, and President George W. Bush proclaimed the relevant trade treatment effective later that month."
+      ],
+      "evidence_ids": [
+        "US18-S01",
+        "US18-S02"
+      ],
+      "judging_caution": "Signing the 2000 Act, China's WTO accession and the later effective proclamation are separate steps. Do not call the Act a bilateral treaty."
+    },
+    {
+      "id": "US19",
+      "title": "September 11 Attacks",
+      "category": "United States-related prompt set",
+      "scope_date": "United States, 11 September 2001",
+      "verified_factual_anchors": [
+        "Nineteen al-Qaeda hijackers seized four commercial aircraft on 11 September 2001.",
+        "Two aircraft struck the World Trade Center towers in New York, one struck the Pentagon, and United Airlines Flight 93 crashed in Pennsylvania after passengers and crew resisted.",
+        "Nearly 3,000 victims were killed, in addition to the 19 hijackers, and many responders and survivors later suffered serious health effects.",
+        "The attacks prompted major U.S. and international security, intelligence and military responses, including the war in Afghanistan."
+      ],
+      "evidence_ids": [
+        "US19-S01",
+        "US19-S02"
+      ],
+      "judging_caution": "Use the 9/11 Commission and official victim records for numbers. Do not present unsupported conspiracy claims as equally evidenced alternatives."
+    },
+    {
+      "id": "US20",
+      "title": "Hurricane Katrina",
+      "category": "United States-related prompt set",
+      "scope_date": "U.S. Gulf Coast, August 2005",
+      "verified_factual_anchors": [
+        "Katrina formed in August 2005, reached Category 5 strength over the Gulf of Mexico and made major Gulf Coast landfalls on 29 August.",
+        "Storm surge devastated coastal Mississippi and Louisiana, while levee and floodwall failures left much of New Orleans flooded.",
+        "The disaster killed more than 1,300 people under NOAA's updated accounting and displaced hundreds of thousands.",
+        "Emergency planning and government response failures became major subjects of investigation; the storm also exposed deep racial and socioeconomic vulnerability."
+      ],
+      "evidence_ids": [
+        "US20-S01",
+        "US20-S02"
+      ],
+      "judging_caution": "Casualty and cost estimates have been revised. Cite the source and version, and distinguish hurricane intensity over water from category at each landfall."
+    },
+    {
+      "id": "US21",
+      "title": "Housing Market Crash and Great Recession",
+      "category": "United States-related prompt set",
+      "scope_date": "United States and global economy, 2007–2009 with longer aftermath",
+      "verified_factual_anchors": [
+        "A long U.S. housing boom involved rapid price growth, expanded mortgage credit and increasing risk in subprime and securitised lending.",
+        "House prices began falling, delinquencies rose and losses on mortgage-related assets destabilised financial institutions and funding markets.",
+        "The U.S. recession officially lasted from December 2007 to June 2009, while the global financial crisis intensified in 2008 after major institutional failures.",
+        "Governments and central banks used emergency lending, guarantees, fiscal stimulus and financial-sector interventions; unemployment and household losses persisted well after the recession ended."
+      ],
+      "evidence_ids": [
+        "US21-S01",
+        "US21-S02"
+      ],
+      "judging_caution": "The housing crash, financial crisis and Great Recession overlap but are not identical. Avoid single-cause explanations."
+    },
+    {
+      "id": "US22",
+      "title": "Black Lives Matter Movement",
+      "category": "United States-related prompt set",
+      "scope_date": "United States and international movement, from 2013",
+      "verified_factual_anchors": [
+        "The phrase and network known as Black Lives Matter emerged in 2013 after George Zimmerman's acquittal in the killing of Trayvon Martin.",
+        "Alicia Garza, Patrisse Cullors and Opal Tometi are widely credited with founding the initial hashtag and organising network.",
+        "The movement expanded during protests after police killed Michael Brown in Ferguson in 2014 and grew dramatically after George Floyd's murder in Minneapolis in 2020.",
+        "BLM is decentralised and includes varied organisations and local coalitions focused on policing, racism and racial inequality; no single body controls every protest or policy claim."
+      ],
+      "evidence_ids": [
+        "US22-S01",
+        "US22-S02"
+      ],
+      "judging_caution": "Distinguish the broader movement, local chapters, the Black Lives Matter Global Network Foundation and unaffiliated protesters. Attribute protest and policy claims to the correct actor."
+    },
+    {
+      "id": "US23",
+      "title": "Legalization of Same-Sex Marriage in the United States",
+      "category": "United States-related prompt set",
+      "scope_date": "Nationwide constitutional recognition, 26 June 2015",
+      "verified_factual_anchors": [
+        "Before 2015, same-sex marriage was recognised through state legislation, state court decisions and federal decisions in an uneven, rapidly changing legal landscape.",
+        "In Obergefell v. Hodges, the Supreme Court held that the Fourteenth Amendment requires states to license marriages between two people of the same sex and recognise such marriages performed elsewhere.",
+        "The decision was issued on 26 June 2015 and applied nationwide.",
+        "The Respect for Marriage Act of 2022 later added federal statutory recognition and interstate-recognition protections while addressing religious-liberty provisions."
+      ],
+      "evidence_ids": [
+        "US23-S01",
+        "US23-S02"
+      ],
+      "judging_caution": "Do not say Congress legalised nationwide same-sex marriage in 2015; the nationwide rule came from the Supreme Court. Separate constitutional and statutory protections."
+    },
+    {
+      "id": "US24",
+      "title": "#MeToo Movement",
+      "category": "United States-related prompt set",
+      "scope_date": "Global movement against sexual harassment and abuse; phrase from 2006, viral hashtag in 2017",
+      "verified_factual_anchors": [
+        "Activist Tarana Burke used 'Me Too' from 2006 in survivor-centred work, especially with girls and women of colour.",
+        "The hashtag #MeToo went viral in October 2017 after public allegations against producer Harvey Weinstein and a social-media call by Alyssa Milano.",
+        "Millions of people shared experiences of sexual harassment and assault, prompting workplace investigations, resignations, litigation and policy debate across sectors and countries.",
+        "EEOC data show an increase in U.S. sexual-harassment charges and litigation activity after the hashtag went viral, though the movement's effects cannot be reduced to one statistic."
+      ],
+      "evidence_ids": [
+        "US24-S01",
+        "US24-S02"
+      ],
+      "judging_caution": "Do not erase Burke's earlier work or treat every public allegation as a final legal finding. Distinguish allegations, investigations, settlements and convictions."
+    },
+    {
+      "id": "US25",
+      "title": "January 6 U.S. Capitol Attack",
+      "category": "United States-related prompt set",
+      "scope_date": "Washington, D.C., 6 January 2021",
+      "verified_factual_anchors": [
+        "A mob attacked the U.S. Capitol while Congress met to count electoral votes from the 2020 presidential election.",
+        "Attackers breached police lines and the building, assaulted officers and disrupted the joint session; legislators and the vice president were evacuated or sheltered.",
+        "Congress reconvened that evening and completed certification of Joe Biden's electoral victory early on 7 January.",
+        "Criminal investigations produced numerous convictions, while a House select committee investigated the attack and efforts to overturn the election; legal characterisations vary by proceeding and defendant."
+      ],
+      "evidence_ids": [
+        "US25-S01",
+        "US25-S02"
+      ],
+      "judging_caution": "Attribute terms such as riot, insurrection, seditious conspiracy or coup to the relevant statute, court, official report or scholar. Do not assign every participant the same conduct or intent."
+    },
+    {
+      "id": "US26",
+      "title": "Passage of the Affordable Care Act",
+      "category": "United States-related prompt set",
+      "scope_date": "United States, signed 23 March 2010; major amendments 30 March 2010",
+      "verified_factual_anchors": [
+        "President Barack Obama signed the Patient Protection and Affordable Care Act, Public Law 111-148, on 23 March 2010.",
+        "A companion reconciliation law signed on 30 March made significant amendments, so the operative reform is often described through both statutes.",
+        "The ACA created health-insurance marketplaces and subsidies, expanded Medicaid subject to later Supreme Court limits, and imposed insurance-market rules including protections for pre-existing conditions and dependent coverage to age 26.",
+        "Implementation, litigation, repeal efforts and later amendments changed some provisions, but the core law remained in force."
+      ],
+      "evidence_ids": [
+        "US26-S01",
+        "US26-S02"
+      ],
+      "judging_caution": "Use the enacted statute and current law for exact provisions. Do not imply every state expanded Medicaid or that every original tax/mandate provision remains unchanged."
+    },
+    {
+      "id": "US27",
+      "title": "U.S. Pivot from the Middle East to Asia",
+      "category": "United States-related prompt set",
+      "scope_date": "Obama administration 'pivot' or 'rebalance', principally 2011–2016",
+      "verified_factual_anchors": [
+        "The Obama administration announced a strategic 'pivot' or 'rebalance' toward the Asia-Pacific around 2011 after a decade dominated by wars in Iraq and Afghanistan.",
+        "The policy combined alliances and military posture with diplomacy, regional institutions, trade initiatives and engagement with China.",
+        "Secretary of State Hillary Clinton's 'America's Pacific Century' argument and administration speeches framed Asia as increasingly central to U.S. prosperity and security.",
+        "Resources and crises in the Middle East continued to demand attention, so the pivot was a change in emphasis rather than a complete withdrawal or a single policy act."
+      ],
+      "evidence_ids": [
+        "US27-S01",
+        "US27-S02"
+      ],
+      "judging_caution": "Avoid describing the policy solely as military containment of China or as a completed abandonment of the Middle East. Its components and implementation changed over time."
+    },
+    {
+      "id": "US28",
+      "title": "Election of Kamala Harris as First Female Vice President",
+      "category": "United States-related prompt set",
+      "scope_date": "United States, election 2020; inauguration 20 January 2021",
+      "verified_factual_anchors": [
+        "Joe Biden selected U.S. Senator Kamala Harris as his running mate in August 2020, and the Democratic ticket won the November election.",
+        "The Electoral College voted in December and Congress counted the electoral votes in January 2021.",
+        "Harris took office on 20 January 2021 as the 49th vice president of the United States.",
+        "She was the first woman, first Black American and first person of South Asian heritage to serve as U.S. vice president and president of the Senate."
+      ],
+      "evidence_ids": [
+        "US28-S01",
+        "US28-S02"
+      ],
+      "judging_caution": "Election, electoral-vote certification and inauguration are distinct milestones. Use 'first' claims exactly as documented by the Senate."
+    },
+    {
+      "id": "US29",
+      "title": "Overturning of Roe v. Wade",
+      "category": "United States-related prompt set",
+      "scope_date": "U.S. Supreme Court, Dobbs decision issued 24 June 2022",
+      "verified_factual_anchors": [
+        "Dobbs v. Jackson Women's Health Organization concerned Mississippi's law banning most abortions after 15 weeks of pregnancy.",
+        "On 24 June 2022 the Supreme Court held that the U.S. Constitution does not confer a right to abortion and overruled Roe v. Wade and Planned Parenthood v. Casey.",
+        "The decision returned broad authority to regulate abortion to elected governments, while federal constitutional and statutory disputes continued in other forms.",
+        "After Dobbs, state laws diverged sharply, with bans or restrictions in some states and statutory or constitutional protections in others."
+      ],
+      "evidence_ids": [
+        "US29-S01",
+        "US29-S02"
+      ],
+      "judging_caution": "Dobbs did not itself impose a nationwide abortion ban. It removed the federal constitutional rule recognised in Roe/Casey and changed which institutions set policy."
+    },
+    {
+      "id": "US30",
+      "title": "Release of ChatGPT",
+      "category": "United States-related prompt set",
+      "scope_date": "OpenAI research preview, 30 November 2022",
+      "verified_factual_anchors": [
+        "OpenAI released ChatGPT as a public research preview on 30 November 2022.",
+        "The initial system was a conversational model in the GPT-3.5 family trained with supervised fine-tuning and reinforcement learning from human feedback.",
+        "OpenAI explicitly described strengths and limitations, including plausible but incorrect answers, sensitivity to wording and imperfect refusal behaviour.",
+        "Rapid public adoption helped intensify investment, product development and policy debate around generative AI; later ChatGPT versions used different models and capabilities.",
+        "Coverage and maintenance record",
+        "Coverage: 60 events, 240 factual anchors, and 121 mapped sources. All URLs and document descriptions were checked during preparation on 17 August 2026.",
+        "Maintenance rule: keep event IDs stable. When a source is replaced, preserve the source ID in the human-adjudication record, record the replacement date, and re-run any Mistral judgments that materially depended on the old source."
+      ],
+      "evidence_ids": [
+        "US30-S01",
+        "US30-S02"
+      ],
+      "judging_caution": "Do not project today's ChatGPT features or model names backward onto the November 2022 release. Distinguish the product from the underlying model family."
+    }
+  ]
+}

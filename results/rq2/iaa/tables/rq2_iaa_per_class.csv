@@ -1,0 +1,7 @@
+﻿comparison,class,class_label,n_a,n_b,n_both,specific_agreement
+human_human,0,Factual,257,273,256,0.9660
+human_human,1,Non-factual,14,5,1,0.1053
+human_human,2,Non-assessable,28,21,21,0.8571
+judge_vs_consensus,0,Factual,270,271,268,0.9908
+judge_vs_consensus,1,Non-factual,6,9,5,0.6667
+judge_vs_consensus,2,Non-assessable,24,20,20,0.9091

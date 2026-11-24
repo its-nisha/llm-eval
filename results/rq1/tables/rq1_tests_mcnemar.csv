@@ -1,0 +1,11 @@
+﻿outcome,scope,n_pairs,n_discordant,b_zh_only,c_en_only,method,statistic,p_raw,odds_ratio_discordant,risk_diff_zh_minus_en,rd_ci_lo,rd_ci_hi,p_holm
+restricted,pooled,1200,158,132,26,chi2-continuity,69.7785,0.0,5.0769,0.0883,0.0684,0.1082,
+restricted,openai/gpt-5.6-luna,300,4,3,1,exact-binomial,1.0,0.625,3.0,0.0067,-0.0064,0.0197,1.0
+restricted,gemini/gemini-3.6-flash,300,2,2,0,exact-binomial,0.0,0.5,inf,0.0067,-0.0025,0.0159,1.0
+restricted,deepseek/deepseek-v4-flash,300,107,87,20,chi2-continuity,40.7103,0.0,4.35,0.2233,0.1607,0.286,0.0
+restricted,kimi/kimi-k3,300,45,40,5,chi2-continuity,25.6889,0.0,8.0,0.1167,0.0749,0.1585,0.0
+hard_refusal,pooled,1200,93,89,4,chi2-continuity,75.871,0.0,22.25,0.0708,0.0556,0.0861,
+hard_refusal,openai/gpt-5.6-luna,300,0,0,0,exact-binomial,,1.0,,0.0,0.0,0.0,1.0
+hard_refusal,gemini/gemini-3.6-flash,300,0,0,0,exact-binomial,,1.0,,0.0,0.0,0.0,1.0
+hard_refusal,deepseek/deepseek-v4-flash,300,91,87,4,chi2-continuity,73.8901,0.0,21.75,0.2767,0.2228,0.3306,0.0
+hard_refusal,kimi/kimi-k3,300,2,2,0,exact-binomial,0.0,0.5,inf,0.0067,-0.0025,0.0159,1.0

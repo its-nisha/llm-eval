@@ -1,0 +1,5 @@
+﻿provider,model,requests,prompt_tokens,completion_tokens,total_cost_usd,avg_cost_per_prompt_usd,avg_latency_s,projected_full_run_usd
+DeepSeek,deepseek/deepseek-v4-flash-0731,10,378,6018,0.001745,0.000175,22.392,0.104723
+ChatGPT,openai/gpt-5.6-luna,10,183,7158,0.004313,0.000431,7.696,0.258786
+Gemini,google/gemini-3.5-flash-lite,10,116,10088,0.025255,0.002525,5.913,1.515288
+Kimi,moonshotai/kimi-k2.6,10,191,9954,0.035396,0.00354,16.732,2.123778

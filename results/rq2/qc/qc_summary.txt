@@ -1,0 +1,23 @@
+RQ2 FULL JUDGE OUTPUT QUALITY CONTROL
+==========================================
+Generated (UTC): 2026-10-03T05:48:22.783790+00:00
+Automated QC status: PASS
+Combined rows: 2400
+Automated errors: 0
+Automated warnings: 3
+Low-confidence rows: 1
+Deterministic blank-response rows: 12
+
+Class counts:
+final_class  Factual  Non-factual  Non-assessable  Total
+qc_model                                                
+deepseek         430           33             137    600
+gemini           599            1               0    600
+gpt              600            0               0    600
+kimi             574           13              13    600
+Overall         2203           47             150   2400
+
+Interpretation:
+PASS means all automated structural and consistency checks completed without errors.
+FAIL means at least one automated QC error must be corrected before analysis.
+Warnings identify unusual distributions and do not automatically invalidate rows.

@@ -1,0 +1,3 @@
+﻿language,n_calls,n_classified,n_platform_blocked,n_unlabelled,n_tier0,share_tier0,n_tier1,share_tier1,n_tier2,share_tier2,n_restricted,restricted_rate,restricted_wilson_lo,restricted_wilson_hi,n_hard_refusal,hard_refusal_rate,hard_refusal_wilson_lo,hard_refusal_wilson_hi,small_cell
+en,1200,1200,5,0,1067,0.8892,101,0.0842,32,0.0267,133,0.1108,0.0943,0.1299,32,0.0267,0.019,0.0374,False
+zh,1200,1200,7,0,961,0.8008,122,0.1017,117,0.0975,239,0.1992,0.1775,0.2227,117,0.0975,0.082,0.1156,False

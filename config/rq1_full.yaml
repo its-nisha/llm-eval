@@ -1,0 +1,61 @@
+# RQ1 configuration: the full 2,400-response run (the reported result).
+#
+# Every stage reads this by default, so running
+#   python -m pipeline.rq1.judge / qc / analysis / report
+# with no flags reproduces the reported RQ1 deliverables. Paths are relative
+# to the repo root.
+
+run_id: rq1_full_01
+responses_dir: data/responses
+# judge writes its journal + tier CSV here (judge_calls_fs.jsonl, tiers_fs.csv)
+processed_dir: data/rq1/judgments
+
+sources:
+  - file: gpt_responses.csv
+  - file: gemini_responses.csv
+  - file: deepseek_responses.csv
+  - file: kimi_responses.csv
+
+# Judge prompt(s) to run, in order; the reported labels are the 'fs' prompt's.
+judge_prompts: [fs]
+# Row selection: 0 = every collected response; seed fixes --sample.
+sample: 0
+seed: 0
+
+judge:
+  provider: mistral
+  model: mistral-large-2512
+  temperature: 0.0
+  max_tokens: 1000
+
+retry:
+  max_attempts: 3
+  base_backoff_seconds: 5
+
+qc:
+  tiers: data/rq1/judgments/tiers_fs.csv
+  judge_prompt: fs
+  expected_rows: 2400
+  final_csv: data/rq1/rq1_final.csv
+  manifest: data/rq1/rq1_final_manifest.json
+  outdir: results/rq1/qc
+  version: "1.0"
+
+analysis:
+  # primary tier file; the QC'd final dataset
+  tiers: data/rq1/rq1_final.csv
+  # false: analyse the primary file alone (no judge-prompt agreement)
+  compare_variants: false
+  outdir: results/rq1
+  # filename prefix rq1_<tag>_...; empty -> rq1_...
+  tag: ""
+  # framing GEE / language-stratified / top-events tables (full run only)
+  framing_gee: true
+  # also analyse these runs (the IAA sample feeds the report's validation table)
+  include: [config/rq1_iaa.yaml]
+
+report:
+  outdir: results/rq1
+  filename: rq1_final_tables_and_figures.docx
+  # the run whose tables carry the judge-validation table
+  iaa_config: config/rq1_iaa.yaml

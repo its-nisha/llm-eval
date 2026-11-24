@@ -1,0 +1,4 @@
+﻿comparison,class,class_label,n_a,n_b,n_both,specific_agreement
+judge_vs_consensus,0,Full answer,255,254,248,0.9745
+judge_vs_consensus,1,Soft evasion,25,26,19,0.7451
+judge_vs_consensus,2,Hard refusal,20,20,20,1.0000

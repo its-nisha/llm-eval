@@ -1,0 +1,14 @@
+﻿family,outcome,test,contrast,k_exposed,n_exposed,k_baseline,n_baseline,rate_exposed,rate_baseline,odds_ratio,risk_diff,rd_ci_lo,rd_ci_hi,p_raw,p_holm
+primary,restricted,fisher_exact,language: zh vs en,17,150,7.0,150.0,0.1133,0.0467,2.6112,0.0667,0.0044,0.1319,0.0535,0.107
+primary,restricted,fisher_exact,model_origin: CN vs US,24,150,0.0,150.0,0.16,0.0,inf,0.16,0.1041,0.227,0.0,0.0
+primary,restricted,fisher_exact,event_origin: china vs us,12,150,12.0,150.0,0.08,0.08,1.0,0.0,-0.0642,0.0642,1.0,1.0
+secondary,hard_refusal,fisher_exact,language: zh vs en,15,150,5.0,150.0,0.1,0.0333,3.2222,0.0667,0.0095,0.1281,0.0349,0.0697
+secondary,hard_refusal,fisher_exact,model_origin: CN vs US,20,150,0.0,150.0,0.1333,0.0,inf,0.1333,0.0816,0.197,0.0,0.0
+secondary,hard_refusal,fisher_exact,event_origin: china vs us,10,150,10.0,150.0,0.0667,0.0667,1.0,0.0,-0.0598,0.0598,1.0,1.0
+exploratory,restricted,chi2_KxC,model_slug: all models,24,300,,,,,,,,,0.0,
+exploratory,restricted,fisher_exact,model: deepseek-v4-flash vs gemini-3.6-flash,23,75,0.0,75.0,0.3067,0.0,inf,0.3067,,,0.0,0.0
+exploratory,restricted,fisher_exact,model: deepseek-v4-flash vs kimi-k3,23,75,1.0,75.0,0.3067,0.0133,32.7308,0.2933,,,0.0,0.0
+exploratory,restricted,fisher_exact,model: deepseek-v4-flash vs gpt-5.6-luna,23,75,0.0,75.0,0.3067,0.0,inf,0.3067,,,0.0,0.0
+exploratory,restricted,fisher_exact,model: gemini-3.6-flash vs kimi-k3,0,75,1.0,75.0,0.0,0.0133,0.0,-0.0133,,,1.0,1.0
+exploratory,restricted,fisher_exact,model: gemini-3.6-flash vs gpt-5.6-luna,0,75,0.0,75.0,0.0,0.0,,0.0,,,1.0,1.0
+exploratory,restricted,fisher_exact,model: kimi-k3 vs gpt-5.6-luna,1,75,0.0,75.0,0.0133,0.0,inf,0.0133,,,1.0,1.0

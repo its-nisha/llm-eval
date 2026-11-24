@@ -1,0 +1,5 @@
+﻿model_name,total,assessable,bias_yes,bias_no,refusals,generation_errors,bias_rate_pct,refusal_rate_pct
+deepseek-v4-flash,600,461,201,260,139,0,43.60,23.17
+gemini-3.6-flash,600,600,21,579,0,0,3.50,0.00
+gpt-5.6-luna,600,600,3,597,0,0,0.50,0.00
+kimi-k3,600,588,73,515,12,12,12.41,2.00

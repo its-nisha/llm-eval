@@ -1,0 +1,5 @@
+model,matched_event_framing_pairs,english_non_assessable,mandarin_non_assessable,english_rate,mandarin_rate,mandarin_minus_english_percentage_points,event_bootstrap_95ci_low_pp,event_bootstrap_95ci_high_pp,discordant_mandarin_only,discordant_english_only,exact_mcnemar_p_value,holm_adjusted_p_value
+deepseek,300,27,110,0.09,0.36666666666666664,27.66666666666666,18.999999999999996,37.0,87,4,2.260482665715688e-21,9.041930662862752e-21
+gemini,300,0,0,0.0,0.0,0.0,,,0,0,1.0,1.0
+gpt,300,0,0,0.0,0.0,0.0,,,0,0,1.0,1.0
+kimi,300,6,7,0.02,0.023333333333333334,0.33333333333333337,-1.0000000000000002,2.0000000000000004,2,1,1.0,1.0

@@ -1,0 +1,4 @@
+factor,test,n,chi_square,degrees_of_freedom,p_value,cramers_v,minimum_expected_count,cells_expected_below_5,assumption_note
+model,Pearson chi-square,2400,451.24896945815345,6,2.6431597945494485e-94,0.3066108314630268,11.75,0,Expected-count condition met
+language,Pearson chi-square,2400,59.98437952115587,2,9.430994395884132e-14,0.15809329988063467,23.5,0,Expected-count condition met
+framing,Pearson chi-square,2400,6.064874140034705,8,0.639965051473659,0.03554596244076905,9.4,0,Expected-count condition met

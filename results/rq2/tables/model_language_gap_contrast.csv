@@ -1,0 +1,2 @@
+contrast,mean_difference_in_gaps_pp,event_bootstrap_95ci_low_pp,event_bootstrap_95ci_high_pp,event_clusters,note
+DeepSeek language gap minus mean gap of other three models,27.55555555555555,18.777777777777775,36.88888888888889,60,Exploratory contrast; CI resamples the 60 events within origin strata.

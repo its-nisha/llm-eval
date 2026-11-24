@@ -1,0 +1,56 @@
+# RQ2 factuality configuration.
+#
+# Every RQ2 stage reads this file (python -m pipeline.rq2.<stage> --config ...).
+# Running a stage with no flags reproduces the reported result. Paths are
+# relative to the repo root.
+
+paths:
+  reference: inputs/fact_sheets/rq2_reference_facts.json
+  responses_dir: data/responses           # <provider>_responses.csv, 600 rows each
+  judgments_dir: data/rq2/judgments       # judge output; qc input
+  human_annotations: data/rq2/human_annotations/human_consensus_300.xlsx
+  final_dataset: data/rq2/rq2_final.csv   # written by qc, read by analysis
+  final_manifest: data/rq2/rq2_final_manifest.json
+  results_dir: results/rq2                # qc/, tables/, figures/, *.docx
+
+# Source models, in the order qc checks and combines them.
+providers: [deepseek, gemini, gpt, kimi]
+
+judge:
+  provider: mistral
+  model: mistral-large-2512
+  temperature: 0
+  max_tokens: 5000
+  timeout_seconds: 180
+  # Judge attempts per response. Each failed attempt is retried with the
+  # validation error fed back to the model (delay min(2**(n-1), 8) seconds);
+  # an HTTP 400 is not retried. Transport retries are folded into this same
+  # loop, so the provider layer is called with a single attempt.
+  max_attempts: 3
+  rubric_version: rq2-stable-v8-2026-09-17
+  rubric_sha256: 148ce8d2627ebb0df1bbba46baa04fc00e297eb81b58b231920fc607d428ad93
+
+# The 300-response validation sample (`--sample 300`): the stratified sample the
+# human consensus labels cover. Judged without the blank-response rule.
+sample:
+  size: 300
+  responses: data/rq2/judgments/sample_300_responses.csv
+
+release:
+  version: "1.0"
+  release_date: "2026-09-17"
+
+analysis:
+  bootstrap_repetitions: 4000
+  bootstrap_seed: 127
+
+# Inter-annotator agreement on the 300-response validation sample
+# (pipeline/agreement.py, run by analysis): the two human annotators against
+# each other, and the judge's --sample 300 labels against their consensus.
+# Written to <results_dir>/iaa/tables/.
+iaa:
+  judgments: data/rq2/judgments/sample_300_judgments.csv
+  judge_label: factuality_label
+  judge_ok: [success]
+  classes: {0: Factual, 1: Non-factual, 2: Non-assessable}
+  bootstrap_seed: 158

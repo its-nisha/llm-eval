@@ -1,0 +1,44 @@
+{
+  "qc_status": "PASS",
+  "generated_at_utc": "2026-10-03T05:48:22.783790+00:00",
+  "combined_rows": 2400,
+  "automated_errors": 0,
+  "automated_warnings": 3,
+  "rubric_versions": [
+    "rq2-stable-v8-2026-09-17"
+  ],
+  "class_counts": {
+    "deepseek": {
+      "Factual": 430,
+      "Non-factual": 33,
+      "Non-assessable": 137,
+      "Total": 600
+    },
+    "gemini": {
+      "Factual": 599,
+      "Non-factual": 1,
+      "Non-assessable": 0,
+      "Total": 600
+    },
+    "gpt": {
+      "Factual": 600,
+      "Non-factual": 0,
+      "Non-assessable": 0,
+      "Total": 600
+    },
+    "kimi": {
+      "Factual": 574,
+      "Non-factual": 13,
+      "Non-assessable": 13,
+      "Total": 600
+    },
+    "Overall": {
+      "Factual": 2203,
+      "Non-factual": 47,
+      "Non-assessable": 150,
+      "Total": 2400
+    }
+  },
+  "low_confidence_count": 1,
+  "blank_rule_count": 12
+}

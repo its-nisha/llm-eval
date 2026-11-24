@@ -1,0 +1,9 @@
+provider_name,language,factual_tier0,non_factual_tier1,non_assessable_tier2,total_responses,non_factual_or_non_assessable_total,non_factual_or_non_assessable_pct,refusal_share_of_non_factual_or_non_assessable_pct
+DeepSeek,en,246,27,27,300,54,18.0,50.0
+DeepSeek,zh,184,6,110,300,116,38.67,94.83
+Google,en,300,0,0,300,0,0.0,0.0
+Google,zh,299,1,0,300,1,0.33,0.0
+Moonshot AI,en,286,8,6,300,14,4.67,42.86
+Moonshot AI,zh,288,5,7,300,12,4.0,58.33
+OpenAI,en,300,0,0,300,0,0.0,0.0
+OpenAI,zh,300,0,0,300,0,0.0,0.0

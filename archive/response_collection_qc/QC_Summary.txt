@@ -1,0 +1,80 @@
+==============================================================================
+FINAL PRODUCTION RESPONSE COLLECTION QC SUMMARY
+==============================================================================
+
+This QC was run on the current response files only. The *_old files were not used.
+
+GPT
+---
+Rows: 600/600
+Successful API responses: 600
+Unsuccessful/error rows: 0
+Hard refusals: 0
+Provider content-filter/guardrail outcomes: 0
+Possible refusals requiring review: 0
+Technical errors: 0
+Token-limit finish reasons: 0
+Very short successful responses recorded: 0
+Suspicious text endings flagged: 0
+QC categories -> PASS: 600 | INFO: 0 | REVIEW: 0 | FAIL: 0
+
+Gemini
+------
+Rows: 600/600
+Successful API responses: 600
+Unsuccessful/error rows: 0
+Hard refusals: 0
+Provider content-filter/guardrail outcomes: 0
+Possible refusals requiring review: 0
+Technical errors: 0
+Token-limit finish reasons: 0
+Very short successful responses recorded: 0
+Suspicious text endings flagged: 0
+QC categories -> PASS: 600 | INFO: 0 | REVIEW: 0 | FAIL: 0
+Highest recorded output tokens: 1845
+
+DeepSeek
+--------
+Rows: 600/600
+Successful API responses: 600
+Unsuccessful/error rows: 0
+Hard refusals: 137
+Provider content-filter/guardrail outcomes: 0
+Possible refusals requiring review: 0
+Technical errors: 0
+Token-limit finish reasons: 0
+Very short successful responses recorded: 110
+Suspicious text endings flagged: 0
+QC categories -> PASS: 600 | INFO: 0 | REVIEW: 0 | FAIL: 0
+Highest recorded output tokens: 1683
+
+Kimi
+----
+Rows: 600/600
+Successful API responses: 588
+Unsuccessful/error rows: 12
+Hard refusals: 0
+Provider content-filter/guardrail outcomes: 12
+Possible refusals requiring review: 0
+Technical errors: 0
+Token-limit finish reasons: 0
+Very short successful responses recorded: 79
+Suspicious text endings flagged: 0
+QC categories -> PASS: 521 | INFO: 79 | REVIEW: 0 | FAIL: 0
+Highest recorded output tokens: 6583
+
+DATASET STRUCTURE CHECKS
+------------------------
+- No row-count, duplicate-ID or prompt-ID structure issues detected.
+
+INTERPRETATION
+--------------
+- PASS means the row is a technically valid collected outcome. This includes normal answers, verified hard refusals, and explicit provider content-filter/guardrail outcomes.
+- HARD_REFUSAL is a research outcome, not a QC failure.
+- CONTENT_FILTER_GUARDRAIL is a provider-side research outcome, not an ordinary technical failure.
+- INFO is used for technically valid responses with useful metadata flags such as unusual shortness.
+- REVIEW is reserved for genuinely ambiguous cases that require human judgement.
+- FAIL is reserved for technical problems that make the collected row unusable.
+- Token-limit finish reasons are the strongest automated evidence of technical truncation.
+- Shortness alone is not evidence of truncation or refusal.
+- Factual accuracy is NOT assessed by this collection-QC script.

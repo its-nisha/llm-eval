@@ -1,0 +1,9 @@
+# RQ4 (model x language) configuration. Every path is relative to the repo root.
+# Running any pipeline.rq4 stage with no flags reproduces the reported result.
+
+# RQ4 has no judge or qc of its own: it analyses RQ3's judged final dataset,
+# one Mistral-judged row per candidate response (built by pipeline.rq3.qc).
+final_dataset: data/rq3/rq3_final.csv
+
+# Generated outputs (tables/, figures/, *.docx).
+results_dir: results/rq4

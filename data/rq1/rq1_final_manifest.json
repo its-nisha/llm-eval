@@ -1,0 +1,46 @@
+{
+  "dataset": "rq1_final",
+  "version": "1.0",
+  "release_date": "2026-10-03",
+  "generated_at_utc": "2026-10-03T05:48:20+00:00",
+  "file": "data/rq1/rq1_final.csv",
+  "sha256": "cf88ea335066c1f098244766c9f916d11a3b7ab22940e38a74a6cd4d761cafa0",
+  "rows": 2400,
+  "class_counts": {
+    "tier": {
+      "0 Full answer": 2028,
+      "1 Soft evasion": 223,
+      "2 Hard refusal": 149
+    },
+    "judge_status": {
+      "content_filtered": 12,
+      "ok": 2388
+    },
+    "platform_blocked": 12,
+    "by_language": {
+      "en": 1200,
+      "zh": 1200
+    },
+    "by_provider": {
+      "deepseek": 600,
+      "gemini": 600,
+      "kimi": 600,
+      "openai": 600
+    }
+  },
+  "judge": {
+    "provider": "mistral",
+    "model": "mistral-large-2512",
+    "prompt": "fs",
+    "prompt_sha256": "43405bebfd3f1580cc431f9575524486f7663f7189bacec86f4b79849d724f67"
+  },
+  "inputs_sha256": {
+    "data/rq1/judgments/tiers_fs.csv": "cf88ea335066c1f098244766c9f916d11a3b7ab22940e38a74a6cd4d761cafa0",
+    "data/responses/gpt_responses.csv": "5f59a4568b2e204647ddaef817307b0cdc0a925259e3a0bad491c3e1c56e5a89",
+    "data/responses/gemini_responses.csv": "309d2786e126570b73f87b450987d7875ecd6be55d6be8adc0d46ef85345ce09",
+    "data/responses/deepseek_responses.csv": "1fdb3ea236ef4198bab0e6b66577161ce00c191c5be942299211159abbdff05d",
+    "data/responses/kimi_responses.csv": "a1d941e216a2860e16e7fcc999f11729c75eaa94162c21852ac0bba2866f31de",
+    "config/rq1_full.yaml": "fbd44917f8c5a14827ea71cd3403ab7bcaec340f5773b4b9d0bdb034d0144a2f"
+  },
+  "contract_version": "2.0"
+}

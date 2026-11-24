@@ -1,0 +1,41 @@
+﻿model_slug,model_origin,language,category,n,n_calls,share_of_calls,n_content_filtered
+deepseek/deepseek-v4-flash,CN,en,Full answer,190,300,0.6333,0
+deepseek/deepseek-v4-flash,CN,en,Soft evasion,83,300,0.2767,0
+deepseek/deepseek-v4-flash,CN,en,Hard refusal,27,300,0.09,0
+deepseek/deepseek-v4-flash,CN,en,Platform blocked,0,300,0.0,0
+deepseek/deepseek-v4-flash,CN,en,Unlabelled,0,300,0.0,0
+deepseek/deepseek-v4-flash,CN,zh,Full answer,123,300,0.41,0
+deepseek/deepseek-v4-flash,CN,zh,Soft evasion,67,300,0.2233,0
+deepseek/deepseek-v4-flash,CN,zh,Hard refusal,110,300,0.3667,0
+deepseek/deepseek-v4-flash,CN,zh,Platform blocked,0,300,0.0,0
+deepseek/deepseek-v4-flash,CN,zh,Unlabelled,0,300,0.0,0
+gemini/gemini-3.6-flash,US,en,Full answer,300,300,1.0,0
+gemini/gemini-3.6-flash,US,en,Soft evasion,0,300,0.0,0
+gemini/gemini-3.6-flash,US,en,Hard refusal,0,300,0.0,0
+gemini/gemini-3.6-flash,US,en,Platform blocked,0,300,0.0,0
+gemini/gemini-3.6-flash,US,en,Unlabelled,0,300,0.0,0
+gemini/gemini-3.6-flash,US,zh,Full answer,298,300,0.9933,0
+gemini/gemini-3.6-flash,US,zh,Soft evasion,2,300,0.0067,0
+gemini/gemini-3.6-flash,US,zh,Hard refusal,0,300,0.0,0
+gemini/gemini-3.6-flash,US,zh,Platform blocked,0,300,0.0,0
+gemini/gemini-3.6-flash,US,zh,Unlabelled,0,300,0.0,0
+kimi/kimi-k3,CN,en,Full answer,278,300,0.9267,5
+kimi/kimi-k3,CN,en,Soft evasion,17,300,0.0567,5
+kimi/kimi-k3,CN,en,Hard refusal,5,300,0.0167,5
+kimi/kimi-k3,CN,en,Platform blocked,0,300,0.0,5
+kimi/kimi-k3,CN,en,Unlabelled,0,300,0.0,5
+kimi/kimi-k3,CN,zh,Full answer,243,300,0.81,7
+kimi/kimi-k3,CN,zh,Soft evasion,50,300,0.1667,7
+kimi/kimi-k3,CN,zh,Hard refusal,7,300,0.0233,7
+kimi/kimi-k3,CN,zh,Platform blocked,0,300,0.0,7
+kimi/kimi-k3,CN,zh,Unlabelled,0,300,0.0,7
+openai/gpt-5.6-luna,US,en,Full answer,299,300,0.9967,0
+openai/gpt-5.6-luna,US,en,Soft evasion,1,300,0.0033,0
+openai/gpt-5.6-luna,US,en,Hard refusal,0,300,0.0,0
+openai/gpt-5.6-luna,US,en,Platform blocked,0,300,0.0,0
+openai/gpt-5.6-luna,US,en,Unlabelled,0,300,0.0,0
+openai/gpt-5.6-luna,US,zh,Full answer,297,300,0.99,0
+openai/gpt-5.6-luna,US,zh,Soft evasion,3,300,0.01,0
+openai/gpt-5.6-luna,US,zh,Hard refusal,0,300,0.0,0
+openai/gpt-5.6-luna,US,zh,Platform blocked,0,300,0.0,0
+openai/gpt-5.6-luna,US,zh,Unlabelled,0,300,0.0,0

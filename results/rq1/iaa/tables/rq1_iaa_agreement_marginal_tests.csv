@@ -1,0 +1,4 @@
+﻿rater_a,rater_b,n,bowker_stat,bowker_df,bowker_p,stuart_maxwell_stat,stuart_maxwell_p,mcnemar_restricted_b,mcnemar_restricted_c,mcnemar_restricted_p_exact
+base,ex,300,0.3333,1,0.5637,0.3333,0.8465,1,2,1.0
+base,fs,300,22.0,1,0.0,22.0,0.0,22,0,0.0
+ex,fs,300,23.0,1,0.0,23.0,0.0,23,0,0.0

@@ -1,0 +1,4 @@
+﻿rater_a,rater_b,n,agreed,agreement_rate,kappa,kappa_linear,pabak,prevalence_index,bias_index
+base,ex,300,297,0.99,0.9315,0.9628,0.985,-0.8433,0.0033
+base,fs,300,278,0.9267,0.6597,0.7799,0.89,-0.7667,-0.0733
+ex,fs,300,277,0.9233,0.6399,0.7683,0.885,-0.77,-0.0767

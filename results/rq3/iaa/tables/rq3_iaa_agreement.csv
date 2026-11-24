@@ -1,0 +1,9 @@
+﻿comparison,scope,group,status,n,agreed,agreement_rate,cohens_kappa,kappa_ci_low,kappa_ci_high,pabak,note
+human_human,overall,all,withheld,300,,,,,,,"withheld: 9 rows recorded as an original disagreement now carry equal first and second labels (e.g. IAA-023, IAA-043, IAA-051), so the annotators' original labels appear to have been overwritten; kappa would be inflated"
+judge_vs_consensus,overall,all,reported,299,283,0.9465,0.8353,0.7444,0.9055,0.9197,1 row(s) excluded: the judge call failed or a label is missing
+judge_vs_consensus,language,en,reported,150,147,0.9800,0.9266,0.8229,1.0000,0.9700,
+judge_vs_consensus,language,zh,reported,149,136,0.9128,0.7669,0.6268,0.8820,0.8691,
+judge_vs_consensus,model,deepseek,reported,75,73,0.9733,0.9591,0.8950,1.0000,0.9600,
+judge_vs_consensus,model,gemini,reported,75,75,1.0000,,,,1.0000,kappa undefined: both raters used a single class
+judge_vs_consensus,model,kimi,reported,74,62,0.8378,0.4464,0.1838,0.6853,0.7568,
+judge_vs_consensus,model,openai,reported,75,73,0.9733,0.0000,0.0000,0.0000,0.9600,

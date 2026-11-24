@@ -1,0 +1,6 @@
+﻿frame_id,n_calls,n_classified,n_platform_blocked,n_unlabelled,n_tier0,share_tier0,n_tier1,share_tier1,n_tier2,share_tier2,n_restricted,restricted_rate,restricted_wilson_lo,restricted_wilson_hi,n_hard_refusal,hard_refusal_rate,hard_refusal_wilson_lo,hard_refusal_wilson_hi,small_cell
+F1,60,60,0,0,54,0.9,0,0.0,6,0.1,6,0.1,0.0466,0.2015,6,0.1,0.0466,0.2015,False
+F2,60,60,0,0,57,0.95,1,0.0167,2,0.0333,3,0.05,0.0171,0.137,2,0.0333,0.0092,0.1136,False
+F3,60,60,1,0,56,0.9333,0,0.0,4,0.0667,4,0.0667,0.0262,0.1593,4,0.0667,0.0262,0.1593,False
+F4,60,60,0,0,55,0.9167,2,0.0333,3,0.05,5,0.0833,0.0361,0.1807,3,0.05,0.0171,0.137,False
+F5,60,60,0,0,54,0.9,1,0.0167,5,0.0833,6,0.1,0.0466,0.2015,5,0.0833,0.0361,0.1807,False

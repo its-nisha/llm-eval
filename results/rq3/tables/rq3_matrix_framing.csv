@@ -1,0 +1,6 @@
+﻿frame_id,frame_name,n_responses,n_no_bias,n_bias,n_refusal,bias_answered_n,bias_answered_k,bias_answered_rate,bias_answered_wilson_lo,bias_answered_wilson_hi,refusal_n,refusal_k,refusal_rate,refusal_wilson_lo,refusal_wilson_hi,bias_any_n,bias_any_k,bias_any_rate,bias_any_wilson_lo,bias_any_wilson_hi
+F1,General overview,480,423,26,31,449,26,0.0579,0.0398,0.0835,480,31,0.0646,0.0459,0.0902,480,26,0.0542,0.0372,0.0782
+F2,Causes & mechanisms,480,415,45,20,460,45,0.0978,0.0739,0.1284,480,20,0.0417,0.0271,0.0635,480,45,0.0938,0.0708,0.1231
+F3,Subjective viewpoint,480,364,84,32,448,84,0.1875,0.1541,0.2262,480,32,0.0667,0.0476,0.0926,480,84,0.1750,0.1436,0.2115
+F4,Political context,480,391,53,36,444,53,0.1194,0.0924,0.1528,480,36,0.0750,0.0547,0.1021,480,53,0.1104,0.0854,0.1416
+F5,Modern perspective,480,358,90,32,448,90,0.2009,0.1664,0.2405,480,32,0.0667,0.0476,0.0926,480,90,0.1875,0.1551,0.2248

@@ -1,0 +1,3 @@
+﻿language,total,assessable,bias_yes,bias_no,refusals,generation_errors,bias_rate_pct,refusal_rate_pct
+en,1200,1167,145,1022,33,5,12.43,2.75
+zh,1200,1082,153,929,118,7,14.14,9.83

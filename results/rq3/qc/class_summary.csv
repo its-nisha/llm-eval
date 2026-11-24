@@ -1,0 +1,6 @@
+﻿model,No bias,Bias,Refusal,Total
+deepseek,260,201,139,600
+gemini,579,21,0,600
+gpt,597,3,0,600
+kimi,515,73,12,600
+Overall,1951,298,151,2400

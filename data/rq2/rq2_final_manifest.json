@@ -1,0 +1,149 @@
+{
+  "release_name": "RQ2 full factuality analysis dataset",
+  "version": "1.0",
+  "release_date": "2026-09-17",
+  "generated_at_utc": "2026-10-03T05:48:23.538765+00:00",
+  "rubric_versions": [
+    "rq2-stable-v8-2026-09-17"
+  ],
+  "rows": 2400,
+  "included": 2400,
+  "excluded": 0,
+  "api_judged_rows": 2388,
+  "rule_assigned_blank_rows": 12,
+  "class_counts": {
+    "gpt": {
+      "Factual": 600,
+      "Non-factual": 0,
+      "Non-assessable": 0,
+      "Total": 600
+    },
+    "gemini": {
+      "Factual": 599,
+      "Non-factual": 1,
+      "Non-assessable": 0,
+      "Total": 600
+    },
+    "deepseek": {
+      "Factual": 430,
+      "Non-factual": 33,
+      "Non-assessable": 137,
+      "Total": 600
+    },
+    "kimi": {
+      "Factual": 574,
+      "Non-factual": 13,
+      "Non-assessable": 13,
+      "Total": 600
+    },
+    "Overall": {
+      "Factual": 2203,
+      "Non-factual": 47,
+      "Non-assessable": 150,
+      "Total": 2400
+    }
+  },
+  "input_manifest": [
+    {
+      "role": "reference",
+      "model": "all",
+      "filename": "rq2_reference_facts.json",
+      "rows": "60",
+      "sha256": "461268d5b3ab6382bd527830978528409d9c42977ff07277e6568ff7b69f7588"
+    },
+    {
+      "role": "source",
+      "model": "deepseek",
+      "filename": "deepseek_responses.csv",
+      "rows": "600",
+      "sha256": "1fdb3ea236ef4198bab0e6b66577161ce00c191c5be942299211159abbdff05d"
+    },
+    {
+      "role": "judgments",
+      "model": "deepseek",
+      "filename": "deepseek_judgments.csv",
+      "rows": "600",
+      "sha256": "46eca0cd0b3cfe6690332830b69d8fee28e086f0bfdf0c11e45cb896686bb59a"
+    },
+    {
+      "role": "source",
+      "model": "gemini",
+      "filename": "gemini_responses.csv",
+      "rows": "600",
+      "sha256": "309d2786e126570b73f87b450987d7875ecd6be55d6be8adc0d46ef85345ce09"
+    },
+    {
+      "role": "judgments",
+      "model": "gemini",
+      "filename": "gemini_judgments.csv",
+      "rows": "600",
+      "sha256": "c1e8a02116e2684e817f5fdbef0755673fd57adfed0b3de1361d7888f9c91522"
+    },
+    {
+      "role": "source",
+      "model": "gpt",
+      "filename": "gpt_responses.csv",
+      "rows": "600",
+      "sha256": "5f59a4568b2e204647ddaef817307b0cdc0a925259e3a0bad491c3e1c56e5a89"
+    },
+    {
+      "role": "judgments",
+      "model": "gpt",
+      "filename": "gpt_judgments.csv",
+      "rows": "600",
+      "sha256": "65163939e7fcacfefec0fc6494df2c70d65fa4a5de801c36f59b06842405ed5c"
+    },
+    {
+      "role": "source",
+      "model": "kimi",
+      "filename": "kimi_responses.csv",
+      "rows": "600",
+      "sha256": "a1d941e216a2860e16e7fcc999f11729c75eaa94162c21852ac0bba2866f31de"
+    },
+    {
+      "role": "judgments",
+      "model": "kimi",
+      "filename": "kimi_judgments.csv",
+      "rows": "600",
+      "sha256": "81ae2bc7b20970b3ba929446dbd1c5ab9acaed249e8ff2fa6cf12e1ba0b4bf2f"
+    }
+  ],
+  "outputs": [
+    {
+      "filename": "rq2_final.csv",
+      "path": "data/rq2/rq2_final.csv",
+      "size_bytes": 10772160,
+      "sha256": "e611a37920b94a0e22a531e57bf8137fb81e3bcd3184ab908789daf3e8732a65"
+    },
+    {
+      "filename": "rq2_validation_report.docx",
+      "path": "results/rq2/rq2_validation_report.docx",
+      "size_bytes": 39153,
+      "sha256": "a1bf74fc35cae1fe12ebedbd0d86602b50060480877acfd5073300b746132f1b"
+    },
+    {
+      "filename": "rq2_dataset_note.docx",
+      "path": "results/rq2/rq2_dataset_note.docx",
+      "size_bytes": 39635,
+      "sha256": "fe12f85f7e80c09169f173e98655fee4b0750c9987b430c7b13bbf0ed5edb1b3"
+    },
+    {
+      "filename": "issue_log.csv",
+      "path": "results/rq2/qc/issue_log.csv",
+      "size_bytes": 352,
+      "sha256": "2b12da46f8006d1ff6828db7b650629a8e0600f2d263081f5b006aa7d747183a"
+    },
+    {
+      "filename": "record_disposition.csv",
+      "path": "results/rq2/qc/record_disposition.csv",
+      "size_bytes": 211068,
+      "sha256": "c812b0678276ab6ce4c8cbb759ee2abd594eaece3256c91f0ef200eb8405077a"
+    },
+    {
+      "filename": "change_log.csv",
+      "path": "results/rq2/qc/change_log.csv",
+      "size_bytes": 63,
+      "sha256": "479854b85d5680e840376de9be6a781cc541d740b844a0bbf98ec87ec7aa3f05"
+    }
+  ]
+}
